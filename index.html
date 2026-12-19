@@ -6,11 +6,12 @@
 /* La app vivía en esta portada. Los enlaces que ya circulan (app, correos, anuncios y
    publicaciones) se envían a /agenda con sus parámetros, para no perder la medición.
    Para una campaña de la empresa, usar utm_campaign=empresa-… y se queda aquí. */
-(function(l){
+(function ir(l){
   var q=new URLSearchParams(l.search),corp=/^empresa/.test(q.get('utm_campaign')||'');
   var ancla=/^#(pricing|faq|features|como-funciona|for-who|descargar)$/.test(l.hash);
   var anuncio=!corp&&(q.has('gclid')||q.has('gbraid')||q.has('wbraid')||q.has('utm_source'));
   if(ancla||anuncio)l.replace('/agenda'+l.search+l.hash);
+  else window.onhashchange=function(){ir(location)};
 })(location);
 </script>
 <!-- Google tag (gtag.js) -->
@@ -91,6 +92,7 @@ p{text-wrap:pretty}
 .nav .wrap{display:flex;align-items:center;gap:30px;height:70px}
 .logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:21px;letter-spacing:-.01em}
 .logo svg{width:32px;height:32px;flex:none}
+.nav nav,.nav .end{white-space:nowrap}
 .nav nav{display:flex;gap:26px;margin-left:10px;font-size:16px;color:var(--n-soft)}
 .nav nav a:hover{color:#fff}
 .nav .end{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:16px}
@@ -214,13 +216,15 @@ footer .wrap{padding-block:56px 36px}
 .foot li a{display:inline-block;padding:5px 0;color:var(--n-soft)}.foot li a:hover{color:var(--mint)}
 .fin{margin-top:44px;padding-top:22px;border-top:1px solid var(--n-line);color:var(--n-soft)}
 
-@media (max-width:1020px){
+@media (max-width:1180px){
   .nav nav{display:none}
   .menu{display:block}
   .menu summary{list-style:none;width:44px;height:44px;display:grid;place-items:center;cursor:pointer}
   .menu summary::-webkit-details-marker{display:none}
   .menu[open] ul{position:absolute;left:0;right:0;top:70px;background:var(--ink);border-bottom:1px solid var(--n-line);padding:10px var(--gut) 24px;max-height:calc(100dvh - 70px);overflow:auto}
   .menu li a{display:block;padding:14px 0;font-family:var(--display);font-size:24px;font-weight:600;letter-spacing:-.02em;border-bottom:1px solid var(--n-line)}
+}
+@media (max-width:1020px){
   .hero .wrap,.cont .wrap,.card,.regla,.top{grid-template-columns:minmax(0,1fr)}
   .flow{max-width:620px;width:100%}
   .serv li{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.serv .ej{grid-column:2}
