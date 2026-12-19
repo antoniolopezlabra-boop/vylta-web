@@ -160,6 +160,8 @@ h1 em{font-style:normal;color:var(--mint)}
 .app .que{margin:26px 0 30px;display:grid;gap:14px}
 .app .que li{padding-left:22px;position:relative}
 .app .que li::before{content:'';position:absolute;left:2px;top:.42em;width:5px;height:.85em;border-radius:5px;background:var(--mint-d);transform:rotate(26deg)}
+.dato{border-top:1.5px solid var(--line);padding-top:20px;margin-bottom:28px;color:var(--soft)}
+.dato b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(28px,2.8vw,38px);letter-spacing:-.03em;line-height:1.1;color:var(--mint-d);margin-bottom:4px}
 .stores{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
 .store{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 18px 0 14px;border-radius:12px;background:#000;color:#fff;transition:background .2s}
 .store:hover{background:#26302d}
@@ -183,10 +185,38 @@ h1 em{font-style:normal;color:var(--mint)}
 .paso li::before{content:counter(p);font-family:var(--display);font-weight:600;font-size:20px;color:var(--mint-d)}
 .paso h3{font-size:25px;margin:10px 0 10px;line-height:1.12}
 .paso p{font-size:17px;color:var(--soft)}
-.regla{margin-top:clamp(64px,8vw,112px);background:var(--white);border-radius:28px;padding:clamp(28px,4.4vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px 72px}
-.regla h2{font-size:clamp(32px,3.8vw,50px)}
-.regla dt{font-family:var(--display);font-weight:600;font-size:22px;letter-spacing:-.015em}
-.regla dd{color:var(--soft);margin:4px 0 24px;max-width:36em}.regla dd:last-child{margin-bottom:0}
+
+/* Empresa */
+.emp .rot{font-size:clamp(20px,1.7vw,24px);font-weight:600;letter-spacing:-.01em;color:var(--n-soft)}
+.mision{font-family:var(--display);font-weight:600;font-size:clamp(33px,5vw,72px);letter-spacing:-.035em;line-height:1.05;margin-top:22px;text-wrap:balance}
+.mision em{font-style:normal;color:var(--mint)}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(40px,7vw,110px);margin-top:clamp(44px,6vw,84px)}
+.dos div{border-top:1.5px solid var(--n-soft);padding-top:22px}
+.dos h3,.rumbo h3{font-size:27px;margin-bottom:10px}
+.dos p{font-size:20px;line-height:1.5;color:#C4D3CC;max-width:30em}
+.rumbo{margin-top:clamp(76px,10vw,150px)}
+.fan{width:100%;height:auto;margin:clamp(20px,3vw,40px) 0 26px}
+.fan path{fill:none;stroke-width:2.6;stroke-linejoin:round}.fan .l{stroke:var(--mint)}.fan .r{stroke:#DCE9E4}
+.fan .p{stroke-width:5;stroke-linecap:round;stroke-dasharray:2.4 97.6;animation:baja 6s linear infinite}
+.rumbo ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(28px,4vw,64px)}
+.rumbo p{color:#C4D3CC;max-width:26em}
+
+/* IA responsable */
+.resp{background:var(--white)}
+.seis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px clamp(32px,4.5vw,72px)}
+.seis dt{font-family:var(--display);font-weight:600;font-size:24px;letter-spacing:-.018em;line-height:1.15;padding-left:22px;position:relative}
+.seis dt::before{content:'';position:absolute;left:3px;top:.14em;width:6px;height:.9em;border-radius:6px;background:var(--mint-d);transform:rotate(26deg)}
+.seis dd{color:var(--soft);margin-top:8px;padding-left:22px;max-width:28em}
+
+/* Preguntas */
+.faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:36px clamp(40px,6vw,96px)}
+.faq h2{font-size:clamp(32px,3.8vw,50px)}
+.faq details{border-top:1.5px solid var(--txt)}.faq details:last-child{border-bottom:1.5px solid var(--txt)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-family:var(--display);font-weight:600;font-size:21px;letter-spacing:-.015em;line-height:1.2}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'';flex:none;width:11px;height:11px;border:solid var(--mint-d);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:-5px 6px 0 0;transition:transform .2s}
+.faq [open] summary::after{transform:rotate(225deg);margin-top:5px}
+.faq details p{padding:0 40px 24px 0;color:var(--soft);max-width:38em}
 
 /* Contacto */
 .cont .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px clamp(40px,7vw,110px)}
@@ -216,7 +246,7 @@ footer .wrap{padding-block:56px 36px}
 .foot li a{display:inline-block;padding:5px 0;color:var(--n-soft)}.foot li a:hover{color:var(--mint)}
 .fin{margin-top:44px;padding-top:22px;border-top:1px solid var(--n-line);color:var(--n-soft)}
 
-@media (max-width:1180px){
+@media (max-width:1220px){
   .nav nav{display:none}
   .menu{display:block}
   .menu summary{list-style:none;width:44px;height:44px;display:grid;place-items:center;cursor:pointer}
@@ -225,11 +255,11 @@ footer .wrap{padding-block:56px 36px}
   .menu li a{display:block;padding:14px 0;font-family:var(--display);font-size:24px;font-weight:600;letter-spacing:-.02em;border-bottom:1px solid var(--n-line)}
 }
 @media (max-width:1020px){
-  .hero .wrap,.cont .wrap,.card,.regla,.top{grid-template-columns:minmax(0,1fr)}
+  .hero .wrap,.cont .wrap,.card,.top,.faq .wrap{grid-template-columns:minmax(0,1fr)}
   .flow{max-width:620px;width:100%}
   .serv li{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.serv .ej{grid-column:2}
   .mods{padding:0 clamp(28px,4.4vw,64px) clamp(28px,4.4vw,56px)}
-  .paso{grid-template-columns:1fr 1fr}
+  .paso,.seis{grid-template-columns:1fr 1fr}
   .foot{grid-template-columns:1fr 1fr}.foot>:first-child{grid-column:1/-1}
 }
 @media (max-width:640px){
@@ -245,10 +275,11 @@ footer .wrap{padding-block:56px 36px}
   .serv li{grid-template-columns:minmax(0,1fr);padding:26px 0}.serv .ej{grid-column:1}
   .shots{min-height:440px}.shots img{border-width:5px;border-radius:26px}.shots img:nth-child(1){top:36px;left:6%}.shots img:nth-child(2){top:120px;right:6%}
   .mods li{grid-template-columns:1fr}
-  .paso,.f2{grid-template-columns:minmax(0,1fr)}.paso{gap:30px}
+  .paso,.f2,.dos,.rumbo ol,.seis{grid-template-columns:minmax(0,1fr)}.seis,.rumbo ol{gap:28px}
+  .dos p{font-size:18px}.paso{gap:30px}
   .env .btn{flex:1 1 100%}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.vee .p{display:none}*{transition:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.vee .p,.fan .p{display:none}*{transition:none!important}}
 </style>
 <script src="/meta-pixel.js"></script>
 </head>
@@ -271,6 +302,7 @@ footer .wrap{padding-block:56px 36px}
       <a href="#soluciones">Soluciones</a>
       <a href="#sectores">Sectores</a>
       <a href="#productos">Productos</a>
+      <a href="#empresa">Empresa</a>
       <a href="#trabajo">Cómo trabajamos</a>
       <a href="/agenda">App de citas</a>
     </nav>
@@ -283,6 +315,7 @@ footer .wrap{padding-block:56px 36px}
           <li><a href="#soluciones">Soluciones</a></li>
           <li><a href="#sectores">Sectores</a></li>
           <li><a href="#productos">Productos</a></li>
+          <li><a href="#empresa">Empresa</a></li>
           <li><a href="#trabajo">Cómo trabajamos</a></li>
           <li><a href="/agenda">App de citas</a></li>
           <li><a href="https://app.vylta.lat/login">Entrar a la app</a></li>
@@ -352,7 +385,7 @@ footer .wrap{padding-block:56px 36px}
   <div class="wrap">
     <div class="top">
       <h2 id="t4">También creamos nuestros propios productos.</h2>
-      <p>Uno ya está en las tiendas y trabajando. El otro viene en camino.</p>
+      <p>El primero ya está en las tiendas y es nuestro caso de éxito. El siguiente viene en camino.</p>
     </div>
     <div class="prod">
       <article class="card app" id="app">
@@ -366,6 +399,7 @@ footer .wrap{padding-block:56px 36px}
             <li>Te muestra ingresos, clientes y servicios en reportes claros.</li>
             <li>Un asistente con inteligencia artificial resuelve tus dudas de uso.</li>
           </ul>
+          <p class="dato"><b>Más de 1,000 citas</b> agendadas en seis meses por un solo negocio que usa VYLTA.</p>
           <div class="stores">
             <a class="store" href="https://apps.apple.com/mx/app/vylta-agenda-de-citas/id6785107195"><svg aria-hidden="true"><use href="#i-apple"/></svg><span><small>Descárgala en</small><b>App Store</b></span></a>
             <a class="store" href="https://play.google.com/store/apps/details?id=lat.vylta.app"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>Disponible en</small><b>Google Play</b></span></a>
@@ -403,7 +437,27 @@ footer .wrap{padding-block:56px 36px}
   </div>
 </section>
 
-<section class="sec" id="trabajo" style="padding-top:0;scroll-margin-top:40px" aria-labelledby="t5">
+<section class="sec emp dark" id="empresa" aria-labelledby="t7">
+  <div class="wrap">
+    <h2 class="rot" id="t7">Nuestra misión</h2>
+    <p class="mision">Poner la <em>inteligencia artificial</em> a trabajar para las organizaciones de México, con soluciones que resuelven problemas reales y que la gente sí usa.</p>
+    <div class="dos">
+      <div><h3>Objetivo</h3><p>Hacernos cargo del camino completo, desde entender el problema hasta operar el sistema, para que cada organización dedique menos tiempo a repetir tareas y más a decidir.</p></div>
+      <div><h3>Visión</h3><p>Ser la empresa mexicana a la que gobierno, empresas e instituciones recurren cuando quieren usar inteligencia artificial con resultados y con responsabilidad.</p></div>
+    </div>
+    <div class="rumbo">
+      <h2>De un producto a muchas soluciones.</h2>
+      <svg class="fan" viewBox="0 0 1144 220" aria-hidden="true"><path class="l" d="M0 77.5H330L800 9.9H1144" style="opacity:0.34"/><path class="r" d="M0 82.5H330L822 25.3H1144" style="opacity:0.67"/><path class="l" d="M0 87.5H330L844 40.7H1144" style="opacity:1.00"/><path class="r" d="M0 92.5H330L866 56.1H1144" style="opacity:0.56"/><path class="l" d="M0 97.5H330L800 71.5H1144" style="opacity:0.89"/><path class="r" d="M0 102.5H330L822 86.9H1144" style="opacity:0.45"/><path class="l" d="M0 107.5H330L844 102.3H1144" style="opacity:0.78"/><path class="r" d="M0 112.5H330L866 117.7H1144" style="opacity:0.34"/><path class="l" d="M0 117.5H330L800 133.1H1144" style="opacity:0.67"/><path class="r" d="M0 122.5H330L822 148.5H1144" style="opacity:1.00"/><path class="l" d="M0 127.5H330L844 163.9H1144" style="opacity:0.56"/><path class="r" d="M0 132.5H330L866 179.3H1144" style="opacity:0.89"/><path class="l" d="M0 137.5H330L800 194.7H1144" style="opacity:0.45"/><path class="r" d="M0 142.5H330L822 210.1H1144" style="opacity:0.78"/><path class="p l" pathLength="100" d="M0 77.5H330L800 9.9H1144" style="animation-duration:5.5s;animation-delay:-0.0s"/><path class="p r" pathLength="100" d="M0 92.5H330L866 56.1H1144" style="animation-duration:7.6s;animation-delay:-2.7s"/><path class="p l" pathLength="100" d="M0 107.5H330L844 102.3H1144" style="animation-duration:6.2s;animation-delay:-5.4s"/><path class="p r" pathLength="100" d="M0 122.5H330L822 148.5H1144" style="animation-duration:8.3s;animation-delay:-8.1s"/><path class="p l" pathLength="100" d="M0 137.5H330L800 194.7H1144" style="animation-duration:6.9s;animation-delay:-10.8s"/></svg>
+      <ol>
+        <li><h3>Hoy</h3><p>Una app propia en operación, y desarrollo de software y soluciones con IA para el sector público y el privado.</p></li>
+        <li><h3>Lo que sigue</h3><p>Lanzar la plataforma de inteligencia estratégica para escuelas, con Querétaro como primer mercado.</p></li>
+        <li><h3>Hacia dónde vamos</h3><p>Más productos propios para distintos sectores, primero en todo México y después en Latinoamérica.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="trabajo" aria-labelledby="t5">
   <div class="wrap">
     <div class="top">
       <h2 id="t5">Lo ves funcionar antes de construirlo completo.</h2>
@@ -415,13 +469,36 @@ footer .wrap{padding-block:56px 36px}
       <li><h3>Construimos y conectamos</h3><p>Desarrollamos el sistema y lo unimos a las herramientas que ya usas.</p></li>
       <li><h3>Acompañamos y mejoramos</h3><p>Se ajusta con el uso real de tu equipo, no con suposiciones.</p></li>
     </ol>
-    <div class="regla">
-      <h2>La IA propone. Tu gente decide.</h2>
-      <dl>
-        <dt>Siempre hay una persona a cargo</dt><dd>Las decisiones importantes pasan por alguien de tu equipo antes de ejecutarse.</dd>
-        <dt>Tu información es tuya</dt><dd>Cada quien ve solo lo que le corresponde, y tú decides qué datos se usan.</dd>
-        <dt>Datos y supuestos, por separado</dt><dd>Cuando algo es una estimación, el sistema lo dice. Sin cifras de adorno.</dd>
-      </dl>
+  </div>
+</section>
+
+<section class="sec resp" id="responsable" aria-labelledby="t8">
+  <div class="wrap">
+    <div class="top">
+      <h2 id="t8">La IA propone. Tu gente decide.</h2>
+      <p>Seis compromisos con los que diseñamos cada solución, sin importar el tamaño o el sector.</p>
+    </div>
+    <dl class="seis">
+      <div><dt>Una persona a cargo</dt><dd>Las decisiones importantes pasan por alguien de tu equipo antes de ejecutarse.</dd></div>
+      <div><dt>Tu información es tuya</dt><dd>Tú decides qué datos se usan y para qué.</dd></div>
+      <div><dt>Acceso por permisos</dt><dd>Cada quien ve solo lo que le corresponde según su función.</dd></div>
+      <div><dt>Datos personales protegidos</dt><dd>Se consideran desde el diseño, con cuidado especial cuando hay menores o pacientes.</dd></div>
+      <div><dt>Todo deja registro</dt><dd>Se puede revisar qué hizo el sistema, cuándo y quién lo aprobó.</dd></div>
+      <div><dt>Datos y supuestos, por separado</dt><dd>Cuando algo es una estimación, el sistema lo dice.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec faq" id="preguntas" aria-labelledby="t9">
+  <div class="wrap">
+    <h2 id="t9">Antes de empezar, lo que conviene saber.</h2>
+    <div>
+      <details><summary>¿Con qué tipo de organizaciones trabajan?</summary><p>Con instituciones de gobierno, empresas privadas, escuelas y cualquier organización que tenga un proceso por mejorar. No nos limitamos a un sector.</p></details>
+      <details><summary>¿Necesito saber de tecnología?</summary><p>No. Tú conoces tu operación; nosotros la traducimos a un sistema. Te explicamos cada paso en palabras claras.</p></details>
+      <details><summary>¿Cuánto cuesta un proyecto?</summary><p>Depende de lo que haya que resolver. Primero entendemos el problema y después recibes una propuesta con lo que incluye, para que decidas con claridad.</p></details>
+      <details><summary>¿Tengo que cambiar los sistemas que ya uso?</summary><p>No necesariamente. Siempre que se pueda, conectamos lo que ya tienes y construimos solo lo que falta.</p></details>
+      <details><summary>¿La inteligencia artificial va a sustituir a mi equipo?</summary><p>La usamos para quitarle a tu equipo lo repetitivo. El criterio y las decisiones importantes se quedan con las personas.</p></details>
+      <details><summary>¿VYLTA sigue siendo la app para agendar citas?</summary><p>Sí. La app sigue funcionando igual y ahora es uno de nuestros productos. <a class="lnk" href="/agenda">Ir a la app VYLTA</a></p></details>
     </div>
   </div>
 </section>
@@ -464,7 +541,7 @@ footer .wrap{padding-block:56px 36px}
   <div class="wrap">
     <div class="foot">
       <div><a href="/" class="logo"><svg aria-hidden="true"><use href="#i-logo"/></svg>VYLTA</a><p>Software, automatizaciones y soluciones con inteligencia artificial. Hecho en Querétaro, México.</p></div>
-      <div><h3>Empresa</h3><ul><li><a href="#soluciones">Soluciones</a></li><li><a href="#sectores">Sectores</a></li><li><a href="#trabajo">Cómo trabajamos</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+      <div><h3>Empresa</h3><ul><li><a href="#empresa">Misión y rumbo</a></li><li><a href="#soluciones">Soluciones</a></li><li><a href="#sectores">Sectores</a></li><li><a href="#trabajo">Cómo trabajamos</a></li><li><a href="#responsable">IA responsable</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
       <div><h3>App VYLTA</h3><ul><li><a href="/agenda">Conocer la app</a></li><li><a href="/agenda#pricing">Planes y precios</a></li><li><a href="https://app.vylta.lat/login">Iniciar sesión</a></li><li><a href="https://app.vylta.lat/embajador">Embajadores</a></li><li><a href="mailto:soporte@vylta.lat">Soporte</a></li></ul></div>
       <div><h3>Por giro</h3><ul><li><a href="/barberia">Barberías</a></li><li><a href="/estetica">Estéticas</a></li><li><a href="/spa">Spas</a></li><li><a href="/consultorio">Consultorios</a></li><li><a href="/veterinaria">Veterinarias</a></li></ul></div>
       <div><h3>Legal</h3><ul><li><a href="/privacy">Privacidad</a></li><li><a href="/terms">Términos</a></li><li><a href="/eliminar-cuenta">Eliminar cuenta</a></li><li><a href="/eliminar-datos">Eliminar datos</a></li></ul></div>
