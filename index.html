@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="es-MX">
 <head>
+<meta charset="UTF-8">
+<script>
+/* La app vivía en esta portada. Los enlaces que ya circulan (app, correos, anuncios y
+   publicaciones) se envían a /agenda con sus parámetros, para no perder la medición.
+   Para una campaña de la empresa, usar utm_campaign=empresa-… y se queda aquí. */
+(function(l){
+  var q=new URLSearchParams(l.search),corp=/^empresa/.test(q.get('utm_campaign')||'');
+  var ancla=/^#(pricing|faq|features|como-funciona|for-who|descargar)$/.test(l.hash);
+  var anuncio=!corp&&(q.has('gclid')||q.has('gbraid')||q.has('wbraid')||q.has('utm_source'));
+  if(ancla||anuncio)l.replace('/agenda'+l.search+l.hash);
+})(location);
+</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-591393013"></script>
 <script>
@@ -10,593 +22,229 @@
   gtag('config', 'AW-591393013');
   gtag('config','G-DC4M60185V');
 </script>
-
-<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#050508">
+<meta name="theme-color" content="#07110E">
+<title>VYLTA — Software y soluciones con inteligencia artificial</title>
+<meta name="description" content="VYLTA desarrolla software, automatizaciones y soluciones con inteligencia artificial para gobierno, empresas e instituciones en México.">
+<link rel="canonical" href="https://vylta.lat/">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<meta name="facebook-domain-verification" content="x5s275it21qtp8hmmaidtf29a3t3kk" />
-<meta name="description" content="VYLTA — La agenda de citas más profesional para tu negocio en México. Recordatorios automáticos por WhatsApp, link público de citas, reportes en tiempo real, y planes VIP anuales con atención directa del CEO. Hecho para barberías, estéticas, spas y consultorios.">
+<meta name="facebook-domain-verification" content="x5s275it21qtp8hmmaidtf29a3t3kk">
 <meta property="og:site_name" content="VYLTA">
-<meta property="og:title" content="VYLTA — Cada cliente regresa">
-<meta property="og:description" content="La agenda de citas con WhatsApp automático para barberías, estéticas, spas y consultorios en México. Planes mensuales desde $0 y planes VIP anuales.">
+<meta property="og:title" content="VYLTA — Software y soluciones con inteligencia artificial">
+<meta property="og:description" content="Desarrollamos software, automatizaciones y soluciones con IA para gobierno, empresas e instituciones.">
 <meta property="og:url" content="https://vylta.lat/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
-<meta property="og:image" content="https://vylta.lat/og-image.png">
+<meta property="og:image" content="https://vylta.lat/og-empresa.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="VYLTA — Agenda de citas con recordatorios automáticos por WhatsApp">
+<meta property="og:image:alt" content="VYLTA — Software con inteligencia artificial, hecho para tu operación">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="VYLTA — Cada cliente regresa">
-<meta name="twitter:description" content="La agenda de citas con WhatsApp automático para barberías, estéticas, spas y consultorios en México. Planes desde $0.">
-<meta name="twitter:image" content="https://vylta.lat/og-image.png">
-<link rel="canonical" href="https://vylta.lat/">
-<link rel="manifest" href="/site.webmanifest">
-<title>VYLTA — Agenda de citas con WhatsApp · Cada cliente regresa</title>
+<meta name="twitter:image" content="https://vylta.lat/og-empresa.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="/assets/app/app-01.webp" fetchpriority="high">
-
-<!-- Datos estructurados Schema.org (SEO + AI Overviews) -->
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600;700&family=Funnel+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "VYLTA",
-  "url": "https://vylta.lat/",
-  "logo": "https://vylta.lat/icon-512.png",
-  "image": "https://vylta.lat/og-image.png",
-  "description": "Software de agenda de citas con recordatorios por WhatsApp para negocios en México.",
-  "email": "hola@vylta.lat",
-  "telephone": "+525634330814",
-  "areaServed": {
-    "@type": "Country",
-    "name": "México"
-  },
-  "sameAs": [
-    "https://app.vylta.lat",
-    "https://book.vylta.lat"
-  ],
-  "contactPoint": [
-    {
-      "@type": "ContactPoint",
-      "contactType": "customer support",
-      "email": "soporte@vylta.lat",
-      "availableLanguage": [
-        "es"
-      ]
-    }
-  ]
-}
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://vylta.lat/#org","name":"VYLTA","url":"https://vylta.lat/","logo":"https://vylta.lat/icon-512.png","image":"https://vylta.lat/og-empresa.png","description":"Empresa mexicana que desarrolla software, automatizaciones y soluciones con inteligencia artificial.","email":"hola@vylta.lat","address":{"@type":"PostalAddress","addressLocality":"Querétaro","addressCountry":"MX"},"areaServed":{"@type":"Country","name":"México"},"knowsAbout":["Desarrollo de software","Automatización de procesos","Inteligencia artificial","Integración de sistemas","Análisis de datos"],"contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"hola@vylta.lat","availableLanguage":["es"]},{"@type":"ContactPoint","contactType":"customer support","email":"soporte@vylta.lat","availableLanguage":["es"]}]},
+ {"@type":"WebSite","@id":"https://vylta.lat/#web","name":"VYLTA","url":"https://vylta.lat/","inLanguage":"es-MX","publisher":{"@id":"https://vylta.lat/#org"}}
+]}
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "VYLTA",
-  "url": "https://vylta.lat/",
-  "inLanguage": "es-MX",
-  "publisher": {
-    "@type": "Organization",
-    "name": "VYLTA",
-    "url": "https://vylta.lat/"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "VYLTA",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web, Android, iOS",
-  "description": "Agenda de citas con recordatorios automáticos por WhatsApp, link público de reservas y reportes en tiempo real para barberías, estéticas, spas y consultorios en México.",
-  "url": "https://vylta.lat/",
-  "inLanguage": "es-MX",
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "Plan Básico",
-      "price": "0",
-      "priceCurrency": "MXN",
-      "description": "Gratis para siempre, hasta 10 citas al mes."
-    },
-    {
-      "@type": "Offer",
-      "name": "Plan Premium",
-      "price": "399",
-      "priceCurrency": "MXN",
-      "description": "Recordatorios automáticos por WhatsApp y citas ilimitadas. Mensual."
-    },
-    {
-      "@type": "Offer",
-      "name": "Plan Luxury",
-      "price": "799",
-      "priceCurrency": "MXN",
-      "description": "Plan superior con equipo. Mensual."
-    }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "VYLTA",
-    "url": "https://vylta.lat/"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿VYLTA es realmente gratis?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí. El Plan Básico es gratis para siempre y te permite gestionar hasta 10 citas al mes con catálogo de servicios, link público y registro de clientes. Sin tarjeta de crédito, sin \"trial\" que vence, sin sorpresas. Si quieres recordatorios automáticos por WhatsApp o citas ilimitadas, ahí entran los planes Premium ($399 MXN/mes) y Luxury ($799 MXN/mes)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué son los planes VIP y en qué se diferencian?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Los planes VIP Premium ($4,390 MXN/año) y VIP Luxury ($8,790 MXN/año) incluyen todo lo de su plan mensual equivalente, MÁS atención directa del CEO & Socio Director de Operaciones de VYLTA por WhatsApp, capacitación 1-a-1, sesiones estratégicas de crecimiento, configuración inicial asistida y capacitación para tu equipo. Además te regalamos 1 mes GRATIS por pagar la anualidad completa (cobramos solo 11 meses). Es la mejor opción si quieres acompañamiento real para hacer crecer tu negocio con VYLTA, no solo una herramienta. Después de comprar, recibes el contacto directo para agendar tu primera sesión."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo funciona el recordatorio por WhatsApp?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "En los planes Premium, Luxury y VIP, cada vez que un cliente agenda una cita, VYLTA envía automáticamente: 1) un mensaje de confirmación al momento, 2) un recordatorio 24 h antes, y 3) un recordatorio 2 h antes. Los mensajes se mandan desde un número de WhatsApp Business propiedad de VYLTA, certificado oficialmente por Meta a través de 360dialog. Tu cliente recibe un mensaje real de WhatsApp, no un SMS ni un correo."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Necesito tener un sitio web propio?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. VYLTA te da un link público (book.vylta.lat/tu-negocio) donde tus clientes ven tus servicios, horarios disponibles y agendan al instante. Lo compartes en tu bio de Instagram, WhatsApp o Google Maps y ya. Si después quieres tener tu propio dominio, lo puedes integrar."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué pasa si cancelo mi suscripción?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Mantienes acceso al plan que pagaste hasta el final del ciclo (mensual o anual). Después tu cuenta se degrada al Plan Básico automáticamente, con todos tus datos intactos: clientes, servicios, historial. No perdemos nada. Si más adelante quieres reactivar, está todo listo."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué tan seguro es VYLTA con mis datos?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tus datos se almacenan en Supabase región São Paulo, Brasil. Cifrado en tránsito (TLS 1.3) y en reposo (AES-256). Aislamiento por usuario (Row-Level Security). Cumplimos con la LFPDPPP mexicana. Los pagos los procesa Stripe directamente — VYLTA nunca ve ni guarda datos de tarjetas."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Tengo que firmar un contrato o comprometerme a un plazo?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Los planes mensuales son sin contratos: cancelas cuando tú quieras desde la app. Los planes VIP son anuales con renovación automática, pero puedes cancelar la renovación en cualquier momento sin perder los beneficios del año en curso. Si te gusta el producto, te quedas. Si no, no te quedas. Así de simple."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Funciona en iPhone y Android?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí. La app de VYLTA ya está disponible en la App Store (iPhone) y en Google Play (Android); búscala como «VYLTA» o descárgala desde vylta.lat. Y si no quieres instalar nada, entras a app.vylta.lat desde cualquier navegador (computadora, tablet o celular) y usas tu misma cuenta. Tu link público de citas también funciona en cualquier dispositivo."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puedo migrar mis clientes desde Excel o Google Sheets?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí. Si tienes una lista de clientes en Excel, Google Sheets o cualquier otra hoja de cálculo, escríbenos a hola@vylta.lat y te ayudamos a importarla a tu cuenta de VYLTA. La carga inicial la hacemos por ti gratis si tienes menos de 500 clientes. Si eres cliente VIP, la migración te la hace personalmente el equipo directivo."
-      }
-    }
-  ]
-}
-</script>
-
 <style>
-/* ═════════════════════════════════════════════════════════════════════
-   VYLTA · vylta.lat — rediseño 2026
-   Base clara tipo Apple (perla + tinta), escenas oscuras para el drama y
-   un degradado "aurora" (menta → azul → violeta) como firma de marca.
-   ═════════════════════════════════════════════════════════════════════ */
 :root{
-  --paper:#FBFBFD; --mist:#F3F4F8; --cloud:#ECEDF3;
-  --ink:#0A0A0F; --ink-2:#2A2A35; --muted:#5F6070; --line:#E4E5EC;
-  --night:#050508; --night-2:#0D0D15; --night-3:#15151F; --n-line:rgba(255,255,255,.09); --n-text:#F5F5F7; --n-muted:#A3A3B5;
-  --mint:#2EE6A8; --azure:#3B82F6; --violet:#8B5CF6; --rose:#F472B6; --wa:#25D366; --gold:#E9C46A;
-  --aurora:linear-gradient(100deg,#2EE6A8 0%,#3B82F6 48%,#8B5CF6 100%);
-  --aurora-soft:linear-gradient(100deg,rgba(46,230,168,.16),rgba(59,130,246,.16),rgba(139,92,246,.16));
-  --r-sm:12px; --r:20px; --r-lg:28px; --r-xl:40px;
-  --shadow:0 1px 2px rgba(10,10,15,.04),0 8px 24px rgba(10,10,15,.06);
-  --shadow-lg:0 2px 6px rgba(10,10,15,.05),0 30px 80px -20px rgba(10,10,15,.22);
-  --display:'Inter Tight','Inter',system-ui,-apple-system,sans-serif;
-  --body:'Inter',system-ui,-apple-system,sans-serif;
-  --container:1180px;
-  --ease:cubic-bezier(.2,.7,.1,1);
+  --ink:#07110E; --ink-2:#0E1C17; --ink-3:#172A23; --paper:#F4F8F6; --white:#fff;
+  --mint:#2EE6A8; --mint-d:#067352; --mint-t:#D5F7EA;
+  --txt:#0B1613; --soft:#4C5C56; --line:#D8E2DD;
+  --n-txt:#EFF6F3; --n-soft:#9FB3AB; --n-line:#233A32;
+  --display:'Funnel Display','Avenir Next',system-ui,sans-serif; --body:'Funnel Sans','Avenir Next',system-ui,sans-serif;
+  --r:18px; --ease:cubic-bezier(.2,.7,.1,1); --gut:clamp(20px,4vw,48px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-:focus-visible{outline:3px solid var(--azure);outline-offset:3px;border-radius:8px}
-.container{width:min(var(--container),100% - 40px);margin-inline:auto}
-.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-h1,h2,h3{font-family:var(--display);letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
-h2{font-size:clamp(36px,5.2vw,64px);font-weight:800}
-h3{font-size:clamp(22px,2.2vw,28px);font-weight:700;letter-spacing:-.025em;line-height:1.15}
+html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);font-size:18px;line-height:1.55;color:var(--txt);background:var(--paper);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%} img{height:auto} ul,ol{list-style:none}
+a{color:inherit;text-decoration:none} button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--mint-d);outline-offset:3px;border-radius:6px}
+.dark :focus-visible{outline-color:var(--mint)}
+.wrap{width:min(1240px,100%);margin-inline:auto;padding-inline:var(--gut)}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.028em;line-height:1.04;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,60px)}
 p{text-wrap:pretty}
-.grad{background:var(--aurora);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--muted);text-transform:uppercase}
-.eyebrow::before{content:'';width:18px;height:2px;border-radius:2px;background:var(--aurora)}
-.lead{font-size:clamp(18px,1.6vw,21px);color:var(--muted);line-height:1.5;max-width:640px}
-.section{padding:clamp(96px,12vw,160px) 0}
-.section-head{text-align:center;max-width:820px;margin:0 auto clamp(48px,6vw,80px)}
-.section-head h2{margin:14px 0 18px}
-.section-head .lead{margin-inline:auto}
+.dark{background:var(--ink);color:var(--n-txt)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:99;background:#fff;color:var(--txt);padding:12px 18px;border-radius:10px}
 
-/* ── Botones ── */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;font-size:16px;letter-spacing:-.01em;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:12px;font-weight:600;font-size:17px;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s var(--ease)}
 .btn:active{transform:scale(.98)}
-.btn-ink{background:var(--ink);color:#fff}
-.btn-ink:hover{background:#22222c}
-.btn-light{background:#fff;color:var(--ink)}
-.btn-light:hover{background:#ececf2}
-.btn-glow{position:relative;color:#fff;background:var(--ink);isolation:isolate}
-.btn-glow::before{content:'';position:absolute;inset:-2px;border-radius:inherit;background:var(--aurora);z-index:-2}
-.btn-glow::after{content:'';position:absolute;inset:1px;border-radius:inherit;background:var(--ink);z-index:-1;transition:opacity .3s}
-.btn-glow:hover{box-shadow:0 10px 40px -8px rgba(59,130,246,.55)}
-.btn-glow:hover::after{opacity:.82}
-.btn-ghost{color:inherit;border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 25%,transparent)}
-.btn-ghost:hover{border-color:currentColor}
-.link-arrow{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--azure)}
-.link-arrow svg{transition:transform .25s var(--ease)}
-.link-arrow:hover svg{transform:translateX(4px)}
+.btn svg{width:18px;height:18px}
+.b-mint{background:var(--mint);color:var(--ink)}.b-mint:hover{background:#6CF2C5}
+.b-ink{background:var(--ink);color:#fff}.b-ink:hover{background:var(--ink-3)}
+.b-line{border:1.5px solid currentColor}.b-line:hover{background:rgba(127,160,148,.16)}
+.lnk{font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
+.lnk:hover{text-decoration-thickness:3px}
 
-/* Botones de tienda (en español) */
-.stores{display:flex;flex-wrap:wrap;gap:12px}
-.store{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 18px 0 14px;border-radius:14px;background:#000;color:#fff;border:1px solid rgba(255,255,255,.18);transition:transform .25s var(--ease),border-color .25s}
-.store:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.4)}
-.store svg{width:26px;height:26px;flex:none}
-.store span{display:flex;flex-direction:column;line-height:1.05}
-.store small{font-size:10.5px;opacity:.85;letter-spacing:.02em}
-.store b{font-size:17px;font-weight:600;letter-spacing:-.01em}
-.on-light .store{border-color:#000}
+/* Navegación */
+.nav{position:sticky;top:0;z-index:40;background:var(--ink);color:var(--n-txt);border-bottom:1px solid var(--n-line)}
+.nav .wrap{display:flex;align-items:center;gap:30px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:21px;letter-spacing:-.01em}
+.logo svg{width:32px;height:32px;flex:none}
+.nav nav{display:flex;gap:26px;margin-left:10px;font-size:16px;color:var(--n-soft)}
+.nav nav a:hover{color:#fff}
+.nav .end{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:16px}
+.nav .end>a:first-child:hover{color:var(--mint)}
+.nav .btn{min-height:44px;padding:0 18px;font-size:16px;gap:.28em}
+.menu{display:none}
 
-/* ── Navegación ── */
-.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,border-color .35s,transform .4s var(--ease);border-bottom:1px solid transparent}
-.nav .bar{display:flex;align-items:center;gap:28px;height:64px}
-.nav.scrolled{background:rgba(5,5,8,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-color:var(--n-line)}
-.nav.light.scrolled{background:rgba(251,251,253,.78);border-color:var(--line)}
-.nav.hide{transform:translateY(-100%)}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.02em;color:#fff}
-.nav.light .logo,.nav.light .nav-links a,.nav.light .nav-login{color:var(--ink)}
-.logo svg{width:30px;height:30px}
-.nav-links{display:flex;gap:26px;margin-left:12px}
-.nav-links a{font-size:14px;color:rgba(255,255,255,.78);transition:color .2s}
-.nav-links a:hover{color:#fff}
-.nav.light .nav-links a{color:var(--muted)}
-.nav.light .nav-links a:hover{color:var(--ink)}
-.nav-right{margin-left:auto;display:flex;align-items:center;gap:18px}
-.nav-login{font-size:14px;color:rgba(255,255,255,.85)}
-.nav .btn{min-height:38px;padding:0 18px;font-size:14px;white-space:nowrap}
-.nav.light .btn-light{background:var(--ink);color:#fff}
-.menu-btn{display:none;width:44px;height:44px;border-radius:12px;color:#fff;align-items:center;justify-content:center}
-.nav.light .menu-btn{color:var(--ink)}
-.mobile-menu{position:fixed;inset:0;z-index:60;background:rgba(5,5,8,.96);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);color:#fff;padding:88px 28px 40px;display:flex;flex-direction:column;gap:6px;opacity:0;pointer-events:none;transition:opacity .3s}
-.mobile-menu.open{opacity:1;pointer-events:auto}
-.mobile-menu a{font-family:var(--display);font-size:30px;font-weight:700;letter-spacing:-.03em;padding:10px 0;border-bottom:1px solid var(--n-line)}
-.mobile-menu .btn{margin-top:22px;font-size:17px}
-.mobile-menu .close{position:absolute;top:12px;right:16px;width:44px;height:44px;color:#fff;font-size:28px}
+/* Portada */
+.hero{overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(36px,5vw,84px);align-items:center;padding-block:clamp(40px,5vw,64px) clamp(56px,6vw,88px)}
+h1{font-size:clamp(42px,4.9vw,70px);letter-spacing:-.035em;line-height:.99}
+h1 em{font-style:normal;color:var(--mint)}
+.hero .sub{margin:26px 0 34px;font-size:clamp(18px,1.5vw,21px);color:var(--n-soft);max-width:33em}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.appline{margin-top:34px;padding-top:22px;border-top:1px solid var(--n-line);font-size:16px;color:var(--n-soft)}
+.appline .lnk{color:var(--n-txt);display:inline-block;padding-block:4px}
 
-/* ── Hero ── */
-.hero{position:relative;background:var(--night);color:var(--n-text);overflow:hidden;padding:150px 0 0;isolation:isolate}
-.hero::after{content:'';position:absolute;inset:auto 0 0;height:160px;background:linear-gradient(transparent,var(--night));z-index:2;pointer-events:none}
-.aurora{position:absolute;inset:-20% -10% auto;height:120%;z-index:-1;filter:blur(70px) saturate(140%);opacity:.75;pointer-events:none}
-.aurora i{position:absolute;border-radius:50%;mix-blend-mode:screen;animation:drift 18s ease-in-out infinite alternate}
-.aurora i:nth-child(1){width:46vw;height:46vw;left:6%;top:18%;background:radial-gradient(circle,rgba(46,230,168,.55),transparent 62%)}
-.aurora i:nth-child(2){width:52vw;height:52vw;left:32%;top:4%;background:radial-gradient(circle,rgba(59,130,246,.55),transparent 62%);animation-duration:22s}
-.aurora i:nth-child(3){width:44vw;height:44vw;right:2%;top:24%;background:radial-gradient(circle,rgba(139,92,246,.6),transparent 62%);animation-duration:26s}
-@keyframes drift{to{transform:translate3d(6%,-8%,0) scale(1.15)}}
-.grid-fx{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 30%,transparent 75%)}
-.hero-copy{text-align:center;position:relative;z-index:3}
-.chip{display:inline-flex;align-items:center;gap:10px;padding:7px 8px 7px 14px;border-radius:999px;font-size:13.5px;color:var(--n-text);background:rgba(255,255,255,.06);border:1px solid var(--n-line);backdrop-filter:blur(8px)}
-.chip b{padding:4px 10px;border-radius:999px;background:var(--aurora);color:#04110c;font-size:12px;font-weight:700}
-.hero h1{font-size:clamp(46px,8.2vw,108px);font-weight:800;letter-spacing:-.05em;line-height:.98;margin:26px auto 24px;max-width:1000px}
-.hero h1 .line{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.08em}
-.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1.1s var(--ease) forwards}
-.hero h1 .line:nth-child(2)>span{animation-delay:.12s}
-@keyframes rise{to{transform:none}}
-.hero .lead{color:var(--n-muted);margin:0 auto 34px;max-width:680px}
-.rotator{color:#fff;font-weight:600;border-bottom:2px solid;border-image:var(--aurora) 1;white-space:nowrap}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:18px}
-.hero-ctas .btn{min-height:54px;padding:0 30px;font-size:17px}
-.reassure{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;font-size:14px;color:var(--n-muted);margin-bottom:30px}
-.reassure span{display:inline-flex;align-items:center;gap:7px}
-.reassure svg{color:var(--mint)}
-.hero .stores{justify-content:center}
-.fade-in{opacity:0;animation:fade 1s var(--ease) .45s forwards}
-@keyframes fade{to{opacity:1}}
-
-/* Teléfonos del hero */
-.stage{position:relative;height:clamp(420px,62vw,760px);margin-top:70px;perspective:1600px;z-index:1}
-.phone{position:absolute;width:var(--w,300px);aspect-ratio:640/1379;border-radius:calc(var(--w,300px)*.15);padding:calc(var(--w,300px)*.028);background:linear-gradient(145deg,#2b2b33,#0b0b0f 40%,#1c1c22);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.12),0 50px 100px -30px rgba(0,0,0,.8),0 30px 60px -30px rgba(59,130,246,.35)}
-.phone img{width:100%;height:100%;object-fit:cover;border-radius:calc(var(--w,300px)*.125)}
-.stage .phone{left:50%;top:0;will-change:transform;transition:filter .4s}
-.stage .p-main{--w:clamp(230px,26vw,330px);transform:translateX(-50%) translateY(var(--py,0px)) rotateX(var(--rx,8deg));z-index:3}
-.stage .p-left{--w:clamp(190px,21vw,270px);transform:translateX(calc(-50% - clamp(150px,21vw,300px))) translateY(calc(70px + var(--py2,0px))) rotateY(18deg) rotateZ(-4deg);z-index:2;filter:brightness(.82)}
-.stage .p-right{--w:clamp(190px,21vw,270px);transform:translateX(calc(-50% + clamp(150px,21vw,300px))) translateY(calc(70px + var(--py2,0px))) rotateY(-18deg) rotateZ(4deg);z-index:2;filter:brightness(.82)}
-.float-card{position:absolute;z-index:4;display:flex;align-items:center;gap:12px;padding:12px 16px 12px 12px;border-radius:18px;background:rgba(20,20,28,.72);border:1px solid var(--n-line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 20px 40px -10px rgba(0,0,0,.6);font-size:13.5px;color:#fff;white-space:nowrap;animation:bob 6s ease-in-out infinite}
-.float-card small{display:block;color:var(--n-muted);font-size:12px}
-.float-card .ic{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;flex:none}
-.fc-1{left:calc(50% - clamp(330px,40vw,560px));top:18%}
-.fc-2{right:calc(50% - clamp(330px,40vw,560px));top:44%;animation-delay:-3s}
-@keyframes bob{50%{transform:translateY(-10px)}}
-
-/* Franja de confianza */
-.trust{background:var(--night);color:var(--n-muted);padding:34px 0 54px;position:relative;z-index:3}
-.trust p{text-align:center;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
-.trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;font-weight:600;color:#d4d4de;font-size:15px}
-.trust-row span{display:inline-flex;align-items:center;gap:8px;opacity:.85}
-
-/* ── Manifiesto (palabras que se encienden con el scroll) ── */
-.manifesto{padding:clamp(110px,14vw,190px) 0;background:var(--paper)}
-.manifesto p{font-family:var(--display);font-size:clamp(34px,5vw,64px);font-weight:700;letter-spacing:-.04em;line-height:1.12;max-width:1020px;margin:0 auto;text-align:center}
-.manifesto .w{color:#C9CAD6;transition:color .35s}
-.manifesto .w.on{color:var(--ink)}
-.manifesto .w.on.g{background:var(--aurora);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-
-/* ── Cómo funciona (historia con teléfono fijo) ── */
-.story{background:var(--night);color:var(--n-text)}
-.story .section-head .lead{color:var(--n-muted)}
-.story .eyebrow{color:var(--n-muted)}
-.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px);align-items:start}
-.story-phone{position:sticky;top:calc(50vh - 300px);height:600px;display:grid;place-items:center}
-.story-phone .phone{position:relative;--w:290px}
-.screen-wa{position:absolute;inset:calc(var(--w)*.028);border-radius:calc(var(--w)*.125);background:#0B141A;overflow:hidden;display:flex;flex-direction:column}
-.wa-top{display:flex;align-items:center;gap:10px;padding:40px 14px 12px;background:#1F2C34;color:#E9EDEF;font-size:14px}
-.wa-top .av{width:32px;height:32px;border-radius:50%;background:var(--aurora);display:grid;place-items:center;color:#06110c;font-weight:800;font-size:12px}
-.wa-top small{display:block;color:#8696A0;font-size:11.5px}
-.wa-body{flex:1;padding:14px 10px;display:flex;flex-direction:column;gap:8px;background:#0B141A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='2' cy='2' r='1' fill='%23ffffff08'/%3E%3C/svg%3E")}
-.msg{max-width:84%;padding:8px 10px 18px;border-radius:10px;font-size:13px;line-height:1.38;position:relative;color:#E9EDEF;opacity:0;transform:translateY(10px) scale(.98);transition:opacity .45s var(--ease),transform .45s var(--ease)}
-.msg time{position:absolute;right:8px;bottom:4px;font-size:10px;color:#8696A0}
-.msg.in{background:#202C33;align-self:flex-start;border-top-left-radius:2px}
-.msg.out{background:#005C4B;align-self:flex-end;border-top-right-radius:2px}
-.msg.sys{align-self:center;background:#182229;color:#8696A0;font-size:11.5px;padding:5px 10px;border-radius:8px}
-.msg.show{opacity:1;transform:none}
-.steps{display:flex;flex-direction:column;gap:clamp(140px,22vh,240px);padding:16vh 0 26vh}
-.step{opacity:.28;transition:opacity .5s}
-.step.active{opacity:1}
-.step .num{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--aurora-soft);border:1px solid var(--n-line);font-weight:700;font-size:15px;margin-bottom:18px}
-.step h3{font-size:clamp(28px,3.2vw,40px);margin-bottom:14px}
-.step p{color:var(--n-muted);font-size:18px;max-width:460px}
-.step code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em;color:#fff;background:rgba(255,255,255,.08);padding:2px 7px;border-radius:6px}
-
-/* ── Bento de características ── */
-.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
-.card{position:relative;overflow:hidden;border-radius:var(--r-lg);background:#fff;border:1px solid var(--line);padding:clamp(26px,3vw,40px);box-shadow:var(--shadow);isolation:isolate;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
-.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
-.card::before{content:'';position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .4s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(59,130,246,.10),transparent 60%)}
-.card:hover::before{opacity:1}
-.card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:22px;color:#fff}
-.card h3{margin-bottom:10px}
-.card p{color:var(--muted);font-size:16px}
-.c-wa{grid-column:span 4;grid-row:span 2;background:linear-gradient(160deg,#fff 0%,#F3FBF7 100%);display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.c-cal{grid-column:span 2;grid-row:span 2;padding-bottom:0;display:flex;flex-direction:column}
-.c-cal .shot{margin:28px auto 0;width:78%;border-radius:26px 26px 0 0;box-shadow:0 -10px 40px -10px rgba(10,10,15,.18);border:6px solid #0b0b0f;border-bottom:0}
-.c-link,.c-rep,.c-team,.c-ai{grid-column:span 3}
-.c-rep{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:end;padding-bottom:0}
-.c-rep .shot{border-radius:22px 22px 0 0;border:6px solid #0b0b0f;border-bottom:0;box-shadow:0 -10px 40px -10px rgba(10,10,15,.18)}
-.wa-mini{display:flex;flex-direction:column;gap:10px}
-.wa-mini .b{align-self:flex-start;max-width:92%;background:#fff;border:1px solid var(--line);border-radius:16px 16px 16px 4px;padding:12px 14px;font-size:14px;box-shadow:var(--shadow)}
-.wa-mini .b.me{align-self:flex-end;background:#D9FDD3;border-color:#c5f0bd;border-radius:16px 16px 4px 16px}
-.wa-mini .b small{display:block;font-size:11px;color:var(--muted);margin-top:4px;text-align:right}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.tag{font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px;background:var(--mist);color:var(--ink-2)}
-.url-pill{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:12px 16px;border-radius:14px;background:var(--mist);font-family:ui-monospace,Menlo,monospace;font-size:14px;color:var(--ink-2)}
-.url-pill i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(46,230,168,.2)}
-
-/* ── Antes / después ── */
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1040px;margin:0 auto}
-.vs-col{border-radius:var(--r-lg);padding:clamp(28px,3.5vw,44px)}
-.vs-col h3{display:flex;align-items:center;gap:10px;margin-bottom:24px;font-size:22px}
-.vs-col ul{list-style:none;display:flex;flex-direction:column;gap:16px}
-.vs-col li{display:flex;gap:12px;font-size:16.5px;line-height:1.45}
-.vs-col li svg{flex:none;margin-top:3px}
-.vs-before{background:var(--mist);color:var(--muted)}
-.vs-before li{text-decoration:line-through;text-decoration-color:rgba(95,96,112,.35)}
-.vs-after{background:var(--night);color:var(--n-text);position:relative;overflow:hidden}
-.vs-after::before{content:'';position:absolute;inset:-40% -20% auto auto;width:70%;height:90%;background:radial-gradient(circle,rgba(59,130,246,.35),transparent 65%);filter:blur(30px)}
-.vs-after li svg{color:var(--mint)}
-
-/* ── Para tu giro ── */
-.giro{background:var(--mist)}
-.tabs{display:flex;justify-content:center;gap:6px;margin:0 auto 44px;padding:6px;border-radius:999px;background:#fff;border:1px solid var(--line);width:max-content;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.flow{min-width:0}
+.tabs{display:flex;gap:6px;margin-bottom:22px;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tab{padding:11px 20px;border-radius:999px;font-weight:600;font-size:15px;color:var(--muted);white-space:nowrap;transition:background .25s,color .25s}
-.tab[aria-selected="true"]{background:var(--ink);color:#fff}
-.panel{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,6vw,90px);align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r-xl);padding:clamp(28px,5vw,70px);box-shadow:var(--shadow)}
-.panel[hidden]{display:none}
-.panel .kicker{font-size:14px;font-weight:600;color:var(--azure);margin-bottom:12px}
-.panel h3{font-size:clamp(30px,3.6vw,46px);letter-spacing:-.04em;margin-bottom:16px}
-.panel>div>p{color:var(--muted);font-size:17.5px;margin-bottom:24px}
-.checks{list-style:none;display:flex;flex-direction:column;gap:14px;margin-bottom:30px}
-.checks li{display:flex;gap:12px;font-size:16px;color:var(--ink-2)}
-.checks li svg{flex:none;margin-top:2px;color:#12b886}
-.checks b{color:var(--ink)}
-.panel-actions{display:flex;flex-wrap:wrap;align-items:center;gap:22px}
-.panel .phone{position:relative;--w:clamp(220px,24vw,290px);margin:0 auto;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.12),0 40px 80px -30px rgba(10,10,15,.45)}
-.panel-visual{position:relative;display:grid;place-items:center}
-.panel-visual::before{content:'';position:absolute;width:80%;aspect-ratio:1;border-radius:50%;background:var(--aurora);filter:blur(60px);opacity:.25}
-.badges-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin-top:44px;font-size:14px;color:var(--muted)}
-.badges-row span{display:inline-flex;align-items:center;gap:8px}
-.badges-row svg{color:#12b886}
+.tabs button{flex:1 0 auto;min-height:44px;padding:0 16px;border-radius:10px;font-weight:500;font-size:16px;color:var(--n-soft);border:1px solid var(--n-line);transition:.2s}
+.tabs button:hover{color:#fff;border-color:#48665a}
+.tabs [aria-selected=true]{background:var(--mint-t);color:var(--ink);border-color:var(--mint-t)}
+.in{display:grid;grid-template-columns:1fr 1fr;gap:8px 12%}
+.in span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:6px 10px;border-radius:10px;background:var(--ink-2);border:1px solid var(--n-line);font-size:15.5px;line-height:1.2}
+.in span:nth-child(3){margin-left:14px;margin-right:-14px}.in span:nth-child(4){margin-left:-14px;margin-right:14px}
+.vee{width:100%;height:auto}
+.vee path{fill:none;stroke-width:3;stroke-linejoin:round}
+.vee .l{stroke:var(--mint)}.vee .r{stroke:#DCE9E4}
+.vee .p{stroke-width:5;stroke-linecap:round;stroke-dasharray:5 95;animation:baja 4s linear infinite}
+@keyframes baja{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.out{background:var(--mint-t);color:var(--ink);border-radius:var(--r);padding:20px 24px 22px;min-height:134px}
+.out b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(22px,2vw,27px);letter-spacing:-.02em;line-height:1.15;margin-bottom:6px}
+.out p{font-size:17px;line-height:1.45;color:#24443A}
+.flow .nota{margin-top:12px;font-size:15px;color:var(--n-soft)}
 
-/* ── También en la computadora ── */
-.desk{background:var(--paper);overflow:hidden}
-.laptop{position:relative;max-width:1040px;margin:0 auto}
-.laptop .screen{border-radius:22px 22px 0 0;background:#0b0b0f;padding:14px 14px 0;box-shadow:var(--shadow-lg)}
-.laptop .screen img{border-radius:10px 10px 0 0;width:100%}
-.laptop .base{height:20px;background:linear-gradient(#d9dbe3,#b9bcc7);border-radius:0 0 18px 18px;margin:0 -5%;box-shadow:0 20px 40px -20px rgba(10,10,15,.35)}
-.laptop .base::after{content:'';display:block;width:16%;height:7px;margin:0 auto;background:#a9acb8;border-radius:0 0 10px 10px}
-.desk-tabs{display:flex;justify-content:center;gap:10px;margin-bottom:28px;flex-wrap:wrap}
-.desk-tabs button{padding:9px 16px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted);border:1px solid var(--line);background:#fff}
-.desk-tabs button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* Qué hacemos */
+.sec{padding-block:clamp(76px,9.5vw,136px)}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.top p{color:var(--soft);font-size:19px;max-width:30em}
+.serv li{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.25fr) minmax(0,.9fr);gap:12px 48px;padding:32px 0;border-top:1.5px solid var(--txt)}
+.serv li:last-child{border-bottom:1.5px solid var(--txt)}
+.serv h3{font-size:clamp(25px,2.5vw,34px)}
+.serv p{max-width:32em}
+.serv .ej{font-size:16.5px;color:var(--soft)}
 
-/* ── Planes ── */
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
-.plan{position:relative;border-radius:var(--r-lg);background:#fff;border:1px solid var(--line);padding:34px 30px;display:flex;flex-direction:column;box-shadow:var(--shadow)}
-.plan h3{font-size:22px;margin-bottom:6px}
-.plan .desc{color:var(--muted);font-size:15px;min-height:46px}
-.price{display:flex;align-items:baseline;gap:4px;margin:22px 0 24px;font-family:var(--display)}
-.price b{font-size:56px;font-weight:800;letter-spacing:-.05em;line-height:1}
-.price span{font-size:15px;color:var(--muted);font-family:var(--body)}
-.plan ul{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:30px;flex:1}
-.plan li{display:flex;gap:10px;font-size:15px;color:var(--ink-2)}
-.plan li svg{flex:none;margin-top:3px;color:#12b886}
-.plan .btn{width:100%}
-.plan .fine{text-align:center;font-size:13px;color:var(--muted);margin-top:12px}
-.plan.featured{background:var(--night);color:var(--n-text);border-color:transparent;box-shadow:0 30px 80px -24px rgba(59,130,246,.45)}
-.plan.featured::before{content:'';position:absolute;inset:-1.5px;border-radius:inherit;padding:1.5px;background:var(--aurora);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
-.plan.featured .desc,.plan.featured .price span,.plan.featured .fine{color:var(--n-muted)}
-.plan.featured li{color:#dcdce6}
-.plan.featured li svg{color:var(--mint)}
-.ribbon{position:absolute;top:18px;right:18px;font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:6px 10px;border-radius:999px;background:var(--aurora);color:#04110c}
-.vip{margin-top:28px;border-radius:var(--r-xl);background:radial-gradient(120% 140% at 0% 0%,#1d1a12 0%,#0b0a08 55%);color:#f4efe2;padding:clamp(30px,5vw,64px);position:relative;overflow:hidden;border:1px solid rgba(233,196,106,.22)}
-.vip::after{content:'';position:absolute;right:-10%;top:-30%;width:60%;height:120%;background:radial-gradient(circle,rgba(233,196,106,.20),transparent 62%);filter:blur(20px);pointer-events:none}
-.vip-head{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:end;margin-bottom:34px;position:relative;z-index:1}
-.vip .eyebrow{color:#cdbf98}
-.vip .eyebrow::before{background:linear-gradient(90deg,#E9C46A,#f6e7b8)}
-.vip h3{font-size:clamp(28px,3.4vw,42px);margin:12px 0}
-.vip p{color:#c9c1aa}
-.vip-perks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;font-size:14.5px;color:#e7dfc8}
-.vip-perks li{display:flex;gap:9px}
-.vip-perks svg{flex:none;color:var(--gold);margin-top:3px}
-.vip-plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;position:relative;z-index:1}
-.vip-plan{border-radius:var(--r);padding:28px;background:rgba(255,255,255,.04);border:1px solid rgba(233,196,106,.25)}
-.vip-plan .tagline{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--gold)}
-.vip-plan h4{font-family:var(--display);font-size:22px;margin:8px 0 2px;letter-spacing:-.02em}
-.vip-plan .price b{font-size:44px}
-.vip-plan .price{margin:14px 0 4px}
-.vip-plan .eq{font-size:13px;color:#b8af96;margin-bottom:14px}
-.vip-plan p{font-size:14.5px;margin-bottom:18px}
-.btn-gold{background:linear-gradient(100deg,#E9C46A,#f6e7b8);color:#1a1405;width:100%}
-.btn-gold:hover{box-shadow:0 10px 30px -8px rgba(233,196,106,.6)}
-.vip-plan .fine{font-size:12.5px;color:#a99f86;text-align:center;margin-top:10px}
+/* Sectores */
+.sect{background:var(--mint);color:var(--ink)}
+.sect h2{max-width:13em}
+.sect .say{font-size:clamp(19px,1.7vw,23px);max-width:34em;margin:24px 0 clamp(40px,5vw,68px);line-height:1.45}
+.wall{display:flex;flex-wrap:wrap;gap:.16em .3em;font-family:var(--display);font-weight:600;font-size:clamp(33px,5.1vw,74px);letter-spacing:-.04em;line-height:1.04}
+.wall li{display:flex;align-items:center;gap:.3em}
+.wall li:not(:last-child)::after{content:'';width:.085em;height:.66em;border-radius:1em;background:#fff;transform:rotate(26deg);margin-top:.08em}
+.wall li:nth-child(even)::after{transform:rotate(-26deg);background:var(--ink)}
 
-/* ── Preguntas ── */
-.faq-list{max-width:860px;margin:0 auto}
-.faq-list details{border-bottom:1px solid var(--line)}
-.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;font-family:var(--display);font-size:clamp(19px,1.8vw,22px);font-weight:700;letter-spacing:-.02em}
-.faq-list summary::-webkit-details-marker{display:none}
-.faq-list summary i{flex:none;width:32px;height:32px;border-radius:50%;background:var(--mist);display:grid;place-items:center;transition:transform .35s var(--ease),background .3s}
-.faq-list details[open] summary i{transform:rotate(45deg);background:var(--ink);color:#fff}
-.faq-list details p{color:var(--muted);font-size:16.5px;padding:0 50px 26px 0;max-width:760px}
-.faq-list details[open] p{animation:fade .5s var(--ease)}
-.faq-list a{color:var(--azure);font-weight:600}
+/* Productos */
+.prod{display:grid;gap:24px}
+.card{scroll-margin-top:18px;border-radius:28px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr)}
+.card .txt{padding:clamp(28px,4.4vw,64px)}
+.card h3{font-size:clamp(30px,3.5vw,48px);margin:18px 0 16px}
+.estado{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:16px}
+.estado::before{content:'';width:11px;height:11px;border-radius:50%;background:var(--mint-d)}
+.estado.dev::before{background:none;border:2.5px solid #FFC35A}
+.app{background:#fff}
+.app .que{margin:26px 0 30px;display:grid;gap:14px}
+.app .que li{padding-left:22px;position:relative}
+.app .que li::before{content:'';position:absolute;left:2px;top:.42em;width:5px;height:.85em;border-radius:5px;background:var(--mint-d);transform:rotate(26deg)}
+.stores{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.store{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 18px 0 14px;border-radius:12px;background:#000;color:#fff;transition:background .2s}
+.store:hover{background:#26302d}
+.store svg{width:26px;height:26px}.store span{display:flex;flex-direction:column;line-height:1.1}.store small{font-size:12px}.store b{font-size:17px;font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:12px 26px}.links a{padding-block:4px}
+.shots{position:relative;background:var(--mint-t);min-height:560px;overflow:hidden}
+.shots img{position:absolute;width:min(290px,54%);border-radius:34px;border:7px solid #0B0F0E;background:#0B0F0E;box-shadow:0 24px 50px -22px rgba(7,17,14,.5)}
+.shots img:nth-child(1){left:9%;top:60px}
+.shots img:nth-child(2){right:7%;top:190px}
+.shots p{position:absolute;left:0;right:0;bottom:0;padding:10px 20px;font-size:15px;background:var(--mint-t);color:#24443A}
+.esc{color:var(--n-txt);background:var(--ink)}
+.esc .txt p{color:var(--n-soft)}.esc .txt p+p{margin-top:16px}.esc .txt p strong{color:var(--n-txt);font-weight:600}
+.mods{align-self:center;padding:clamp(8px,4vw,56px) clamp(28px,4.4vw,64px) clamp(28px,4.4vw,56px) 0}
+.mods li{display:grid;grid-template-columns:9.2em 1fr;gap:4px 20px;padding:19px 0;border-bottom:1px solid var(--n-line)}
+.mods li:last-child{border:0}
+.mods b{font-family:var(--display);font-weight:600;font-size:21px;letter-spacing:-.015em;color:var(--mint)}
 
-/* ── Descargar ── */
-.ways{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:1040px;margin:0 auto}
-.way{border-radius:var(--r-lg);padding:clamp(28px,4vw,48px);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
-.way .n{font-family:var(--display);font-weight:800;font-size:15px;color:var(--azure);margin-bottom:14px}
-.way h3{margin-bottom:12px}
-.way p{color:var(--muted);margin-bottom:24px}
-.way .note{font-size:14px;color:var(--muted);margin:18px 0 0}
+/* Cómo trabajamos */
+.paso{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;counter-reset:p}
+.paso li{counter-increment:p;border-top:3px solid var(--txt);padding-top:20px;position:relative}
+.paso li::before{content:counter(p);font-family:var(--display);font-weight:600;font-size:20px;color:var(--mint-d)}
+.paso h3{font-size:25px;margin:10px 0 10px;line-height:1.12}
+.paso p{font-size:17px;color:var(--soft)}
+.regla{margin-top:clamp(64px,8vw,112px);background:var(--white);border-radius:28px;padding:clamp(28px,4.4vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px 72px}
+.regla h2{font-size:clamp(32px,3.8vw,50px)}
+.regla dt{font-family:var(--display);font-weight:600;font-size:22px;letter-spacing:-.015em}
+.regla dd{color:var(--soft);margin:4px 0 24px;max-width:36em}.regla dd:last-child{margin-bottom:0}
 
-/* ── Llamado final ── */
-.final{position:relative;background:var(--night);color:var(--n-text);text-align:center;overflow:hidden;isolation:isolate}
-.final .aurora{opacity:.6;inset:10% -10% auto}
-.final h2{font-size:clamp(44px,7vw,92px);letter-spacing:-.05em;max-width:900px;margin:0 auto 22px}
-.final .lead{color:var(--n-muted);margin:0 auto 36px}
-.final .hero-ctas .btn-ghost{color:#fff}
+/* Contacto */
+.cont .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px clamp(40px,7vw,110px)}
+.cont .say{color:var(--n-soft);font-size:20px;margin:22px 0 30px;max-width:27em}
+.cont .dir{font-size:17px;color:var(--n-soft)}.cont .dir a{color:var(--n-txt)}.cont .dir p+p{margin-top:10px}
+form{display:grid;gap:20px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label,legend{display:block;font-weight:500;font-size:16px;margin-bottom:8px}
+fieldset{border:0;min-width:0}
+input[type=text],select,textarea{width:100%;min-height:52px;padding:12px 16px;border-radius:12px;border:1.5px solid #3B574C;background:var(--ink-2);color:var(--n-txt);font-size:17px}
+select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%239FB3AB' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:42px}
+textarea{min-height:124px;resize:vertical}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops label{margin:0;position:relative}
+.ops input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.ops span{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid #3B574C;font-weight:400}
+.ops input:checked+span{background:var(--mint);color:var(--ink);border-color:var(--mint);font-weight:600}
+.ops input:focus-visible+span{outline:3px solid var(--mint);outline-offset:3px}
+.env{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.aviso{font-size:16px;color:var(--n-soft);min-height:1.5em}
 
-/* ── Pie ── */
-footer{background:var(--night);color:var(--n-muted);padding:80px 0 40px;border-top:1px solid var(--n-line);font-size:14.5px}
-.foot{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:36px}
-.foot h4{color:#fff;font-size:14px;font-weight:600;margin-bottom:16px}
-.foot ul{list-style:none;display:flex;flex-direction:column;gap:11px}
-.foot a:hover{color:#fff}
-.foot .about p{margin:16px 0;max-width:320px}
-.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:60px;padding-top:24px;border-top:1px solid var(--n-line);font-size:13px}
-.status{display:inline-flex;align-items:center;gap:8px}
-.status i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(46,230,168,.6);animation:ping 2.4s infinite}
-@keyframes ping{70%{box-shadow:0 0 0 8px rgba(46,230,168,0)}100%{box-shadow:0 0 0 0 rgba(46,230,168,0)}}
+footer{border-top:1px solid var(--n-line);font-size:16px}
+footer .wrap{padding-block:56px 36px}
+.foot{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:36px}
+.foot p{color:var(--n-soft);margin-top:16px;max-width:20em}
+.foot h3{font-family:var(--body);font-size:16px;font-weight:600;letter-spacing:0;margin-bottom:10px}
+.foot li a{display:inline-block;padding:5px 0;color:var(--n-soft)}.foot li a:hover{color:var(--mint)}
+.fin{margin-top:44px;padding-top:22px;border-top:1px solid var(--n-line);color:var(--n-soft)}
 
-/* ── Aparición al hacer scroll ── */
-.reveal{opacity:0;transform:translateY(36px);filter:blur(6px);transition:opacity 1s var(--ease),transform 1s var(--ease),filter 1s var(--ease)}
-.reveal.in{opacity:1;transform:none;filter:none}
-.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
-
-/* ── Responsive ── */
 @media (max-width:1020px){
-  .nav-links,.nav-login{display:none}
-  .menu-btn{display:inline-flex}
-  .bento{grid-template-columns:1fr 1fr}
-  .c-wa,.c-cal,.c-link,.c-rep,.c-team,.c-ai{grid-column:span 2;grid-row:auto}
-  .c-cal{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding-bottom:0}
-  .c-cal .shot{margin:0;width:100%;align-self:end}
-  .plans{grid-template-columns:1fr;max-width:520px;margin:0 auto}
-  .vip-head{grid-template-columns:1fr}
-  .foot{grid-template-columns:1fr 1fr}
-  .foot .about{grid-column:span 2}
-  .fc-1,.fc-2{display:none}
+  .nav nav{display:none}
+  .menu{display:block}
+  .menu summary{list-style:none;width:44px;height:44px;display:grid;place-items:center;cursor:pointer}
+  .menu summary::-webkit-details-marker{display:none}
+  .menu[open] ul{position:absolute;left:0;right:0;top:70px;background:var(--ink);border-bottom:1px solid var(--n-line);padding:10px var(--gut) 24px;max-height:calc(100dvh - 70px);overflow:auto}
+  .menu li a{display:block;padding:14px 0;font-family:var(--display);font-size:24px;font-weight:600;letter-spacing:-.02em;border-bottom:1px solid var(--n-line)}
+  .hero .wrap,.cont .wrap,.card,.regla,.top{grid-template-columns:minmax(0,1fr)}
+  .flow{max-width:620px;width:100%}
+  .serv li{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.serv .ej{grid-column:2}
+  .mods{padding:0 clamp(28px,4.4vw,64px) clamp(28px,4.4vw,56px)}
+  .paso{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr 1fr}.foot>:first-child{grid-column:1/-1}
 }
-@media (max-width:760px){
-  body{font-size:16px}
-  .nav .bar{gap:12px}
-  .nav-right{gap:6px}
-  .nav .btn{min-height:36px;padding:0 14px;font-size:13.5px}
-  .logo{font-size:18px}
-  .hero{padding-top:120px}
-  .stage{height:clamp(380px,118vw,560px);margin-top:50px}
-  .stage .p-left,.stage .p-right{--w:clamp(150px,40vw,200px)}
-  .stage .p-left{transform:translateX(calc(-50% - 31vw)) translateY(60px) rotateY(16deg) rotateZ(-4deg)}
-  .stage .p-right{transform:translateX(calc(-50% + 31vw)) translateY(60px) rotateY(-16deg) rotateZ(4deg)}
-  .stage .p-main{--w:clamp(200px,54vw,260px)}
-  .story-grid{grid-template-columns:1fr}
-  .story-phone{position:sticky;top:70px;height:auto;z-index:2;margin-bottom:-40px}
-  .story-phone .phone{--w:200px}
-  .steps{gap:60vh;padding:40vh 0 30vh}
-  .step{background:rgba(5,5,8,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--n-line);border-radius:20px;padding:22px;position:relative;z-index:3}
-  .bento{grid-template-columns:1fr}
-  .c-wa,.c-cal,.c-link,.c-rep,.c-team,.c-ai{grid-column:auto}
-  .c-wa,.c-cal,.c-rep{grid-template-columns:1fr}
-  .c-cal .shot{width:72%;margin:10px auto 0}
-  .c-rep .shot{width:72%;margin:0 auto}
-  .vs{grid-template-columns:1fr}
-  .tabs{justify-content:flex-start}
-  .panel{grid-template-columns:1fr}
-  .panel-visual{order:-1}
-  .vip-perks,.vip-plans{grid-template-columns:1fr}
-  .ways{grid-template-columns:1fr}
-  .faq-list details p{padding-right:0}
-  .foot{grid-template-columns:1fr}
-  .foot .about{grid-column:auto}
+@media (max-width:640px){
+  html{scroll-padding-top:62px}
+  body{font-size:17px}
+  .nav .wrap{gap:12px;height:62px}.menu[open] ul{top:62px}
+  .nav .end{gap:8px}.nav .end>a:first-child{display:none}
+  .nav .btn{padding:0 14px}.nav .lg{display:none}
+  .acts .btn{flex:1 1 100%}
+  .tabs{margin-inline:calc(var(--gut)*-1);padding-inline:var(--gut)}
+  .in{gap:8px 8%}.in span{font-size:15px}
+  .in span:nth-child(3){margin-inline:6px -6px}.in span:nth-child(4){margin-inline:-6px 6px}
+  .serv li{grid-template-columns:minmax(0,1fr);padding:26px 0}.serv .ej{grid-column:1}
+  .shots{min-height:440px}.shots img{border-width:5px;border-radius:26px}.shots img:nth-child(1){top:36px;left:6%}.shots img:nth-child(2){top:120px;right:6%}
+  .mods li{grid-template-columns:1fr}
+  .paso,.f2{grid-template-columns:minmax(0,1fr)}.paso{gap:30px}
+  .env .btn{flex:1 1 100%}
 }
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-  .reveal{opacity:1;transform:none;filter:none}
-  .hero h1 .line>span{transform:none}
-  .msg{opacity:1;transform:none}
-  .manifesto .w{color:var(--ink)}
-}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.vee .p{display:none}*{transition:none!important}}
 </style>
 <script src="/meta-pixel.js"></script>
 </head>
@@ -604,673 +252,277 @@ footer{background:var(--night);color:var(--n-muted);padding:80px 0 40px;border-t
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <linearGradient id="g-aurora" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2EE6A8"/><stop offset=".5" stop-color="#3B82F6"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.38-.92-2.39-3.68zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.75-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></symbol>
     <symbol id="i-play" viewBox="0 0 24 24"><path fill="#00D7FE" d="M3.7 2.4c-.3.3-.5.8-.5 1.3v16.6c0 .5.2 1 .5 1.3l9.4-9.6z"/><path fill="#FFCE00" d="m16.3 15.2-3.2-3.2 3.2-3.2 3.9 2.2c1.1.6 1.1 1.6 0 2.2z"/><path fill="#00F076" d="M13.1 12 3.7 2.4c.4-.4 1-.4 1.7 0l10.9 6.4z"/><path fill="#F63448" d="m13.1 12 3.2 3.2-10.9 6.4c-.7.4-1.3.4-1.7 0z"/></symbol>
     <symbol id="i-logo" viewBox="0 0 32 32"><rect x="1" y="1" width="30" height="30" rx="9" fill="#0B0B10" stroke="url(#g-aurora)" stroke-width="1.6"/><path d="M9.5 9.5 15.6 22" stroke="#2EE6A8" stroke-width="3.4" stroke-linecap="round"/><path d="M22.5 9.5 16.2 22.3" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></symbol>
   </defs>
 </svg>
+<a class="skip" href="#soluciones">Saltar al contenido</a>
 
-<a class="sr-only" href="#features">Saltar al contenido</a>
-
-<header class="nav" id="nav">
-  <div class="container bar">
+<header class="nav dark">
+  <div class="wrap">
     <a href="/" class="logo" aria-label="VYLTA, inicio"><svg aria-hidden="true"><use href="#i-logo"/></svg>VYLTA</a>
-    <nav class="nav-links" aria-label="Principal">
-      <a href="#features">Características</a>
-      <a href="#como-funciona">Cómo funciona</a>
-      <a href="#for-who">Para tu giro</a>
-      <a href="#pricing">Planes</a>
-      <a href="#faq">Preguntas</a>
-      <a href="https://app.vylta.lat/embajador">Embajadores</a>
+    <nav aria-label="Principal">
+      <a href="#soluciones">Soluciones</a>
+      <a href="#sectores">Sectores</a>
+      <a href="#productos">Productos</a>
+      <a href="#trabajo">Cómo trabajamos</a>
+      <a href="/agenda">App de citas</a>
     </nav>
-    <div class="nav-right">
-      <a class="nav-login" href="https://app.vylta.lat/login">Iniciar sesión</a>
-      <a class="btn btn-light" href="https://app.vylta.lat/login">Comenzar gratis</a>
-      <button class="menu-btn" id="menu-open" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      </button>
+    <div class="end">
+      <a href="https://app.vylta.lat/login">Entrar a la app</a>
+      <a class="btn b-mint" href="#contacto" aria-label="Cuéntanos tu proyecto">Cuéntanos<span class="lg">tu proyecto</span></a>
+      <details class="menu" id="menu">
+        <summary aria-label="Menú"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
+        <ul>
+          <li><a href="#soluciones">Soluciones</a></li>
+          <li><a href="#sectores">Sectores</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#trabajo">Cómo trabajamos</a></li>
+          <li><a href="/agenda">App de citas</a></li>
+          <li><a href="https://app.vylta.lat/login">Entrar a la app</a></li>
+        </ul>
+      </details>
     </div>
   </div>
 </header>
-<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-  <button class="close" id="menu-close" aria-label="Cerrar menú">×</button>
-  <a href="#features">Características</a>
-  <a href="#como-funciona">Cómo funciona</a>
-  <a href="#for-who">Para tu giro</a>
-  <a href="#pricing">Planes</a>
-  <a href="#faq">Preguntas</a>
-  <a href="#descargar">Descargar</a>
-  <a href="https://app.vylta.lat/embajador">Embajadores</a>
-  <a href="https://app.vylta.lat/login">Iniciar sesión</a>
-  <a class="btn btn-glow" href="https://app.vylta.lat/login">Comenzar gratis</a>
-</div>
 
 <main>
-<!-- ═══ Hero ═══ -->
-<section class="hero" aria-labelledby="hero-title">
-  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-  <div class="grid-fx" aria-hidden="true"></div>
-  <div class="container hero-copy">
-    <a class="chip fade-in" href="#descargar">Ya en App Store y Google Play <b>Descargar</b></a>
-    <h1 id="hero-title">
-      <span class="line"><span>Tu agenda llena.</span></span>
-      <span class="line"><span class="grad">Cada cliente regresa.</span></span>
-    </h1>
-    <p class="lead fade-in">VYLTA agenda tus citas, confirma y recuerda a tus clientes por WhatsApp de forma automática y te dice cuánto ganas. Hecho para <span class="rotator" id="rotator">barberías</span> que quieren crecer.</p>
-    <div class="hero-ctas fade-in">
-      <a class="btn btn-glow" href="https://app.vylta.lat/login">Comenzar gratis</a>
-      <a class="btn btn-ghost" href="#como-funciona" style="color:#fff">Ver cómo funciona</a>
+<section class="hero dark" aria-labelledby="t1">
+  <div class="wrap">
+    <div>
+      <h1 id="t1">Software con <em>inteligencia artificial</em>, hecho para tu operación.</h1>
+      <p class="sub">VYLTA desarrolla software, automatizaciones y soluciones de inteligencia artificial para gobierno, empresas e instituciones en México.</p>
+      <div class="acts">
+        <a class="btn b-mint" href="#contacto">Cuéntanos tu proyecto</a>
+        <a class="btn b-line" href="#soluciones">Ver qué hacemos</a>
+      </div>
+      <p class="appline">¿Buscas la app para agendar citas? <a class="lnk" href="/agenda">Ir a la app VYLTA</a></p>
     </div>
-    <div class="reassure fade-in">
-      <span><svg width="16" height="16"><use href="#i-check"/></svg>Sin tarjeta de crédito</span>
-      <span><svg width="16" height="16"><use href="#i-check"/></svg>Configuración en 2 minutos</span>
-      <span><svg width="16" height="16"><use href="#i-check"/></svg>Cancela cuando quieras</span>
-    </div>
-    <div class="stores fade-in">
-      <a class="store" href="https://apps.apple.com/mx/app/vylta-agenda-de-citas/id6785107195"><svg aria-hidden="true"><use href="#i-apple"/></svg><span><small>Descárgala en</small><b>App Store</b></span></a>
-      <a class="store" href="https://play.google.com/store/apps/details?id=lat.vylta.app"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>Disponible en</small><b>Google Play</b></span></a>
-    </div>
-  </div>
 
-  <div class="stage" id="stage" aria-hidden="true">
-    <div class="phone p-left"><img src="/assets/app/app-02.webp" alt="" width="640" height="1379" loading="lazy" decoding="async"></div>
-    <div class="phone p-main"><img src="/assets/app/app-01.webp" alt="" width="640" height="1379" fetchpriority="high" decoding="async"></div>
-    <div class="phone p-right"><img src="/assets/app/app-04.webp" alt="" width="640" height="1379" loading="lazy" decoding="async"></div>
-    <div class="float-card fc-1"><span class="ic" style="background:#25D366"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.8-.2 1.4z"/></svg></span><span>Recordatorio enviado<small>María López · mañana 10:30 am</small></span></div>
-    <div class="float-card fc-2"><span class="ic" style="background:var(--aurora)"><svg width="18" height="18"><use href="#i-check"/></svg></span><span>Nueva cita reservada<small>Desde tu link · Corte + barba</small></span></div>
+    <div class="flow">
+      <div class="tabs" role="tablist" aria-label="Ejemplos de uso">
+        <button role="tab" id="f0" aria-controls="panel" aria-selected="true">Atención</button>
+        <button role="tab" id="f1" aria-controls="panel" aria-selected="false" tabindex="-1">Trámites</button>
+        <button role="tab" id="f2" aria-controls="panel" aria-selected="false" tabindex="-1">Reportes</button>
+        <button role="tab" id="f3" aria-controls="panel" aria-selected="false" tabindex="-1">Planeación</button>
+      </div>
+      <div id="panel" role="tabpanel" aria-labelledby="f0">
+        <div class="in" id="in"><span>Mensajes</span><span>Correos</span><span>Dudas repetidas</span><span>Quejas</span></div>
+        <svg class="vee" viewBox="0 0 600 262" aria-hidden="true"><path class="l" d="M48 0V14L257 214V262" style="opacity:0.34"/><path class="l" d="M75 0V14L263.5 214V262" style="opacity:0.67"/><path class="l" d="M102 0V14L270 214V262" style="opacity:1.00"/><path class="l" d="M129 0V14L276.5 214V262" style="opacity:0.56"/><path class="l" d="M156 0V14L283 214V262" style="opacity:0.89"/><path class="l" d="M183 0V14L289.5 214V262" style="opacity:0.45"/><path class="l" d="M210 0V14L296 214V262" style="opacity:0.78"/><path class="r" d="M552 0V14L343 214V262" style="opacity:0.45"/><path class="r" d="M525 0V14L336.5 214V262" style="opacity:0.78"/><path class="r" d="M498 0V14L330 214V262" style="opacity:0.34"/><path class="r" d="M471 0V14L323.5 214V262" style="opacity:0.67"/><path class="r" d="M444 0V14L317 214V262" style="opacity:1.00"/><path class="r" d="M417 0V14L310.5 214V262" style="opacity:0.56"/><path class="r" d="M390 0V14L304 214V262" style="opacity:0.89"/><path class="p l" pathLength="100" d="M48 0V14L257 214V262" style="animation-duration:3.20s;animation-delay:-0.0s"/><path class="p l" pathLength="100" d="M102 0V14L270 214V262" style="animation-duration:4.46s;animation-delay:-2.6s"/><path class="p l" pathLength="100" d="M156 0V14L283 214V262" style="animation-duration:5.72s;animation-delay:-5.2s"/><path class="p l" pathLength="100" d="M210 0V14L296 214V262" style="animation-duration:4.04s;animation-delay:-7.8s"/><path class="p r" pathLength="100" d="M525 0V14L336.5 214V262" style="animation-duration:3.62s;animation-delay:-2.0s"/><path class="p r" pathLength="100" d="M471 0V14L323.5 214V262" style="animation-duration:4.88s;animation-delay:-4.6s"/><path class="p r" pathLength="100" d="M417 0V14L310.5 214V262" style="animation-duration:3.20s;animation-delay:-7.2s"/></svg>
+        <div class="out" id="out" aria-live="polite"><b>Una respuesta a tiempo</b><p>El asistente contesta lo común y pasa a una persona lo que necesita criterio.</p></div>
+      </div>
+      <p class="nota">Ejemplos de lo que se puede construir.</p>
+    </div>
   </div>
 </section>
 
-<div class="trust" aria-label="Tecnología">
-  <div class="container">
-    <p>Construido sobre tecnología de clase mundial</p>
-    <div class="trust-row">
-      <span>WhatsApp Business</span><span>Stripe</span><span>Supabase</span><span>Cloudflare</span><span>Datos en LATAM</span><span>🇲🇽 Hecho en México</span>
+<section class="sec" id="soluciones" aria-labelledby="t2">
+  <div class="wrap">
+    <div class="top">
+      <h2 id="t2">Del problema al sistema funcionando.</h2>
+      <p>Puede ser una sola pieza o la solución completa. Partimos de lo que necesitas resolver, no de una plantilla.</p>
     </div>
-  </div>
-</div>
-
-<!-- ═══ Manifiesto ═══ -->
-<section class="manifesto" aria-label="Lo que hace VYLTA">
-  <div class="container">
-    <p id="manifesto">Cada cita, confirmada. Cada recordatorio, enviado a tiempo. Cada peso, a la vista. Y cada cliente, de regreso.</p>
+    <ul class="serv">
+      <li><h3>Desarrollo de software</h3><p>Sistemas web y aplicaciones móviles diseñados alrededor de cómo trabaja tu organización.</p><p class="ej">Portales, aplicaciones para iPhone y Android, sistemas internos.</p></li>
+      <li><h3>Automatizaciones</h3><p>Las tareas que hoy se repiten a mano pasan solas, en orden y con registro de lo que se hizo.</p><p class="ej">Avisos, seguimientos, captura de datos, generación de documentos.</p></li>
+      <li><h3>Asistentes y agentes de IA</h3><p>Inteligencia artificial que lee, clasifica, responde y prepara el trabajo para que una persona lo apruebe.</p><p class="ej">Atención a usuarios, revisión de documentos, consulta de información interna.</p></li>
+      <li><h3>Tableros y análisis</h3><p>Tu información reunida en un solo lugar, con lo que cambió y lo que conviene atender primero.</p><p class="ej">Indicadores, alertas, reportes para dirección, escenarios.</p></li>
+      <li><h3>Integración de sistemas</h3><p>Conectamos las herramientas que ya usas para que dejes de copiar datos de una a otra.</p><p class="ej">Hojas de cálculo, WhatsApp, pagos, bases de datos, sistemas existentes.</p></li>
+    </ul>
   </div>
 </section>
 
-<!-- ═══ Cómo funciona ═══ -->
-<section class="story section" id="como-funciona" aria-labelledby="story-title">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Cómo funciona</span>
-      <h2 id="story-title">Tú atiendes. <span class="grad">VYLTA hace el resto.</span></h2>
-      <p class="lead">Desde que tu cliente agenda hasta que llega a su cita, todo pasa solo. Así se ve del otro lado del celular.</p>
+<section class="sec sect" id="sectores" aria-labelledby="t3">
+  <div class="wrap">
+    <h2 id="t3">Para el sector público y el privado.</h2>
+    <p class="say">Brindamos soluciones de inteligencia artificial para gobierno, empresas e instituciones educativas. Son solo algunos: si hay un proceso que mejorar, hay algo que construir.</p>
+    <ul class="wall" aria-label="Sectores">
+      <li>Gobierno</li><li>Empresas</li><li>Educación</li><li>Salud</li><li>Comercio</li><li>Servicios</li><li>Industria</li><li>Y el tuyo</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="productos" aria-labelledby="t4">
+  <div class="wrap">
+    <div class="top">
+      <h2 id="t4">También creamos nuestros propios productos.</h2>
+      <p>Uno ya está en las tiendas y trabajando. El otro viene en camino.</p>
     </div>
-    <div class="story-grid">
-      <div class="story-phone" aria-hidden="true">
-        <div class="phone">
-          <div class="screen-wa">
-            <div class="wa-top"><span class="av">VY</span><span>VYLTA · Barbería Don Luis<small>cuenta de empresa</small></span></div>
-            <div class="wa-body">
-              <span class="msg sys" data-step="1">Hoy</span>
-              <span class="msg in" data-step="1">Hola Carlos 👋 Tu cita quedó agendada: <b>Corte + barba</b>, jueves 4:30 pm con Luis.<time>4:12 pm</time></span>
-              <span class="msg out" data-step="2">¡Perfecto, ahí estaré! 🙌<time>4:13 pm</time></span>
-              <span class="msg sys" data-step="3">Miércoles</span>
-              <span class="msg in" data-step="3">⏰ Recordatorio: mañana a las 4:30 pm tienes tu cita en Barbería Don Luis. ¿Confirmas?<time>4:30 pm</time></span>
-              <span class="msg out" data-step="3">Confirmo ✅<time>4:41 pm</time></span>
-              <span class="msg in" data-step="4">Te esperamos en 2 horas. Si necesitas cambiar tu cita, hazlo aquí: book.vylta.lat<time>2:30 pm</time></span>
-            </div>
+    <div class="prod">
+      <article class="card app" id="app">
+        <div class="txt">
+          <p class="estado">Disponible en iPhone, Android y web</p>
+          <h3>VYLTA, la app que cuida tu agenda</h3>
+          <p>Para barberías, estéticas, spas, consultorios y cualquier negocio que trabaja con citas.</p>
+          <ul class="que">
+            <li>Tus clientes reservan solos desde tu enlace, a cualquier hora.</li>
+            <li>Confirma y recuerda cada cita por WhatsApp, de forma automática.</li>
+            <li>Te muestra ingresos, clientes y servicios en reportes claros.</li>
+            <li>Un asistente con inteligencia artificial resuelve tus dudas de uso.</li>
+          </ul>
+          <div class="stores">
+            <a class="store" href="https://apps.apple.com/mx/app/vylta-agenda-de-citas/id6785107195"><svg aria-hidden="true"><use href="#i-apple"/></svg><span><small>Descárgala en</small><b>App Store</b></span></a>
+            <a class="store" href="https://play.google.com/store/apps/details?id=lat.vylta.app"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>Disponible en</small><b>Google Play</b></span></a>
+          </div>
+          <div class="links">
+            <a class="lnk" href="/agenda">Conocer la app</a>
+            <a class="lnk" href="/agenda#pricing">Planes y precios</a>
+            <a class="lnk" href="https://app.vylta.lat/register?src=landing">Crear cuenta gratis</a>
           </div>
         </div>
-      </div>
-      <div class="steps">
-        <article class="step" data-step="1">
-          <span class="num">1</span>
-          <h3>Tu cliente agenda solo.</h3>
-          <p>Comparte tu link <code>book.vylta.lat/tu-negocio</code> en Instagram, WhatsApp o Google Maps. Ve tus servicios, precios y horarios libres, y aparta su lugar a cualquier hora.</p>
-        </article>
-        <article class="step" data-step="2">
-          <span class="num">2</span>
-          <h3>Confirmación al instante.</h3>
-          <p>En cuanto agenda le llega un WhatsApp real desde un número de empresa certificado por Meta. Sin que tú escribas nada.</p>
-        </article>
-        <article class="step" data-step="3">
-          <span class="num">3</span>
-          <h3>Recordatorios que sí llegan.</h3>
-          <p>24 horas y 2 horas antes, VYLTA le recuerda su cita. Menos lugares vacíos, menos clientes que “se olvidaron”.</p>
-        </article>
-        <article class="step" data-step="4">
-          <span class="num">4</span>
-          <h3>Llega, cobras y lo ves todo.</h3>
-          <p>Tu día, tu caja y tus clientes frecuentes en una sola pantalla. Decisiones con números, no con corazonadas.</p>
-        </article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ Características ═══ -->
-<section class="section" id="features" aria-labelledby="features-title">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Características</span>
-      <h2 id="features-title">Todo lo que necesitas.<br><span class="grad">Nada que te estorbe.</span></h2>
-      <p class="lead">Una app completa que reemplaza la libreta, las llamadas y los olvidos. Diseñada para el dueño del negocio.</p>
-    </div>
-    <div class="bento">
-      <article class="card c-wa reveal">
-        <div>
-          <span class="ic" style="background:#25D366"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.8-.2 1.4z"/></svg></span>
-          <h3>WhatsApp Business, en automático</h3>
-          <p>Confirmación al agendar, recordatorio 24 h antes y otro 2 h antes. Plantillas certificadas por Meta. Cero clientes que se olvidan, cero ventas perdidas.</p>
-          <div class="tags"><span class="tag">Confirmación</span><span class="tag">24 h antes</span><span class="tag">2 h antes</span></div>
-        </div>
-        <div class="wa-mini" aria-hidden="true">
-          <div class="b">Hola María 💚 Tu cita de manicure es mañana a las 10:30 am. ¿Confirmas?<small>10:42</small></div>
-          <div class="b me">¡Confirmo, gracias! 🙏<small>10:43 ✓✓</small></div>
-          <div class="b">¡Listo! Te esperamos 💅<small>10:43</small></div>
+        <div class="shots">
+          <img src="/assets/app/app-01.webp" width="640" height="1379" loading="lazy" decoding="async" alt="Pantalla de inicio de la app VYLTA con las citas del día">
+          <img src="/assets/app/app-04.webp" width="640" height="1379" loading="lazy" decoding="async" alt="Pantalla de reportes de la app VYLTA con ingresos, citas y clientes nuevos">
+          <p>Pantallas con datos de ejemplo</p>
         </div>
       </article>
-      <article class="card c-cal reveal d1">
-        <div>
-          <span class="ic" style="background:var(--azure)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>
-          <h3>Calendario inteligente</h3>
-          <p>Detecta choques, bloquea comida y descansos y respeta la duración real de cada servicio.</p>
+
+      <article class="card esc dark" id="escuelas">
+        <div class="txt">
+          <p class="estado dev" style="color:var(--n-txt)">En desarrollo</p>
+          <h3>Inteligencia estratégica para escuelas</h3>
+          <p>Una plataforma para directores de colegios y universidades. Reúne lo que pasa en el mercado y dentro de la escuela, y lo convierte en decisiones: <strong>qué hacer, cómo hacerlo y para qué.</strong></p>
+          <p>Empezamos por Querétaro. Si diriges una institución, puedes conocerla antes de su lanzamiento.</p>
+          <a class="btn b-line" style="margin-top:28px" href="#contacto" data-pre="escuela">Quiero conocerla</a>
         </div>
-        <img class="shot" src="/assets/app/app-02.webp" alt="Calendario de citas de VYLTA en el celular" width="640" height="1379" loading="lazy">
-      </article>
-      <article class="card c-link reveal">
-        <span class="ic" style="background:var(--violet)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span>
-        <h3>Tu link de citas</h3>
-        <p>Tu propia página para que tus clientes agenden solos, a cualquier hora. Ponla en tu bio de Instagram, en WhatsApp o en Google Maps.</p>
-        <span class="url-pill"><i></i>book.vylta.lat/tu-negocio</span>
-      </article>
-      <article class="card c-rep reveal d1">
-        <div>
-          <span class="ic" style="background:var(--ink)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
-          <h3>Reportes en vivo</h3>
-          <p>Ingresos, ticket promedio, clientes nuevos y servicios estrella. Cada decisión, con datos.</p>
-        </div>
-        <img class="shot" src="/assets/app/app-04.webp" alt="Reportes ejecutivos de VYLTA" width="640" height="1379" loading="lazy">
-      </article>
-      <article class="card c-team reveal">
-        <span class="ic" style="background:#F59E0B"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"/></svg></span>
-        <h3>Tu equipo, en orden</h3>
-        <p>Hasta 5 colaboradores con horarios y bloqueos propios y citas simultáneas. Cada quien ve lo suyo (plan Luxury).</p>
-      </article>
-      <article class="card c-ai reveal d1">
-        <span class="ic" style="background:var(--aurora)"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8zM19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9z"/></svg></span>
-        <h3>Asistente con IA, 24/7</h3>
-        <p>¿Cómo configuro algo? Pregúntale y te responde al instante, en español (Premium y Luxury).</p>
+        <ul class="mods" aria-label="Módulos">
+          <li><b>Mercado</b><span>¿Cómo estamos frente a otras escuelas?</span></li>
+          <li><b>Ingresos</b><span>¿Dónde se está perdiendo dinero?</span></li>
+          <li><b>Retención</b><span>¿Qué familias podrían irse y por qué?</span></li>
+          <li><b>Gemelo digital</b><span>¿Qué pasaría si cambiamos la colegiatura?</span></li>
+          <li><b>Ejecución</b><span>¿Quién hace qué, y está funcionando?</span></li>
+        </ul>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ═══ Antes / después ═══ -->
-<section class="section" style="padding-top:0" aria-labelledby="vs-title">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">El antes y el después</span>
-      <h2 id="vs-title">¿Sigues agendando en una libreta?</h2>
-      <p class="lead">El problema no es que no sepas administrar tu negocio. Es la herramienta.</p>
+<section class="sec" id="trabajo" style="padding-top:0;scroll-margin-top:40px" aria-labelledby="t5">
+  <div class="wrap">
+    <div class="top">
+      <h2 id="t5">Lo ves funcionar antes de construirlo completo.</h2>
+      <p>Avanzamos por etapas, para que cada decisión la tomes con algo en la mano.</p>
     </div>
-    <div class="vs">
-      <div class="vs-col vs-before reveal">
-        <h3>Sin VYLTA</h3>
-        <ul>
-          <li><svg width="18" height="18"><use href="#i-x"/></svg>Anotas en libreta o WhatsApp y se te pierden citas</li>
-          <li><svg width="18" height="18"><use href="#i-x"/></svg>Recuerdas a cada cliente, uno por uno</li>
-          <li><svg width="18" height="18"><use href="#i-x"/></svg>Dos clientes llegan a la misma hora</li>
-          <li><svg width="18" height="18"><use href="#i-x"/></svg>No sabes cuánto cobraste el mes pasado</li>
-          <li><svg width="18" height="18"><use href="#i-x"/></svg>Te escriben a las 11 pm para pedir cita</li>
-        </ul>
-      </div>
-      <div class="vs-col vs-after reveal d1">
-        <h3><svg width="26" height="26" aria-hidden="true"><use href="#i-logo"/></svg>Con VYLTA</h3>
-        <ul>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg>Calendario digital con validación automática</li>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg>Recordatorios por WhatsApp a todos, solos</li>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg>El sistema bloquea los choques antes de que pasen</li>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg>Reportes claros: ingresos, asistencia y servicios top</li>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg>Tus clientes agendan solos en tu link, a cualquier hora</li>
-        </ul>
-      </div>
+    <ol class="paso">
+      <li><h3>Entendemos el problema</h3><p>Revisamos contigo cómo se hace hoy el trabajo y dónde se atora.</p></li>
+      <li><h3>Te mostramos un prototipo</h3><p>Una versión que puedes abrir y probar, para corregir a tiempo.</p></li>
+      <li><h3>Construimos y conectamos</h3><p>Desarrollamos el sistema y lo unimos a las herramientas que ya usas.</p></li>
+      <li><h3>Acompañamos y mejoramos</h3><p>Se ajusta con el uso real de tu equipo, no con suposiciones.</p></li>
+    </ol>
+    <div class="regla">
+      <h2>La IA propone. Tu gente decide.</h2>
+      <dl>
+        <dt>Siempre hay una persona a cargo</dt><dd>Las decisiones importantes pasan por alguien de tu equipo antes de ejecutarse.</dd>
+        <dt>Tu información es tuya</dt><dd>Cada quien ve solo lo que le corresponde, y tú decides qué datos se usan.</dd>
+        <dt>Datos y supuestos, por separado</dt><dd>Cuando algo es una estimación, el sistema lo dice. Sin cifras de adorno.</dd>
+      </dl>
     </div>
   </div>
 </section>
 
-<!-- ═══ Para tu giro ═══ -->
-<section class="section giro" id="for-who" aria-labelledby="giro-title">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Para tu giro</span>
-      <h2 id="giro-title">Hecho a la medida<br><span class="grad">de tu negocio.</span></h2>
-      <p class="lead">Producto real, sin maquillaje. Elige tu giro y mira lo que vas a usar desde el primer día.</p>
-    </div>
-    <div class="tabs reveal" role="tablist" aria-label="Elige tu giro">
-      <button class="tab" role="tab" id="t-barber" aria-controls="p-barber" aria-selected="true">Barberías</button>
-      <button class="tab" role="tab" id="t-beauty" aria-controls="p-beauty" aria-selected="false" tabindex="-1">Estéticas y uñas</button>
-      <button class="tab" role="tab" id="t-spa" aria-controls="p-spa" aria-selected="false" tabindex="-1">Spas</button>
-      <button class="tab" role="tab" id="t-clinic" aria-controls="p-clinic" aria-selected="false" tabindex="-1">Consultorios</button>
-    </div>
-
-    <div class="panel reveal" role="tabpanel" id="p-barber" aria-labelledby="t-barber">
-      <div>
-        <p class="kicker">Barberías y salones</p>
-        <h3>Tu día completo de un vistazo, sin libreta.</h3>
-        <p>Cortes de 30 minutos, alto volumen, clientes sin cita. VYLTA te muestra cuántas citas tienes hoy, cuánto llevas cobrado y qué sigue, antes de tomar las tijeras.</p>
-        <ul class="checks">
-          <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Cero faltas sorpresa:</b> confirmación al agendar y recordatorios por WhatsApp 24 h y 2 h antes.</span></li>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Agenda que se llena sola:</b> tu link en la bio de Instagram trabaja mientras cortas.</span></li>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Caja clara:</b> cobrado hoy y esta semana, sin sumar tickets a mano.</span></li>
-        </ul>
-        <div class="panel-actions"><a class="btn btn-ink" href="https://app.vylta.lat/login">Empezar gratis</a><a class="link-arrow" href="/barberia">VYLTA para barberías <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
-      </div>
-      <div class="panel-visual"><div class="phone"><img src="/assets/app/app-01.webp" alt="Pantalla de inicio de VYLTA con las citas del día" width="640" height="1379" loading="lazy"></div></div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-beauty" aria-labelledby="t-beauty" hidden>
-      <div>
-        <p class="kicker">Estéticas y uñas</p>
-        <h3>Tu catálogo, con precios que venden por ti.</h3>
-        <p>Polygel, acrílico, gelish, faciales: cada servicio con su duración y precio. Tus clientas eligen y agendan solas; tú solo confirmas.</p>
-        <ul class="checks">
-          <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Servicios largos bien bloqueados:</b> 120 minutos son 120 minutos; nada se encima.</span></li>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Precios visibles:</b> menos “¿cuánto cuesta?” por mensaje, más citas pagadas.</span></li>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Recordatorios automáticos:</b> tus clientas llegan y tu tiempo se respeta.</span></li>
-        </ul>
-        <div class="panel-actions"><a class="btn btn-ink" href="https://app.vylta.lat/login">Empezar gratis</a><a class="link-arrow" href="/estetica">VYLTA para estéticas <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
-      </div>
-      <div class="panel-visual"><div class="phone"><img src="/assets/app/app-03.webp" alt="Lista de clientes en VYLTA" width="640" height="1379" loading="lazy"></div></div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-spa" aria-labelledby="t-spa" hidden>
-      <div>
-        <p class="kicker">Spas y bienestar</p>
-        <h3>Decisiones con números, no con corazonadas.</h3>
-        <p>Ingresos del mes, ticket promedio, clientes nuevos y comparativa contra el periodo anterior. Tu spa merece reportes de empresa grande.</p>
-        <ul class="checks">
-          <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Reportes ejecutivos en vivo:</b> qué tratamientos dejan más y cuándo.</span></li>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Clientes recurrentes:</b> quién regresa y quién necesita un empujón.</span></li>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Exporta a CSV</b> cuando tu contador lo pida. Un clic.</span></li>
-        </ul>
-        <div class="panel-actions"><a class="btn btn-ink" href="https://app.vylta.lat/login">Empezar gratis</a><a class="link-arrow" href="/spa">VYLTA para spas <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
-      </div>
-      <div class="panel-visual"><div class="phone"><img src="/assets/app/app-04.webp" alt="Reportes de ingresos en VYLTA" width="640" height="1379" loading="lazy"></div></div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-clinic" aria-labelledby="t-clinic" hidden>
-      <div>
-        <p class="kicker">Consultorios y clínicas</p>
-        <h3>Pacientes que sí llegan a su cita.</h3>
-        <p>Dental, dermatología, nutrición, psicología o fisio: cada ausencia es tiempo clínico perdido. VYLTA confirma y recuerda por WhatsApp para que tu agenda se respete.</p>
-        <ul class="checks">
-          <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Menos inasistencias:</b> recordatorio 24 h y 2 h antes, automático.</span></li>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Seguimientos que no se pierden:</b> la próxima consulta queda agendada al salir.</span></li>
-          <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Datos protegidos:</b> cifrado en tránsito y en reposo, cumplimiento LFPDPPP.</span></li>
-        </ul>
-        <div class="panel-actions"><a class="btn btn-ink" href="https://app.vylta.lat/login">Empezar gratis</a><a class="link-arrow" href="/consultorio">VYLTA para consultorios <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
-      </div>
-      <div class="panel-visual"><div class="phone"><img src="/assets/app/app-05.webp" alt="Ajustes del negocio en VYLTA" width="640" height="1379" loading="lazy"></div></div>
-    </div>
-
-    <div class="badges-row">
-      <span><svg width="16" height="16"><use href="#i-check"/></svg>WhatsApp Business certificado por Meta</span>
-      <span><svg width="16" height="16"><use href="#i-check"/></svg>Cifrado TLS 1.3 y AES-256</span>
-      <span><svg width="16" height="16"><use href="#i-check"/></svg>Plan gratis para siempre, sin tarjeta</span>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ También en la computadora ═══ -->
-<section class="section desk" aria-labelledby="desk-title">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">En todas tus pantallas</span>
-      <h2 id="desk-title">También en tu computadora.</h2>
-      <p class="lead">La misma cuenta en el celular, la tablet y la computadora. Entra a app.vylta.lat desde cualquier navegador, sin instalar nada.</p>
-    </div>
-    <div class="desk-tabs reveal" role="group" aria-label="Pantallas del panel web">
-      <button type="button" aria-pressed="true" data-src="/assets/crm/crm-dashboard-1600.webp">Panel</button>
-      <button type="button" aria-pressed="false" data-src="/assets/crm/crm-reportes-1600.webp">Reportes</button>
-      <button type="button" aria-pressed="false" data-src="/assets/crm/crm-servicios-1600.webp">Servicios</button>
-    </div>
-    <div class="laptop reveal">
-      <div class="screen"><img id="desk-img" src="/assets/crm/crm-dashboard-1600.webp" alt="Panel web de VYLTA en la computadora" width="1600" height="1000" loading="lazy"></div>
-      <div class="base" aria-hidden="true"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ Planes ═══ -->
-<section class="section" id="pricing" style="background:var(--mist)" aria-labelledby="pricing-title">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Planes</span>
-      <h2 id="pricing-title">Precios claros.<br><span class="grad">Cero sorpresas.</span></h2>
-      <p class="lead">Empieza gratis con el plan Básico y crece a Premium o Luxury cuando estés listo. ¿Quieres acompañamiento del CEO? Mira los planes VIP anuales.</p>
-    </div>
-    <div class="plans">
-      <article class="plan reveal">
-        <h3>Básico</h3>
-        <p class="desc">Para arrancar tu negocio digital con lo esencial.</p>
-        <div class="price"><b>$0</b><span>MXN/mes</span></div>
-        <ul>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Hasta 10 citas al mes</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Catálogo de servicios</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Registro de clientes</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Link público de citas</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Bloqueos de tiempo</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Modo claro y oscuro</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Exportación CSV mensual</li>
-        </ul>
-        <a class="btn btn-ink" href="https://app.vylta.lat/login">Comenzar gratis</a>
-        <p class="fine">Para siempre. Sin tarjeta.</p>
-      </article>
-      <article class="plan featured reveal d1">
-        <span class="ribbon">MÁS POPULAR</span>
-        <h3>Premium</h3>
-        <p class="desc">Para crecer y profesionalizar tu agenda.</p>
-        <div class="price"><b>$399</b><span>MXN/mes</span></div>
-        <ul>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Citas ilimitadas</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>WhatsApp Business automático</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Confirmación al agendar</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Recordatorio 24 h antes</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Recordatorio 2 h antes</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Reportes detallados</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Lista de espera</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Asistente IA 24/7</li>
-        </ul>
-        <a class="btn btn-glow" href="https://buy.stripe.com/7sY5kF5Ym9hm7mw5g938400">Comenzar Premium</a>
-        <p class="fine">Cancela cuando quieras desde la app.</p>
-      </article>
-      <article class="plan reveal d2">
-        <h3>Luxury</h3>
-        <p class="desc">Para equipos, clínicas y spas con varios colaboradores.</p>
-        <div class="price"><b>$799</b><span>MXN/mes</span></div>
-        <ul>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Todo lo de Premium</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Hasta 5 colaboradores</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Citas simultáneas</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Horarios individuales</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Email marketing</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Cumpleaños automáticos</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Recuperación de clientes</li>
-          <li><svg width="16" height="16"><use href="#i-check"/></svg>Soporte prioritario</li>
-        </ul>
-        <a class="btn btn-ink" href="https://buy.stripe.com/8x228t72q65a9uE23X38402">Comenzar Luxury</a>
-        <p class="fine">Ideal para equipos de hasta 5 personas.</p>
-      </article>
-    </div>
-
-    <div class="vip reveal">
-      <div class="vip-head">
-        <div>
-          <span class="eyebrow">Planes VIP · Anuales</span>
-          <h3>Crece con atención de primera.</h3>
-          <p>El CEO y el Socio Director de Operaciones de VYLTA te acompañan directamente: capacitación 1 a 1, sesiones estratégicas y 1 mes gratis por la anualidad completa.</p>
-        </div>
-        <ul class="vip-perks">
-          <li><svg width="15" height="15"><use href="#i-check"/></svg>Comunicación directa con el CEO por WhatsApp</li>
-          <li><svg width="15" height="15"><use href="#i-check"/></svg>Capacitación 1 a 1 sobre la herramienta</li>
-          <li><svg width="15" height="15"><use href="#i-check"/></svg>Sesiones estratégicas de crecimiento</li>
-          <li><svg width="15" height="15"><use href="#i-check"/></svg>Configuración inicial asistida</li>
-          <li><svg width="15" height="15"><use href="#i-check"/></svg>Capacitación personalizada para tu equipo</li>
-          <li><svg width="15" height="15"><use href="#i-check"/></svg>1 colaborador adicional capacitado sin costo</li>
-          <li><svg width="15" height="15"><use href="#i-check"/></svg>Acceso anticipado a nuevas funciones</li>
-          <li><svg width="15" height="15"><use href="#i-check"/></svg>1 mes gratis al pagar la anualidad</li>
-        </ul>
-      </div>
-      <div class="vip-plans">
-        <article class="vip-plan">
-          <span class="tagline">💎 AHORRAS 1 MES</span>
-          <h4>VIP Premium · Anual</h4>
-          <div class="price"><b>$4,390</b><span style="color:#b8af96">MXN/año</span></div>
-          <p class="eq">Equivalente a $399 × 11 meses (1 mes gratis)</p>
-          <p>Todo lo de Premium más acompañamiento personalizado del CEO.</p>
-          <a class="btn btn-gold" href="https://buy.stripe.com/8x2fZjaeCeBGayI7oh38403">Activar VIP Premium</a>
-          <p class="fine">Pago anual seguro · Renovación automática</p>
-        </article>
-        <article class="vip-plan">
-          <span class="tagline">👑 EXCLUSIVO</span>
-          <h4>VIP Luxury · Anual</h4>
-          <div class="price"><b>$8,790</b><span style="color:#b8af96">MXN/año</span></div>
-          <p class="eq">Equivalente a $799 × 11 meses (1 mes gratis)</p>
-          <p>Todo lo de Luxury (5 colaboradores, marketing y más) con acompañamiento total del CEO.</p>
-          <a class="btn btn-gold" href="https://buy.stripe.com/14A7sN5YmgJOdKU23X38404">Activar VIP Luxury</a>
-          <p class="fine">Pago anual seguro · Renovación automática</p>
-        </article>
+<section class="sec cont dark" id="contacto" aria-labelledby="t6">
+  <div class="wrap">
+    <div>
+      <h2 id="t6">¿Qué te gustaría dejar de hacer a mano?</h2>
+      <p class="say">Cuéntanos en pocas líneas. No necesitas saber de tecnología ni tener claro el sistema: con el problema basta.</p>
+      <div class="dir">
+        <p>Proyectos: <a class="lnk" href="mailto:hola@vylta.lat">hola@vylta.lat</a></p>
+        <p>Ayuda con la app: <a class="lnk" href="mailto:soporte@vylta.lat">soporte@vylta.lat</a></p>
+        <p>Querétaro, México</p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ═══ Preguntas ═══ -->
-<section class="section" id="faq" aria-labelledby="faq-title">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Preguntas frecuentes</span>
-      <h2 id="faq-title">Lo que todos preguntan.</h2>
-      <p class="lead">¿Tienes otra duda? Escríbenos a <a class="link-arrow" style="display:inline" href="mailto:hola@vylta.lat">hola@vylta.lat</a>.</p>
-    </div>
-    <div class="faq-list reveal">
-      <details><summary>¿VYLTA es realmente gratis?<i aria-hidden="true">+</i></summary><p>Sí. El Plan Básico es gratis para siempre y te permite gestionar hasta 10 citas al mes con catálogo de servicios, link público y registro de clientes. Sin tarjeta de crédito, sin "trial" que vence, sin sorpresas. Si quieres recordatorios automáticos por WhatsApp o citas ilimitadas, ahí entran los planes Premium ($399 MXN/mes) y Luxury ($799 MXN/mes).</p></details>
-      <details><summary>¿Qué son los planes VIP y en qué se diferencian?<i aria-hidden="true">+</i></summary><p>Los planes VIP Premium ($4,390 MXN/año) y VIP Luxury ($8,790 MXN/año) incluyen todo lo de su plan mensual equivalente, MÁS atención directa del CEO &amp; Socio Director de Operaciones de VYLTA por WhatsApp, capacitación 1-a-1, sesiones estratégicas de crecimiento, configuración inicial asistida y capacitación para tu equipo. Además te regalamos 1 mes GRATIS por pagar la anualidad completa (cobramos solo 11 meses). Es la mejor opción si quieres acompañamiento real para hacer crecer tu negocio con VYLTA, no solo una herramienta. Después de comprar, recibes el contacto directo para agendar tu primera sesión.</p></details>
-      <details><summary>¿Cómo funciona el recordatorio por WhatsApp?<i aria-hidden="true">+</i></summary><p>En los planes Premium, Luxury y VIP, cada vez que un cliente agenda una cita, VYLTA envía automáticamente: 1) un mensaje de confirmación al momento, 2) un recordatorio 24 h antes, y 3) un recordatorio 2 h antes. Los mensajes se mandan desde un número de WhatsApp Business propiedad de VYLTA, certificado oficialmente por Meta a través de 360dialog. Tu cliente recibe un mensaje real de WhatsApp, no un SMS ni un correo.</p></details>
-      <details><summary>¿Necesito tener un sitio web propio?<i aria-hidden="true">+</i></summary><p>No. VYLTA te da un link público (book.vylta.lat/tu-negocio) donde tus clientes ven tus servicios, horarios disponibles y agendan al instante. Lo compartes en tu bio de Instagram, WhatsApp o Google Maps y ya. Si después quieres tener tu propio dominio, lo puedes integrar.</p></details>
-      <details><summary>¿Qué pasa si cancelo mi suscripción?<i aria-hidden="true">+</i></summary><p>Mantienes acceso al plan que pagaste hasta el final del ciclo (mensual o anual). Después tu cuenta se degrada al Plan Básico automáticamente, con todos tus datos intactos: clientes, servicios, historial. No perdemos nada. Si más adelante quieres reactivar, está todo listo.</p></details>
-      <details><summary>¿Qué tan seguro es VYLTA con mis datos?<i aria-hidden="true">+</i></summary><p>Tus datos se almacenan en Supabase región São Paulo, Brasil. Cifrado en tránsito (TLS 1.3) y en reposo (AES-256). Aislamiento por usuario (Row-Level Security). Cumplimos con la LFPDPPP mexicana. Los pagos los procesa Stripe directamente — VYLTA nunca ve ni guarda datos de tarjetas.</p></details>
-      <details><summary>¿Tengo que firmar un contrato o comprometerme a un plazo?<i aria-hidden="true">+</i></summary><p>No. Los planes mensuales son sin contratos: cancelas cuando tú quieras desde la app. Los planes VIP son anuales con renovación automática, pero puedes cancelar la renovación en cualquier momento sin perder los beneficios del año en curso. Si te gusta el producto, te quedas. Si no, no te quedas. Así de simple.</p></details>
-      <details><summary>¿Funciona en iPhone y Android?<i aria-hidden="true">+</i></summary><p>Sí. La app de VYLTA ya está disponible en la App Store (iPhone) y en Google Play (Android) — búscala como «VYLTA» o descárgala desde los botones de abajo. Y si no quieres instalar nada, entras a app.vylta.lat desde cualquier navegador (computadora, tablet o celular) y usas tu misma cuenta. Tu link público de citas también funciona en cualquier dispositivo.</p></details>
-      <details><summary>¿Puedo migrar mis clientes desde Excel o Google Sheets?<i aria-hidden="true">+</i></summary><p>Sí. Si tienes una lista de clientes en Excel, Google Sheets o cualquier otra hoja de cálculo, escríbenos a <a href="mailto:hola@vylta.lat">hola@vylta.lat</a> y te ayudamos a importarla a tu cuenta de VYLTA. La carga inicial la hacemos por ti gratis si tienes menos de 500 clientes. Si eres cliente VIP, la migración te la hace personalmente el equipo directivo.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ Descargar ═══ -->
-<section class="section on-light" id="descargar" style="background:var(--mist)" aria-labelledby="dl-title">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Cómo empezar</span>
-      <h2 id="dl-title">Dos formas. <span class="grad">Una sola cuenta.</span></h2>
-      <p class="lead">Descarga la app o ábrela desde el navegador, sin instalar nada. Elige la que más te convenga.</p>
-    </div>
-    <div class="ways">
-      <article class="way reveal">
-        <p class="n">01</p>
-        <h3>Descarga la app</h3>
-        <p>Instala VYLTA en tu iPhone o tu celular Android, crea tu cuenta y administra tus citas desde donde estés.</p>
-        <div class="stores">
-          <a class="store" href="https://apps.apple.com/mx/app/vylta-agenda-de-citas/id6785107195"><svg aria-hidden="true"><use href="#i-apple"/></svg><span><small>Descárgala en</small><b>App Store</b></span></a>
-          <a class="store" href="https://play.google.com/store/apps/details?id=lat.vylta.app"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>Disponible en</small><b>Google Play</b></span></a>
-        </div>
-        <p class="note">📱 Tu misma cuenta en el celular, la tablet y la computadora.</p>
-      </article>
-      <article class="way reveal d1">
-        <p class="n">02</p>
-        <h3>Úsala desde la web</h3>
-        <p>¿No quieres instalar nada? Entra a app.vylta.lat desde el navegador de tu computadora o celular, crea tu cuenta y empieza a agendar.</p>
-        <a class="btn btn-ink" href="https://app.vylta.lat/login">Abrir app.vylta.lat <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
-        <p class="note">💻 Ideal si gestionas tu negocio desde la computadora.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ Llamado final ═══ -->
-<section class="section final" aria-labelledby="final-title">
-  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-  <div class="container reveal">
-    <h2 id="final-title">Empieza hoy.<br><span class="grad">Tu primera cita, esta semana.</span></h2>
-    <p class="lead">Sin tarjeta de crédito. Sin contratos. Configuración en menos de 2 minutos.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-light" href="https://app.vylta.lat/login">Comenzar gratis</a>
-      <a class="btn btn-ghost" href="mailto:hola@vylta.lat">Hablar con ventas</a>
-    </div>
+    <form id="form" novalidate>
+      <div class="f2">
+        <div><label for="nom">Tu nombre</label><input type="text" id="nom" autocomplete="name"></div>
+        <div><label for="org">Empresa o institución</label><input type="text" id="org" autocomplete="organization"></div>
+      </div>
+      <div><label for="sec">Sector</label>
+        <select id="sec"><option value="">Elige una opción</option><option>Gobierno</option><option>Empresa privada</option><option>Educación</option><option>Salud</option><option>Comercio o servicios</option><option>Industria</option><option>Otro</option></select></div>
+      <fieldset><legend>Qué necesitas</legend>
+        <div class="ops">
+          <label><input type="checkbox" value="Desarrollo de software"><span>Software</span></label>
+          <label><input type="checkbox" value="Automatizaciones"><span>Automatización</span></label>
+          <label><input type="checkbox" value="Asistente o agente de IA"><span>Asistente de IA</span></label>
+          <label><input type="checkbox" value="Tableros y análisis"><span>Tableros</span></label>
+          <label><input type="checkbox" value="Aún no lo sé"><span>Aún no lo sé</span></label>
+        </div></fieldset>
+      <div><label for="msg">El problema, en tus palabras</label><textarea id="msg"></textarea></div>
+      <div class="env"><button class="btn b-mint" type="submit">Preparar mi correo</button><button class="btn b-line" type="button" id="copiar">Copiar mensaje</button></div>
+      <p class="aviso" id="aviso" role="status">Se abre tu correo con el mensaje listo para enviar a hola@vylta.lat.</p>
+    </form>
   </div>
 </section>
 </main>
 
-<footer>
-  <div class="container">
+<footer class="dark">
+  <div class="wrap">
     <div class="foot">
-      <div class="about">
-        <a href="/" class="logo"><svg aria-hidden="true"><use href="#i-logo"/></svg>VYLTA</a>
-        <p>La agenda de citas con WhatsApp para barberías, estéticas, spas y consultorios. Hecho en Querétaro, México.</p>
-        <span>🇲🇽 Hecho en México · Datos en LATAM</span>
-      </div>
-      <div><h4>Producto</h4><ul>
-        <li><a href="#features">Características</a></li><li><a href="#pricing">Planes</a></li><li><a href="#for-who">Para tu giro</a></li><li><a href="#descargar">Descargar app</a></li><li><a href="#faq">Preguntas</a></li><li><a href="https://app.vylta.lat/login">Iniciar sesión</a></li>
-      </ul></div>
-      <div><h4>Giros</h4><ul>
-        <li><a href="/barberia">Barberías</a></li><li><a href="/estetica">Estéticas</a></li><li><a href="/spa">Spas</a></li><li><a href="/consultorio">Consultorios</a></li><li><a href="/veterinaria">Veterinarias</a></li>
-      </ul></div>
-      <div><h4>Empresa</h4><ul>
-        <li><a href="mailto:hola@vylta.lat">Contacto</a></li><li><a href="https://app.vylta.lat/embajador">Portal de embajadores</a></li><li><a href="/privacy">Privacidad</a></li><li><a href="/terms">Términos</a></li>
-      </ul></div>
-      <div><h4>Contacto</h4><ul>
-        <li><a href="mailto:hola@vylta.lat">hola@vylta.lat</a></li><li><a href="tel:+525634330814">+52 56 3433 0814</a></li><li><a href="mailto:soporte@vylta.lat">soporte@vylta.lat</a></li><li><a href="mailto:legal@vylta.lat">legal@vylta.lat</a></li><li><a href="mailto:privacidad@vylta.lat">privacidad@vylta.lat</a></li>
-      </ul></div>
+      <div><a href="/" class="logo"><svg aria-hidden="true"><use href="#i-logo"/></svg>VYLTA</a><p>Software, automatizaciones y soluciones con inteligencia artificial. Hecho en Querétaro, México.</p></div>
+      <div><h3>Empresa</h3><ul><li><a href="#soluciones">Soluciones</a></li><li><a href="#sectores">Sectores</a></li><li><a href="#trabajo">Cómo trabajamos</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+      <div><h3>App VYLTA</h3><ul><li><a href="/agenda">Conocer la app</a></li><li><a href="/agenda#pricing">Planes y precios</a></li><li><a href="https://app.vylta.lat/login">Iniciar sesión</a></li><li><a href="https://app.vylta.lat/embajador">Embajadores</a></li><li><a href="mailto:soporte@vylta.lat">Soporte</a></li></ul></div>
+      <div><h3>Por giro</h3><ul><li><a href="/barberia">Barberías</a></li><li><a href="/estetica">Estéticas</a></li><li><a href="/spa">Spas</a></li><li><a href="/consultorio">Consultorios</a></li><li><a href="/veterinaria">Veterinarias</a></li></ul></div>
+      <div><h3>Legal</h3><ul><li><a href="/privacy">Privacidad</a></li><li><a href="/terms">Términos</a></li><li><a href="/eliminar-cuenta">Eliminar cuenta</a></li><li><a href="/eliminar-datos">Eliminar datos</a></li></ul></div>
     </div>
-    <div class="foot-bottom">
-      <span>© 2026 VYLTA · Querétaro, México</span>
-      <span class="status"><i></i>Todos los sistemas operando</span>
-    </div>
+    <p class="fin">© 2026 VYLTA. Querétaro, México.</p>
   </div>
 </footer>
+
 <script>
 (function(){
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var $ = function(s, r){ return (r || document).querySelector(s); };
-  var $$ = function(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-
-  /* Navegación: vidrio al bajar, se esconde al seguir bajando, clara sobre secciones claras */
-  var nav = $('#nav'), lastY = 0, ticking = false;
-  var darkZones = $$('.hero, .trust, .story, .final, footer');
-  function onScroll(){
-    var y = window.scrollY;
-    nav.classList.toggle('scrolled', y > 10);
-    nav.classList.toggle('hide', y > 400 && y > lastY + 4 && !document.body.classList.contains('menu-open'));
-    if (y < lastY - 4) nav.classList.remove('hide');
-    var probe = 40, overDark = darkZones.some(function(z){ var r = z.getBoundingClientRect(); return r.top <= probe && r.bottom > probe; });
-    nav.classList.toggle('light', !overDark);
-    lastY = y;
-    parallax(y);
-    manifesto();
-    ticking = false;
+  var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* Ejemplos de la portada */
+  var E=[
+    [['Mensajes','Correos','Dudas repetidas','Quejas'],'Una respuesta a tiempo','El asistente contesta lo común y pasa a una persona lo que necesita criterio.'],
+    [['Solicitudes','Escaneos','Formularios','Firmas'],'Un expediente en orden','Lee y clasifica cada documento, y avisa qué falta antes de que se detenga el trámite.'],
+    [['Hojas de cálculo','Ventas','Sistemas','Capturas a mano'],'Un solo tablero','Reúne los datos, marca lo que cambió y explica por qué conviene verlo.'],
+    [['Históricos','Costos','Mercado','Preguntas'],'Opciones para decidir','Compara escenarios y separa lo que es dato de lo que es supuesto.']
+  ];
+  var tabs=$$('.tabs [role=tab]'),inn=$('#in'),out=$('#out'),panel=$('#panel');
+  function sel(i,foco){
+    tabs.forEach(function(t,k){t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});
+    panel.setAttribute('aria-labelledby','f'+i);
+    [].forEach.call(inn.children,function(s,k){s.textContent=E[i][0][k];if(!calm)s.animate([{transform:'translateY(-10px)',opacity:0},{transform:'none',opacity:1}],{duration:320,delay:k*50,easing:'cubic-bezier(.2,.7,.1,1)',fill:'backwards'})});
+    out.children[0].textContent=E[i][1];out.children[1].textContent=E[i][2];
+    if(!calm)out.animate([{transform:'translateY(-8px)',opacity:.2},{transform:'none',opacity:1}],{duration:380,delay:240,easing:'cubic-bezier(.2,.7,.1,1)',fill:'backwards'});
+    if(foco){tabs[i].focus()}
   }
-  window.addEventListener('scroll', function(){ if (!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
-
-  /* Menú móvil */
-  var menu = $('#mobile-menu'), openBtn = $('#menu-open');
-  function setMenu(open){
-    menu.classList.toggle('open', open); menu.setAttribute('aria-hidden', String(!open));
-    openBtn.setAttribute('aria-expanded', String(open)); document.body.classList.toggle('menu-open', open);
-    document.body.style.overflow = open ? 'hidden' : '';
-    if (open) $('#menu-close').focus();
-  }
-  openBtn.addEventListener('click', function(){ setMenu(true); });
-  $('#menu-close').addEventListener('click', function(){ setMenu(false); });
-  $$('#mobile-menu a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && menu.classList.contains('open')) setMenu(false); });
-
-  /* Hero: los teléfonos se acomodan con el scroll (parallax suave) */
-  var stage = $('#stage');
-  function parallax(y){
-    if (reduce || !stage || y > window.innerHeight * 1.4) return;
-    var p = Math.min(1, y / (window.innerHeight * .9));
-    stage.style.setProperty('--py', (-p * 60).toFixed(1) + 'px');
-    stage.style.setProperty('--py2', (-p * 20).toFixed(1) + 'px');
-    stage.style.setProperty('--rx', (8 - p * 8).toFixed(2) + 'deg');
-  }
-
-  /* Giro que cambia en el subtítulo */
-  var words = ['barberías','estéticas','spas','consultorios','estudios de uñas','clínicas dentales'];
-  var rot = $('#rotator'), wi = 0;
-  if (rot && !reduce) setInterval(function(){
-    wi = (wi + 1) % words.length;
-    rot.animate([{ opacity: 1, transform: 'translateY(0)' }, { opacity: 0, transform: 'translateY(-6px)' }], { duration: 220, easing: 'ease-in' })
-      .onfinish = function(){ rot.textContent = words[wi]; rot.animate([{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 300, easing: 'ease-out' }); };
-  }, 2600);
-
-  /* Manifiesto: las palabras se encienden al leer */
-  var man = $('#manifesto'), mw = [];
-  if (man){
-    var accent = { 'regreso.': 1, 'cliente,': 1, 'de': 1 };
-    man.innerHTML = man.textContent.trim().split(/\s+/).map(function(w){ return '<span class="w' + (accent[w] ? ' g' : '') + '">' + w + '</span>'; }).join(' ');
-    mw = $$('.w', man);
-  }
-  function manifesto(){
-    if (!man || reduce) return;
-    var r = man.getBoundingClientRect(), vh = window.innerHeight;
-    var p = Math.max(0, Math.min(1, (vh * .85 - r.top) / (r.height + vh * .35)));
-    var n = Math.round(p * mw.length);
-    for (var i = 0; i < mw.length; i++) mw[i].classList.toggle('on', i < n);
-  }
-  if (reduce) mw.forEach(function(w){ w.classList.add('on'); });
-
-  /* Aparición al hacer scroll */
-  if ('IntersectionObserver' in window && !reduce){
-    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .12, rootMargin: '0px 0px -40px 0px' });
-    $$('.reveal').forEach(function(el){ io.observe(el); });
-
-    /* Historia: cada paso enciende sus mensajes de WhatsApp */
-    var msgs = $$('.msg');
-    var so = new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if (!e.isIntersecting) return;
-        var s = +e.target.dataset.step;
-        $$('.step').forEach(function(st){ st.classList.toggle('active', +st.dataset.step === s); });
-        msgs.forEach(function(m, i){ var on = +m.dataset.step <= s; m.style.transitionDelay = on ? (i % 3) * 120 + 'ms' : '0ms'; m.classList.toggle('show', on); });
-      });
-    }, { rootMargin: '-45% 0px -45% 0px' });
-    $$('.step').forEach(function(st){ so.observe(st); });
-  } else {
-    $$('.reveal').forEach(function(el){ el.classList.add('in'); });
-    $$('.msg').forEach(function(m){ m.classList.add('show'); });
-    $$('.step').forEach(function(s){ s.classList.add('active'); });
-  }
-
-  /* Brillo que sigue al cursor en las tarjetas */
-  if (window.matchMedia('(hover: hover)').matches){
-    $$('.card').forEach(function(c){
-      c.addEventListener('pointermove', function(e){ var r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
-    });
-  }
-
-  /* Pestañas de giro (accesibles con flechas) */
-  var tabs = $$('#for-who [role="tab"]'), panels = $$('#for-who [role="tabpanel"]');
-  function select(t){
-    tabs.forEach(function(x){ var on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; });
-    panels.forEach(function(p){ p.hidden = p.id !== t.getAttribute('aria-controls'); if (!p.hidden) p.classList.add('in'); });
-  }
-  tabs.forEach(function(t, i){
-    t.addEventListener('click', function(){ select(t); });
-    t.addEventListener('keydown', function(e){
-      var j = e.key === 'ArrowRight' ? (i + 1) % tabs.length : e.key === 'ArrowLeft' ? (i - 1 + tabs.length) % tabs.length : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
-      if (j !== null){ e.preventDefault(); tabs[j].focus(); select(tabs[j]); }
-    });
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){sel(i)});
+    t.addEventListener('keydown',function(e){var n=tabs.length,j=e.key==='ArrowRight'?(i+1)%n:e.key==='ArrowLeft'?(i-1+n)%n:e.key==='Home'?0:e.key==='End'?n-1:-1;if(j>=0){e.preventDefault();sel(j,true)}});
   });
-
-  /* Pantallas del panel web */
-  var deskImg = $('#desk-img');
-  $$('.desk-tabs button').forEach(function(b, _, all){
-    b.addEventListener('click', function(){
-      all.forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
-      if (reduce){ deskImg.src = b.dataset.src; return; }
-      deskImg.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 160 }).onfinish = function(){ deskImg.src = b.dataset.src; deskImg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 260 }); };
-    });
+  /* Menú del celular */
+  var menu=$('#menu');
+  menu.addEventListener('click',function(e){if(e.target.closest('a'))menu.open=false});
+  document.addEventListener('click',function(e){if(menu.open&&!menu.contains(e.target))menu.open=false});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}});
+  /* Contacto: arma el correo en el dispositivo de la persona; aquí no se guarda nada */
+  var aviso=$('#aviso'),msg=$('#msg');
+  function texto(){
+    var L=[],v=function(id){return $(id).value.trim()},nec=$$('.ops input:checked').map(function(c){return c.value});
+    if(v('#nom'))L.push('Nombre: '+v('#nom'));if(v('#org'))L.push('Empresa o institución: '+v('#org'));
+    if(v('#sec'))L.push('Sector: '+v('#sec'));if(nec.length)L.push('Necesito: '+nec.join(', '));
+    return L.join('\n')+(L.length?'\n\n':'')+v('#msg');
+  }
+  function falta(){if(msg.value.trim())return false;aviso.textContent='Escribe el problema en una o dos líneas para preparar el mensaje.';msg.setAttribute('aria-invalid','true');msg.focus();return true}
+  msg.addEventListener('input',function(){msg.removeAttribute('aria-invalid')});
+  $('#form').addEventListener('submit',function(e){
+    e.preventDefault();if(falta())return;
+    var o=$('#org').value.trim();
+    if(window.vfunnel)vfunnel('corp_contact');
+    location.href='mailto:hola@vylta.lat?subject='+encodeURIComponent('Proyecto'+(o?' de '+o:' con VYLTA'))+'&body='+encodeURIComponent(texto());
+    aviso.textContent='Revisa tu correo: solo falta darle Enviar. Si no se abrió, copia el mensaje y mándalo a hola@vylta.lat.';
   });
-
-  onScroll();
+  $('#copiar').addEventListener('click',function(){
+    if(falta())return;
+    navigator.clipboard.writeText(texto()).then(function(){aviso.textContent='Mensaje copiado. Pégalo en un correo a hola@vylta.lat.'},function(){aviso.textContent='No se pudo copiar. Selecciona el texto y cópialo a mano.'});
+  });
+  $$('[data-pre=escuela]').forEach(function(a){a.addEventListener('click',function(){$('#sec').value='Educación';if(!msg.value)msg.value='Quiero conocer la plataforma de inteligencia estratégica para escuelas.'})});
 })();
 </script>
-<script>/* En iPhone/iPad la tienda de Apple va primero */(function(){if(!/iPhone|iPad|iPod|Macintosh.*Mobile/.test(navigator.userAgent))return;document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function(a){var p=a.parentNode,g=p&&p.querySelector('a[href*="play.google.com"]');if(g&&g.compareDocumentPosition(a)&Node.DOCUMENT_POSITION_FOLLOWING){p.insertBefore(a,g);}});})();</script>
 <script src="/track.js?v=20261101"></script>
-<script>/* Medición: visitas a la portada (con el utm del post de redes que las trajo) y clics a descargar o entrar */(function(){if(!window.vfunnel)return;vfunnel('home_view');document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.href||'';if(/apps\.apple\.com|play\.google\.com/.test(h))vfunnel('store_click');else if(/app\.vylta\.lat\/(login|register)/.test(h))vfunnel('signup_click');},true);})();</script>
+<script>/* Medición: la portada de la empresa se cuenta aparte (corp_view); home_view sigue siendo la página de la app */(function(){if(!window.vfunnel)return;vfunnel('corp_view');document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.href||'';if(/apps\.apple\.com|play\.google\.com/.test(h))vfunnel('store_click');else if(/app\.vylta\.lat\/(login|register)/.test(h))vfunnel('signup_click');else if(/\/agenda/.test(h))vfunnel('corp_app');},true);})();</script>
 </body>
 </html>
