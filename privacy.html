@@ -10,11 +10,11 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600;700&family=Funnel+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    :root{--green:#10B981;--green-dark:#059669;--text:#0F172A;--text-muted:#475569;--text-light:#94A3B8;--border:#E2E8F0;--bg:#FAFBFC}
-    body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
+    :root{--green:#067352;--green-dark:#067352;--text:#07110E;--text-muted:#3C4A45;--text-light:#5C6B65;--border:#E2E8F0;--bg:#F4F8F6}
+    body{font-family:'Funnel Sans',-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
     .container{max-width:760px;margin:0 auto;padding:0 24px}
     nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);z-index:10}
     .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1200px;margin:0 auto}
@@ -37,6 +37,14 @@
     .contact-box h2{margin-top:0}
     footer{background:#0F172A;color:#94A3B8;padding:40px 0;text-align:center;font-size:13px}
     footer a{color:#34D399;text-decoration:none}
+    /* Imagen de VYLTA (dic 2026) */
+    nav,header.hero,footer{background:#07110E;border-color:#1B2B25}
+    h1,h2,h3,.logo{font-family:'Funnel Display','Funnel Sans',sans-serif;letter-spacing:-.02em}
+    header.hero h1{color:#F4F8F6;font-weight:600}header.hero .updated{color:#A9BBB3}
+    nav .logo{background:none;color:#F4F8F6;-webkit-text-fill-color:#F4F8F6;font-weight:700}
+    nav .back,footer a{color:#2EE6A8}footer{color:#A9BBB3}
+    article h2{font-size:21px;font-weight:600}article p,article li{font-size:16px}
+    .back,footer a{display:inline-block;padding:6px 0}
   </style>
 </head>
 <body>
@@ -50,7 +58,7 @@
   <header class="hero">
     <div class="container">
       <h1>Aviso de Privacidad</h1>
-      <p class="updated">Última actualización: octubre de 2026</p>
+      <p class="updated">Última actualización: diciembre de 2026</p>
     </div>
   </header>
 
@@ -58,7 +66,7 @@
     <div class="container">
 
       <h2>1. Identidad y domicilio del Responsable</h2>
-      <p>VYLTA, producto desarrollado por Antonio López Labra (en adelante <strong>"VYLTA"</strong> o <strong>"el Responsable"</strong>), con domicilio en Querétaro, Querétaro, México, es responsable del tratamiento de sus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) y su Reglamento.</p>
+      <p>VYLTA es el nombre con el que Antonio López Labra desarrolla soluciones con inteligencia artificial, entre ellas la aplicación VYLTA para agendar citas (en adelante <strong>"VYLTA"</strong> o <strong>"el Responsable"</strong>). Con domicilio en Querétaro, Querétaro, México, es responsable del tratamiento de sus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP). Este aviso aplica al sitio vylta.lat, a la aplicación VYLTA y a quienes nos contactan para un proyecto.</p>
 
       <h2>2. Datos personales que recabamos</h2>
       <p>Para la prestación de nuestros servicios, recabamos los siguientes datos personales:</p>
@@ -69,13 +77,18 @@
         <li><strong>Datos de clientes finales del negocio:</strong> nombre, teléfono, correo electrónico (opcional), fecha de nacimiento (opcional), historial de visitas y notas internas que el dueño del negocio registre.</li>
         <li><strong>Datos de citas:</strong> fecha, hora de inicio y fin, servicio agendado, costo, estado, colaborador asignado y notas.</li>
         <li><strong>Datos de uso de la plataforma:</strong> fecha y hora de inicio de sesión, dispositivo utilizado, dirección IP y registros de actividad.</li>
-        <li><strong>Datos de pago:</strong> procesados directamente por Stripe Inc. y/o sus subprocesadores autorizados. <strong>VYLTA NO almacena ni accede a datos de tarjetas de crédito, débito, números CLABE o credenciales bancarias.</strong> Solamente conservamos un identificador anónimo de cliente y suscripción de Stripe.</li>
+        <li><strong>Datos de contacto para proyectos:</strong> nombre, empresa o institución, sector, correo y lo que usted nos escriba. El formulario del sitio solo prepara un correo en su propio programa; no guarda nada hasta que usted lo envía.</li>
+        <li><strong>Datos de navegación del sitio:</strong> un identificador de visita, páginas vistas, botones usados, página o anuncio de origen, y los datos que recogen las cookies de Google y Meta (sección 10).</li>
+        <li><strong>Datos de pago:</strong> procesados directamente por Stripe Inc. o Apple Inc. y sus subprocesadores autorizados. <strong>VYLTA NO almacena ni accede a datos de tarjetas de crédito, débito, números CLABE o credenciales bancarias.</strong> Solamente conservamos los identificadores de cliente y suscripción que nos asignan.</li>
       </ul>
+
+      <p>VYLTA no le pide datos personales sensibles. Si usted es un consultorio o negocio de salud, no registre en las notas información del estado de salud de sus pacientes sin su consentimiento expreso y por escrito, como lo exige la ley.</p>
 
       <h2>3. Origen de los datos</h2>
       <p>Los datos son obtenidos directamente del titular cuando:</p>
       <ul>
-        <li>Crea su cuenta y completa el wizard de configuración inicial.</li>
+        <li>Visita vylta.lat o nos escribe para contarnos un proyecto.</li>
+        <li>Crea su cuenta, confirma su correo y completa la configuración inicial.</li>
         <li>Registra clientes manualmente desde la app.</li>
         <li>Sus clientes agendan citas a través del link público (book.vylta.lat/su-negocio).</li>
         <li>Realiza pagos de suscripción.</li>
@@ -85,11 +98,12 @@
       <h2>4. Finalidades del tratamiento</h2>
       <p>Sus datos personales serán utilizados para las siguientes <strong>finalidades primarias</strong> necesarias para la prestación del servicio:</p>
       <ul>
+        <li>Responder su solicitud, preparar una propuesta y dar seguimiento a su proyecto.</li>
         <li>Crear, autenticar y administrar su cuenta en la plataforma.</li>
         <li>Gestionar la agenda de citas, incluyendo validación de horarios disponibles, bloqueos de tiempo y prevención de doble agendamiento.</li>
         <li>Permitir la creación y configuración de un link público de citas.</li>
         <li>Enviar recordatorios y confirmaciones automatizadas a clientes finales vía WhatsApp Business.</li>
-        <li>Procesar pagos de suscripción mensual a través de Stripe.</li>
+        <li>Procesar pagos de suscripción a través de Stripe o Apple y, si el negocio los activa, cobros anticipados de citas a través de Stripe.</li>
         <li>Generar reportes operativos del negocio.</li>
         <li>Habilitar la exportación de datos en formato CSV.</li>
         <li>Brindar soporte técnico humano y, para usuarios Premium y Luxury, soporte mediante asistente de inteligencia artificial.</li>
@@ -98,31 +112,38 @@
       </ul>
       <p><strong>Finalidades secundarias</strong> (puede oponerse en cualquier momento):</p>
       <ul>
+        <li>Medir las visitas al sitio y el resultado de nuestros anuncios en Google y Meta.</li>
         <li>Envío de comunicaciones sobre nuevas funciones, actualizaciones o mejoras del producto.</li>
         <li>Encuestas de satisfacción y mejora del servicio.</li>
         <li>Análisis estadístico anonimizado para optimización de la plataforma.</li>
       </ul>
 
       <h2>5. Responsabilidad sobre datos de clientes finales</h2>
-      <p>El usuario titular de la cuenta (dueño del negocio) actúa como Responsable de los datos personales de sus propios clientes finales que registre en la plataforma. VYLTA actúa como <strong>Encargado del tratamiento</strong> conforme al artículo 50 del Reglamento de la LFPDPPP, limitándose a almacenar y procesar dichos datos según las instrucciones del titular de la cuenta. El usuario se compromete a:</p>
+      <p>El usuario titular de la cuenta (dueño del negocio) actúa como Responsable de los datos personales de sus propios clientes finales que registre en la plataforma. VYLTA actúa como <strong>persona encargada</strong> del tratamiento (artículo 2, fracción XII, de la LFPDPPP), limitándose a almacenar y procesar dichos datos según las instrucciones del titular de la cuenta. El usuario se compromete a:</p>
       <ul>
         <li>Contar con el consentimiento informado de sus clientes finales para registrar sus datos.</li>
         <li>Tener su propio Aviso de Privacidad disponible para sus clientes.</li>
         <li>Atender directamente cualquier solicitud ARCO que reciba de sus clientes finales.</li>
       </ul>
 
-      <h2>6. Transferencia de datos a terceros</h2>
+      <p>En los <strong>proyectos a la medida</strong>, los datos personales que nuestros clientes pongan en su sistema son responsabilidad del cliente. VYLTA los trata por cuenta suya y conforme al contrato del proyecto.</p>
+
+      <h2>6. Proveedores y transferencia de datos a terceros</h2>
       <p>VYLTA comparte sus datos exclusivamente con los siguientes proveedores tecnológicos, sujetos a contratos de confidencialidad y procesamiento de datos:</p>
       <ul>
         <li><strong>Supabase Inc.</strong> (Estados Unidos / Brasil — región São Paulo): almacenamiento seguro en la nube, autenticación y base de datos.</li>
-        <li><strong>Stripe Inc.</strong> (Estados Unidos): procesamiento de pagos de suscripción y gestión del portal de cliente.</li>
+        <li><strong>Stripe Inc.</strong> (Estados Unidos): pagos de suscripción, portal de cliente y cobros anticipados de citas.</li>
+        <li><strong>Apple Inc.</strong> (Estados Unidos): suscripciones contratadas en iPhone y iPad.</li>
+        <li><strong>Google LLC</strong> (Estados Unidos): medición de visitas y de anuncios del sitio (Google Analytics y Google Ads).</li>
+        <li><strong>Cloudflare Inc.</strong> (Estados Unidos): alojamiento del sitio y recepción de correo.</li>
+        <li><strong>Expo</strong> (Estados Unidos): envío de notificaciones a los celulares con la app.</li>
         <li><strong>360dialog GmbH</strong> (Alemania): proveedor oficial (BSP) de WhatsApp Business API certificado por Meta.</li>
-        <li><strong>Meta Platforms Inc.</strong> (Estados Unidos): infraestructura subyacente de WhatsApp Business.</li>
+        <li><strong>Meta Platforms Inc.</strong> (Estados Unidos): infraestructura de WhatsApp Business y medición de anuncios del sitio (píxel de Meta).</li>
         <li><strong>Resend Inc.</strong> (Estados Unidos): envío de correos electrónicos transaccionales y campañas de email marketing.</li>
         <li><strong>n8n GmbH</strong> (Alemania): orquestación de flujos automáticos de notificaciones.</li>
         <li><strong>Anthropic PBC</strong> (Estados Unidos): proveedor del modelo de lenguaje (Claude) que opera el asistente de IA de soporte. Las conversaciones se procesan exclusivamente para responder consultas y <strong>no se utilizan para entrenar modelos</strong>.</li>
       </ul>
-      <p>No se realizarán transferencias adicionales sin su consentimiento expreso, salvo cuando sean requeridas por autoridad competente.</p>
+      <p>Google y Meta reciben datos de navegación del sitio, no su agenda ni los datos de sus clientes finales. Puede oponerse a esa medición como se explica en la sección 10. No se realizarán transferencias adicionales sin su consentimiento, salvo las que permite la ley o requiera una autoridad competente.</p>
 
       <h2>7. Plazo de conservación</h2>
       <p>Sus datos serán conservados mientras mantenga su cuenta activa. Una vez solicitada la eliminación de su cuenta, los datos serán borrados de forma permanente en un plazo máximo de 30 días, salvo aquellos que debamos conservar por obligación legal, fiscal o contable (típicamente 5 años para registros de facturación según el Código Fiscal de la Federación).</p>
@@ -133,11 +154,11 @@
       <ul>
         <li><strong>Acceso y exportación:</strong> Ajustes → Cuenta → "Exportar mis datos" (descarga en CSV).</li>
         <li><strong>Rectificación:</strong> edite directamente su perfil de negocio, servicios, clientes y citas en la app.</li>
-        <li><strong>Cancelación:</strong> Ajustes → Cuenta → "Eliminar mi cuenta" (acción permanente).</li>
+        <li><strong>Cancelación:</strong> Ajustes → "Eliminar mi cuenta", al final de la pantalla (acción permanente). Si tiene un plan de pago, <a href="/eliminar-cuenta">cancélelo primero</a>.</li>
         <li><strong>Oposición a finalidades secundarias:</strong> envíe una solicitud al correo abajo indicado.</li>
       </ul>
       <p>También puede dirigir solicitudes ARCO formales al correo: <a href="mailto:privacidad@vylta.lat">privacidad@vylta.lat</a></p>
-      <p>La solicitud deberá incluir su nombre, copia de identificación oficial, descripción clara del derecho que desea ejercer y, en su caso, los datos sobre los cuales recae la solicitud. Atenderemos su petición en un plazo máximo de 20 días hábiles conforme al artículo 32 de la LFPDPPP.</p>
+      <p>La solicitud deberá incluir su nombre y un medio para recibir la respuesta, un documento que acredite su identidad, la descripción clara del derecho que desea ejercer y los datos sobre los que recae. Le responderemos en un plazo máximo de 20 días hábiles y, si procede, la haremos efectiva dentro de los 15 días hábiles siguientes (artículo 31 de la LFPDPPP). Por el mismo medio puede revocar su consentimiento u oponerse a un tratamiento automatizado que le afecte de manera significativa.</p>
 
       <h2>9. Seguridad de los datos</h2>
       <p>VYLTA implementa medidas de seguridad administrativas, técnicas y físicas razonables para proteger sus datos personales, incluyendo:</p>
@@ -153,10 +174,15 @@
       <p>A pesar de lo anterior, ningún sistema es completamente invulnerable. Le recomendamos utilizar contraseñas fuertes, no compartir sus credenciales y reportar de inmediato cualquier actividad sospechosa.</p>
 
       <h2>10. Uso de cookies y tecnologías similares</h2>
-      <p>La aplicación móvil utiliza almacenamiento local (AsyncStorage) para conservar su sesión, preferencias de tema (claro/oscuro) y el estado del wizard de configuración inicial. El link público de citas (book.vylta.lat) puede utilizar cookies estrictamente necesarias para el funcionamiento del servicio.</p>
+      <ul>
+        <li><strong>Sitio vylta.lat:</strong> usa cookies de Google (Analytics y Ads) y de Meta para medir visitas y anuncios, y un identificador de visita guardado en su navegador para saber qué páginas y anuncios funcionan.</li>
+        <li><strong>Aplicación VYLTA:</strong> guarda en el dispositivo su sesión, la preferencia de tema (claro u oscuro) y el avance de la configuración inicial.</li>
+        <li><strong>Link público de citas (book.vylta.lat):</strong> usa solo el almacenamiento necesario para completar la reserva y, si hay pago anticipado, el de Stripe.</li>
+      </ul>
+      <p>Para oponerse a la medición, bloquee o borre las cookies y los datos del sitio en la configuración de su navegador, o ajuste sus preferencias de anuncios en su cuenta de <a href="https://myadcenter.google.com/" rel="noopener">Google</a> y en la de Meta. El sitio seguirá funcionando igual.</p>
 
       <h2>11. Menores de edad</h2>
-      <p>VYLTA está dirigido a personas mayores de 18 años. No recabamos intencionalmente datos de menores. Si detectamos el registro de un menor sin autorización de sus tutores, procederemos a eliminar la cuenta.</p>
+      <p>El sitio y la aplicación VYLTA están dirigidos a personas mayores de 18 años. No recabamos intencionalmente datos de menores. Si detectamos el registro de un menor sin autorización de sus tutores, procederemos a eliminar la cuenta.</p>
 
       <h2>12. Cambios al Aviso de Privacidad</h2>
       <p>VYLTA podrá modificar este Aviso de Privacidad para mantenerlo actualizado conforme a cambios legales, nuevas funcionalidades del servicio o políticas internas. Las modificaciones serán notificadas a través de la aplicación o por correo electrónico al menos con 7 días de anticipación. El uso continuado del servicio después de dicha notificación constituirá su aceptación de los cambios.</p>

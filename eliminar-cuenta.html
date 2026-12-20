@@ -10,11 +10,11 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600;700&family=Funnel+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    :root{--green:#10B981;--green-dark:#059669;--red:#EF4444;--text:#0F172A;--text-muted:#475569;--text-light:#94A3B8;--border:#E2E8F0;--bg:#FAFBFC}
-    body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
+    :root{--green:#067352;--green-dark:#067352;--red:#EF4444;--text:#07110E;--text-muted:#3C4A45;--text-light:#5C6B65;--border:#E2E8F0;--bg:#F4F8F6}
+    body{font-family:'Funnel Sans',-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
     .container{max-width:760px;margin:0 auto;padding:0 24px}
     nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);z-index:10}
     .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1200px;margin:0 auto}
@@ -46,6 +46,14 @@
     table th,table td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--border)}
     table th{background:#F8FAFC;font-weight:700;color:var(--text)}
     table td{color:var(--text-muted)}
+    /* Imagen de VYLTA (dic 2026) */
+    nav,header.hero,footer{background:#07110E;border-color:#1B2B25}
+    h1,h2,h3,.logo{font-family:'Funnel Display','Funnel Sans',sans-serif;letter-spacing:-.02em}
+    header.hero h1{color:#F4F8F6;font-weight:600}header.hero .updated{color:#A9BBB3}
+    nav .logo{background:none;color:#F4F8F6;-webkit-text-fill-color:#F4F8F6;font-weight:700}
+    nav .back,footer a{color:#2EE6A8}footer{color:#A9BBB3}
+    article h2{font-size:21px;font-weight:600}article p,article li{font-size:16px}
+    .back,footer a{display:inline-block;padding:6px 0}
   </style>
 </head>
 <body>
@@ -59,7 +67,7 @@
   <header class="hero">
     <div class="container">
       <h1>Eliminar tu cuenta de VYLTA</h1>
-      <p class="updated">Última actualización: mayo de 2026</p>
+      <p class="updated">Última actualización: diciembre de 2026</p>
     </div>
   </header>
 
@@ -76,14 +84,12 @@
       <h2>Opción 1: Eliminar desde la aplicación (recomendado)</h2>
       <div class="steps-box">
         <ol>
-          <li>Abre la app de VYLTA en tu dispositivo.</li>
-          <li>Inicia sesión con tu cuenta.</li>
-          <li>Ve a <strong>Ajustes</strong> (icono de engranaje).</li>
-          <li>Selecciona <strong>Cuenta</strong>.</li>
-          <li>Toca la opción <strong>Eliminar mi cuenta</strong>.</li>
-          <li>Confirma la acción ingresando tu contraseña.</li>
-          <li>Tu cuenta y datos asociados se eliminarán de forma permanente.</li>
-        </ol>
+          <li><strong>Si tienes un plan de pago, cancélalo primero</strong> (abajo te decimos cómo). Eliminar la cuenta no detiene por sí solo los cobros.</li>
+        <li>Abre la app de VYLTA e inicia sesión con la cuenta del dueño del negocio.</li>
+        <li>Ve a <strong>Ajustes</strong> y baja hasta el final.</li>
+        <li>Toca <strong>Eliminar mi cuenta</strong>.</li>
+        <li>Confirma con <strong>Sí, eliminar todo</strong>. Tu cuenta y sus datos se eliminan de forma permanente.</li>
+      </ol>
       </div>
 
       <h2>Opción 2: Solicitar eliminación por correo electrónico</h2>
@@ -95,7 +101,7 @@
         <li>Copia de tu identificación oficial vigente (INE, pasaporte) para verificar tu identidad.</li>
         <li>Confirmación expresa de que entiendes que la eliminación es permanente.</li>
       </ul>
-      <p>Responderemos a tu solicitud en un plazo máximo de <strong>20 días hábiles</strong>, conforme al artículo 32 de la LFPDPPP.</p>
+      <p>Responderemos a tu solicitud en un plazo máximo de <strong>20 días hábiles</strong>, conforme al artículo 31 de la LFPDPPP.</p>
 
       <h2>¿Qué datos se eliminan?</h2>
       <p>Al eliminar tu cuenta, se borran de forma permanente los siguientes datos:</p>
@@ -162,12 +168,12 @@
         <li><strong>Hasta 90 días:</strong> eliminación de respaldos históricos profundos.</li>
       </ul>
 
-      <h2>¿Quieres cancelar tu suscripción sin eliminar tu cuenta?</h2>
-      <p>Si solo deseas dejar de pagar pero conservar tus datos para usar el plan gratuito, puedes:</p>
+      <h2>Cómo cancelar tu suscripción</h2>
+      <p>Hazlo antes de eliminar tu cuenta, o si solo quieres dejar de pagar y conservar tus datos en el plan gratuito:</p>
       <ul>
-        <li>Cancelar desde la app: <strong>Ajustes → Plan → Gestionar suscripción</strong> (te lleva al portal de Stripe).</li>
-        <li>Tu cuenta seguirá disponible con las funciones del plan Básico.</li>
-        <li>Tus datos se conservan mientras la cuenta esté activa.</li>
+        <li><strong>Si contrataste en Android o en la web:</strong> en la app, Ajustes → tarjeta de tu plan → Gestionar suscripción; en app.vylta.lat, Configuración → Plan.</li>
+        <li><strong>Si contrataste en iPhone o iPad:</strong> Ajustes del iPhone → tu nombre → Suscripciones → VYLTA.</li>
+        <li>Si no eliminas la cuenta, sigue disponible con el plan Básico y tus datos se conservan.</li>
       </ul>
 
       <div class="contact-box">

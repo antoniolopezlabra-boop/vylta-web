@@ -10,11 +10,11 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600;700&family=Funnel+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    :root{--green:#10B981;--green-dark:#059669;--text:#0F172A;--text-muted:#475569;--text-light:#94A3B8;--border:#E2E8F0;--bg:#FAFBFC}
-    body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
+    :root{--green:#067352;--green-dark:#067352;--text:#07110E;--text-muted:#3C4A45;--text-light:#5C6B65;--border:#E2E8F0;--bg:#F4F8F6}
+    body{font-family:'Funnel Sans',-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
     .container{max-width:760px;margin:0 auto;padding:0 24px}
     nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);z-index:10}
     .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1200px;margin:0 auto}
@@ -44,6 +44,14 @@
     table th,table td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--border)}
     table th{background:#F8FAFC;font-weight:700;color:var(--text)}
     table td{color:var(--text-muted)}
+    /* Imagen de VYLTA (dic 2026) */
+    nav,header.hero,footer{background:#07110E;border-color:#1B2B25}
+    h1,h2,h3,.logo{font-family:'Funnel Display','Funnel Sans',sans-serif;letter-spacing:-.02em}
+    header.hero h1{color:#F4F8F6;font-weight:600}header.hero .updated{color:#A9BBB3}
+    nav .logo{background:none;color:#F4F8F6;-webkit-text-fill-color:#F4F8F6;font-weight:700}
+    nav .back,footer a{color:#2EE6A8}footer{color:#A9BBB3}
+    article h2{font-size:21px;font-weight:600}article p,article li{font-size:16px}
+    .back,footer a{display:inline-block;padding:6px 0}
   </style>
 </head>
 <body>
@@ -57,7 +65,7 @@
   <header class="hero">
     <div class="container">
       <h1>Eliminar datos específicos</h1>
-      <p class="updated">Última actualización: mayo de 2026</p>
+      <p class="updated">Última actualización: diciembre de 2026</p>
     </div>
   </header>
 
@@ -90,13 +98,13 @@
           <li>Selecciona <strong>Eliminar cliente</strong>.</li>
           <li>Confirma. Se eliminarán: nombre, teléfono, correo, fecha de nacimiento, notas e historial de visitas.</li>
         </ol>
-        <p><strong>Nota:</strong> Las citas pasadas asociadas a este cliente se conservan de forma anonimizada para mantener la integridad de tus reportes financieros.</p>
+        <p><strong>Nota:</strong> al eliminar un cliente también se eliminan sus citas, pasadas y futuras, y dejan de contar en tus reportes. Si quieres conservar ese historial, exporta tus datos antes.</p>
       </div>
 
       <div class="steps-box">
         <h3>💇 Eliminar un servicio</h3>
         <ol>
-          <li>Ve a <strong>Ajustes → Servicios</strong>.</li>
+          <li>Ve a <strong>Ajustes → Catálogo de servicios</strong>.</li>
           <li>Selecciona el servicio que deseas eliminar.</li>
           <li>Toca <strong>Eliminar servicio</strong>.</li>
           <li>Confirma la acción.</li>
@@ -106,7 +114,7 @@
       <div class="steps-box">
         <h3>👥 Eliminar un colaborador (Plan Luxury)</h3>
         <ol>
-          <li>Ve a <strong>Ajustes → Colaboradores</strong>.</li>
+          <li>Ve a <strong>Ajustes → Mi equipo</strong>.</li>
           <li>Selecciona el colaborador.</li>
           <li>Toca <strong>Eliminar colaborador</strong>.</li>
           <li>Confirma.</li>
@@ -116,16 +124,16 @@
       <div class="steps-box">
         <h3>🖼️ Eliminar el logo o información del negocio</h3>
         <ol>
-          <li>Ve a <strong>Ajustes → Mi negocio</strong>.</li>
+          <li>Ve a <strong>Ajustes → Información del negocio</strong>.</li>
           <li>Toca el campo que deseas borrar (logo, dirección, teléfono, etc.).</li>
           <li>Bórralo y guarda los cambios.</li>
         </ol>
       </div>
 
       <div class="steps-box">
-        <h3>📱 Eliminar tu número telefónico personal</h3>
+        <h3>📱 Eliminar el teléfono del negocio</h3>
         <ol>
-          <li>Ve a <strong>Ajustes → Cuenta → Mi perfil</strong>.</li>
+          <li>Ve a <strong>Ajustes → Información del negocio</strong>.</li>
           <li>Borra el campo de teléfono.</li>
           <li>Guarda los cambios.</li>
         </ol>
@@ -139,7 +147,7 @@
         <li>Descripción clara y específica de los datos que deseas eliminar.</li>
         <li>Copia de tu identificación oficial vigente para verificar tu identidad.</li>
       </ul>
-      <p>Responderemos tu solicitud en un plazo máximo de <strong>20 días hábiles</strong>, conforme al artículo 32 de la LFPDPPP.</p>
+      <p>Responderemos tu solicitud en un plazo máximo de <strong>20 días hábiles</strong>, conforme al artículo 31 de la LFPDPPP.</p>
 
       <h2>Datos que NO pueden eliminarse parcialmente</h2>
       <p>Por razones legales, fiscales o de integridad del servicio, algunos datos no pueden eliminarse de forma aislada mientras tu cuenta esté activa:</p>
@@ -175,7 +183,7 @@
       <ol>
         <li>Ve a <strong>Ajustes → Cuenta</strong>.</li>
         <li>Toca <strong>Exportar mis datos</strong>.</li>
-        <li>Recibirás un archivo CSV con tus clientes, citas, servicios y reportes.</li>
+        <li>Recibirás un archivo CSV con tus citas y clientes, más un resumen. Puedes exportar hasta 5 veces por mes.</li>
       </ol>
 
       <h2>Plazo de eliminación</h2>
