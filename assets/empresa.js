@@ -40,7 +40,7 @@ function mide(){
     else if(o.t==='pin')p=r.height>h*1.3?clamp(-r.top/(r.height-h),0,1):clamp((h*.85-r.top)/(h*.75),0,1);
     else if(o.t==='cruza')p=clamp((h-r.top)/(h+r.height),0,1);
     else p=clamp((h*.96-r.top)/(h*(+o.e.dataset.l||.6)),0,1);
-    p=Math.round(p*1000)/1000;if(p!==o.u){o.u=p;o.e.style.setProperty('--p',p)}
+    p=Math.round(p*1000)/1000;if(p!==o.u){o.u=p;o.e.style.setProperty('--p',p);if(o.f)o.f(p)}
   });
 }
 function pide(){if(!pend){pend=true;requestAnimationFrame(mide)}}
@@ -153,6 +153,44 @@ function cinta(box){
   var emp=0;
   vivo(box,function(t,dt){emp+=(vel-emp)*.14;f.forEach(function(o){if(!o.w)return;o.x=(o.x+o.s*(dt*46+emp*.55))%o.w;var x=o.x>0?o.x-o.w:o.x;o.e.style.transform='translate3d('+x.toFixed(1)+'px,0,0) skewX('+clamp(-emp*.12*o.s,-7,7).toFixed(2)+'deg)'})});
 }
+/* ── La empresa en tres actos: la IA construye, el sistema opera, se multiplica ── */
+function obra(c){
+  var li=$$('.actos li',c),cs=$('.cs',c),txt=$('.pide i',c),ver2=$('.pide span',c),ask=$('.z4 p',c),ok=$('.ok',c),cur=$('.ap .cur',c),esce=$('.esce',c);
+  var VIA=['WhatsApp','Correo','Teléfono'],folio=1042,cols=[[],[],[]],acto=0,reloj=0,tic=0,turno=0,frase=txt.textContent,pregunta=ask.textContent;
+  function pone(){cols.forEach(function(q,i){q.forEach(function(d,k){d.style.left=(5.6+i*31.2)+'%';d.style.top=(27+k*14.6)+'%'})})}
+  function llena(d){d.innerHTML='<b>Pedido '+folio+'</b><span>'+VIA[folio%3]+'</span>';d.classList.toggle('tarde',folio===1048);folio++}
+  for(var i=0;i<7;i++){var d=D.createElement('div');d.style.setProperty('--n',i);cs.appendChild(d);llena(d);cols[i<2?2:i<4?1:0].push(d)}
+  pone();
+  function brilla(d){if(acto===2){cur.style.left=(parseFloat(d.style.left)+13)+'%';cur.style.top=(parseFloat(d.style.top)+7)+'%'}d.classList.add('mv');setTimeout(function(){d.classList.remove('mv')},850)}
+  function mueve(){
+    var t=turno++%3,d;
+    if(t===0){d=cols[1].shift();cols[2].push(d);pone();brilla(d)}
+    else if(t===1){d=cols[0].shift();cols[1].push(d);pone();brilla(d)}
+    else{d=cols[2].shift();d.style.opacity=0;setTimeout(function(){d.style.transition='none';llena(d);cols[0].push(d);pone();d.style.transform='translateY(-60%)';d.offsetWidth;d.style.transition='';d.style.opacity='';d.style.transform='';brilla(d)},380)}
+    pone();
+  }
+  function arranca(){reloj=0;esce.classList.remove('go');esce.offsetWidth;if(mo&&acto===1)esce.classList.add('go')}
+  function cambia(n){if(n===acto)return;acto=n;c.dataset.a=n;li.forEach(function(e,i){e.classList.toggle('es',i===n-1)});if(ver2&&n!==1)ver2.textContent='';ask.textContent=pregunta;ok.style.visibility='';tic=.6;if(n!==2)cur.style.left=cur.style.top='';arranca()}
+  var C=[0,.36,.68,1];
+  c.avance=function(p){cambia(p<C[1]?1:p<C[2]?2:3);li.forEach(function(e,i){e.style.setProperty('--s',clamp((p-C[i])/(C[i+1]-C[i]),0,1).toFixed(3))})};
+  $$('.actos button',c).forEach(function(b,i){b.addEventListener('click',function(){
+    if(!mo||c.offsetHeight<innerHeight*1.5){cambia(i+1);return}
+    scrollTo({top:c.getBoundingClientRect().top+scrollY+(c.offsetHeight-innerHeight)*(C[i]+.05),behavior:'smooth'})})});
+  if(!mo){cambia(3);return}
+  cambia(1);
+  vivo(esce,function(t,dt){
+    reloj+=dt;
+    if(acto===1){ver2.textContent=frase.slice(0,Math.floor(reloj*32));if(reloj>14)arranca()}
+    else if(acto===2){
+      if((tic+=dt)>1.35){tic=0;mueve()}
+      var f=reloj%8;ok.classList.toggle('ya2',f>3.4&&f<3.8);
+      var hecho=f>=3.8;if(ok.style.visibility!==(hecho?'hidden':'')){ok.style.visibility=hecho?'hidden':'';ask.textContent=hecho?'Cliente avisado. La decisión quedó registrada.':pregunta}
+    }
+  });
+}
+$$('[data-obra]').forEach(function(c){obra(c);esc.forEach(function(o){if(o.e===c){o.f=c.avance;o.u=-1}})});
+if(mo)mide();
+
 $$('canvas.campo').forEach(function(c){try{campo(c)}catch(e){c.parentNode.classList.remove('gl')}});
 if(mo){
   $$('canvas.hz').forEach(horizonte);$$('.cinta').forEach(cinta);
