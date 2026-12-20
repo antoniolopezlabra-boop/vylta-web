@@ -23,9 +23,9 @@ function parte(el){
   el.style.setProperty('--n',n);
 }
 if(mo){
-  $$('h1,.top h2,.sect h2,.faq h2,.cont h2,.cierre h2,[data-luz]').forEach(parte);
+  $$('h1,.top h2,.faq h2,.cont h2,.cierre h2,[data-luz]').forEach(parte);
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ya');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
-  $$('h1,.top h2,.sect h2,.faq h2,.cont h2,.cierre h2,[data-r]').forEach(function(e){io.observe(e)});
+  $$('h1,.top h2,.faq h2,.cont h2,.cierre h2,[data-r]').forEach(function(e){io.observe(e)});
   var ver=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('on',e.isIntersecting)})},{threshold:.25});
   $$('[data-on]').forEach(function(e){ver.observe(e)});
 }
@@ -146,13 +146,6 @@ function horizonte(cv){
   vivo(cv,function(t,dt){d=(d+dt*.75+Math.min(Math.abs(vel),60)*.004)%14;pinta()});
 }
 
-/* ── Sectores: renglones que corren con el scroll ── */
-function cinta(box){
-  var f=$$('.fila',box).map(function(e,i){e.innerHTML+=e.innerHTML;return {e:e,x:0,s:i%2?-1:1,w:0}});
-  var m=function(){f.forEach(function(o){o.w=o.e.scrollWidth/2})};m();new ResizeObserver(m).observe(box);if(D.fonts)D.fonts.ready.then(m);
-  var emp=0;
-  vivo(box,function(t,dt){emp+=(vel-emp)*.14;f.forEach(function(o){if(!o.w)return;o.x=(o.x+o.s*(dt*46+emp*.55))%o.w;var x=o.x>0?o.x-o.w:o.x;o.e.style.transform='translate3d('+x.toFixed(1)+'px,0,0) skewX('+clamp(-emp*.12*o.s,-7,7).toFixed(2)+'deg)'})});
-}
 /* ── La empresa: 1 entendemos, 2 desarrollamos, 3 entregamos y lo usa el cliente, 4 uno para cada sector ── */
 function obra(c){
   var li=$$('.actos li',c),cs=$('.cs',c),caos=$('.caos',c),txt=$('.dice i',c),ver2=$('.dice span',c),ask=$('.z4 p',c),ok=$('.ok',c),esce=$('.esce',c),gente={};
@@ -205,7 +198,7 @@ if(mo)mide();
 
 $$('canvas.campo').forEach(function(c){try{campo(c)}catch(e){c.parentNode.classList.remove('gl')}});
 if(mo){
-  $$('canvas.hz').forEach(horizonte);$$('.cinta').forEach(cinta);
+  $$('canvas.hz').forEach(horizonte);
 }
 /* Pausa para quien lo necesite */
 $$('[data-pausa]').forEach(function(b){b.addEventListener('click',function(){pausa=!pausa;H.classList.toggle('pausa',pausa);b.setAttribute('aria-pressed',pausa);b.lastChild.textContent=pausa?'Reanudar movimiento':'Pausar movimiento';despierta()})});
