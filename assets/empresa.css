@@ -499,3 +499,9 @@ footer .wrap{padding-block:56px 36px}
 .gx p{position:absolute;right:20px;bottom:18px;font-size:15px;color:var(--n-soft)}
 @media (max-width:1020px){.gx .pc{left:8%;width:min(88%,640px)}}
 @media (max-width:640px){.gx{min-height:610px}.gx .pc{display:none}.gx .cel{left:50%;width:252px;margin-left:-126px;bottom:-24px}.gx p{left:28px;right:auto;top:0;bottom:auto}}
+
+/* Marca de RectorIA: radar */
+:where(.radar){width:36px;height:36px}.radar{flex:none;overflow:visible}.radar .rim{fill:none;stroke:#fff;stroke-width:6.5}.radar .ring{fill:none;stroke:#8ab4ff;stroke-width:2;opacity:.5}.radar .beam-turn{fill:#4c7df0;transform-origin:50px 50px}.radar .ray{stroke:#8ab4ff;stroke-width:3.5;stroke-linecap:round}.radar .blip,.radar .hub{fill:#fff}.radar .blip{opacity:.65}.radar .found{fill:#ffc857}.radar .echo{fill:none;stroke:#ffc857;stroke-width:2.5;opacity:0}.radar .blip,.radar .found,.radar .echo{transform-box:fill-box;transform-origin:center}
+@media(prefers-reduced-motion:no-preference){.radar .beam-turn{animation:radar-turn 4s linear infinite}@keyframes radar-turn{to{transform:rotate(360deg)}}.radar .blip{animation:radar-blip 4s linear infinite}@keyframes radar-blip{0%{transform:scale(1.6);opacity:1}18%{transform:none;opacity:1}85%,100%{opacity:.18}}.radar .found{animation:radar-found 4s ease-out infinite}@keyframes radar-found{0%{transform:scale(1.45)}22%,100%{transform:none}}.radar .echo{animation:radar-echo 4s ease-out infinite}@keyframes radar-echo{0%{transform:scale(1);opacity:.95}38%,100%{transform:scale(3);opacity:0}}}
+.marca-r{display:flex;align-items:center;gap:14px;font-family:var(--display);font-weight:600;font-size:34px;letter-spacing:-.03em;line-height:1;color:#fff}.marca-r .radar{width:58px;height:58px}.marca-r b{color:#FFC857;font-weight:600}
+.rx .marca-r{margin-bottom:26px}.rh .marca-r{margin-bottom:30px}.rh .marca-r .radar{width:72px;height:72px}.rh .marca-r{font-size:42px}
