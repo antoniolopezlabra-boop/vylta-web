@@ -54,7 +54,7 @@
  {"@type":"WebSite","@id":"https://vylta.lat/#web","name":"VYLTA","url":"https://vylta.lat/","inLanguage":"es-MX","publisher":{"@id":"https://vylta.lat/#org"}}
 ]}
 </script>
-<link rel="stylesheet" href="/assets/empresa.css?v=79090bbb">
+<link rel="stylesheet" href="/assets/empresa.css?v=775d624e">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('mo')</script>
 <script src="/assets/empresa.js?v=fac04012" defer onerror="document.documentElement.classList.remove('mo')"></script>
 <script src="/meta-pixel.js"></script>
@@ -220,7 +220,7 @@ avisar(<u>'retrasos'</u>)</code></pre>
   <div class="wrap">
     <div class="top">
       <h2 id="t4">Y además, productos propios.</h2>
-      <p>El primero ya está en las tiendas y es nuestro caso de éxito. El siguiente viene en camino.</p>
+      <p>El primero ya está en las tiendas y es nuestro caso de éxito. El segundo, para escuelas, está casi listo.</p>
     </div>
     <div class="prod">
       <article class="card app" id="app">
@@ -254,18 +254,24 @@ avisar(<u>'retrasos'</u>)</code></pre>
 
       <article class="card esc dark" id="escuelas">
         <div class="txt">
-          <p class="estado dev" style="color:var(--n-txt)">En desarrollo</p>
-          <h3>Inteligencia estratégica para escuelas</h3>
-          <p>Una plataforma para directores de colegios y universidades. Reúne lo que pasa en el mercado y dentro de la escuela, y lo convierte en decisiones: <strong>qué hacer, cómo hacerlo y para qué.</strong></p>
-          <p>Empezamos por Querétaro. Si diriges una institución, puedes conocerla antes de su lanzamiento.</p>
+          <p class="estado dev" style="color:var(--n-txt)">Casi listo · pilotos en Querétaro</p>
+          <h3>RectorIA, el copiloto de la dirección escolar</h3>
+          <p>Para dueños, consejos y directores de primaria, secundaria, preparatoria, universidad y posgrado. Reúne lo que pasa en el mercado y dentro de la escuela, y entrega la conclusión lista: <strong>qué decidir, cómo hacerlo, cuánto está en juego y para cuándo.</strong></p>
+          <ul class="que">
+            <li>Te dice cómo va tu escuela frente a las que compiten contigo, en un minuto.</li>
+            <li>Cada recomendación llega con sus pasos y materiales listos para usar.</li>
+            <li>Antes de mover la colegiatura o abrir un grupo, lo pruebas y ves cuántos alumnos ganarías o perderías.</li>
+            <li>Separa lo medido de lo supuesto, y si una idea no conviene, te lo dice.</li>
+          </ul>
+          <p>Si diriges una institución, puedes verla con los datos de tu escuela antes de su lanzamiento.</p>
           <a class="btn b-line" style="margin-top:28px" href="#contacto" data-pre="escuela">Quiero conocerla</a>
         </div>
-        <ul class="mods" aria-label="Módulos" data-r>
-          <li><b>Mercado</b><span>¿Cómo estamos frente a otras escuelas?</span></li>
-          <li><b>Ingresos</b><span>¿Dónde se está perdiendo dinero?</span></li>
-          <li><b>Retención</b><span>¿Qué familias podrían irse y por qué?</span></li>
-          <li><b>Gemelo digital</b><span>¿Qué pasaría si cambiamos la colegiatura?</span></li>
-          <li><b>Ejecución</b><span>¿Quién hace qué, y está funcionando?</span></li>
+        <ul class="mods" aria-label="Qué encuentras en RectorIA" data-r>
+          <li><b>Mi escuela hoy</b><span>¿Qué va bien, qué va mal y qué cambió?</span></li>
+          <li><b>Decisiones</b><span>¿Qué hacemos, cómo y antes de cuándo?</span></li>
+          <li><b>¿Y si…?</b><span>¿Qué pasa si subimos la colegiatura 8%?</span></li>
+          <li><b>Evidencia</b><span>¿De dónde sale cada cifra?</span></li>
+          <li><b>Consejero</b><span>Pronto: platica tu caso con un asesor que ya conoce tu escuela.</span></li>
         </ul>
       </article>
     </div>
@@ -394,7 +400,7 @@ avisar(<u>'retrasos'</u>)</code></pre>
     if(falta())return;
     navigator.clipboard.writeText(texto()).then(function(){aviso.textContent='Mensaje copiado. Pégalo en un correo a hola@vylta.lat.'},function(){aviso.textContent='No se pudo copiar. Selecciona el texto y cópialo a mano.'});
   });
-  $$('[data-pre=escuela]').forEach(function(a){a.addEventListener('click',function(){$('#sec').value='Educación';if(!msg.value)msg.value='Quiero conocer la plataforma de inteligencia estratégica para escuelas.'})});
+  $$('[data-pre=escuela]').forEach(function(a){a.addEventListener('click',function(){$('#sec').value='Educación';if(!msg.value)msg.value='Quiero conocer RectorIA para mi escuela.'})});
 })();
 </script>
 <script src="/track.js?v=20261101"></script>
