@@ -54,7 +54,7 @@
  {"@type":"WebSite","@id":"https://vylta.lat/#web","name":"VYLTA","url":"https://vylta.lat/","inLanguage":"es-MX","publisher":{"@id":"https://vylta.lat/#org"}}
 ]}
 </script>
-<link rel="stylesheet" href="/assets/empresa.css?v=775d624e">
+<link rel="stylesheet" href="/assets/empresa.css?v=7c0d9fe0">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('mo')</script>
 <script src="/assets/empresa.js?v=fac04012" defer onerror="document.documentElement.classList.remove('mo')"></script>
 <script src="/meta-pixel.js"></script>
@@ -252,27 +252,19 @@ avisar(<u>'retrasos'</u>)</code></pre>
         </div>
       </article>
 
-      <article class="card esc dark" id="escuelas">
+      <article class="card esc rx dark" id="escuelas">
         <div class="txt">
-          <p class="estado dev" style="color:var(--n-txt)">Casi listo</p>
+          <p class="estado dev" style="color:var(--n-txt)">Casi lista</p>
           <h3>RectorIA, el copiloto de la dirección escolar</h3>
-          <p>Para dueños, consejos y directores de primaria, secundaria, preparatoria, universidad y posgrado. Reúne lo que pasa en el mercado y dentro de la escuela, y entrega la conclusión lista: <strong>qué decidir, cómo hacerlo, cuánto está en juego y para cuándo.</strong></p>
-          <ul class="que">
-            <li>Te dice cómo va tu escuela frente a las que compiten contigo, en un minuto.</li>
-            <li>Cada recomendación llega con sus pasos y materiales listos para usar.</li>
-            <li>Antes de mover la colegiatura o abrir un grupo, lo pruebas y ves cuántos alumnos ganarías o perderías.</li>
-            <li>Separa lo medido de lo supuesto, y si una idea no conviene, te lo dice.</li>
-          </ul>
-          <p>Si diriges una institución, puedes verla con los datos de tu escuela antes de su lanzamiento.</p>
-          <a class="btn b-line" style="margin-top:28px" href="/rectoria">Quiero conocerla</a>
+          <p>De primaria a posgrado. Te dice <strong>qué decidir, cómo hacerlo y qué está en juego.</strong></p>
+          <div class="acts"><a class="btn b-mint" href="/rectoria">Quiero conocerla</a><a class="btn b-line" href="https://rectoria.vylta.lat/login">Iniciar sesión</a></div>
         </div>
-        <ul class="mods" aria-label="Qué encuentras en RectorIA" data-r>
-          <li><b>Mi escuela hoy</b><span>¿Qué va bien, qué va mal y qué cambió?</span></li>
-          <li><b>Decisiones</b><span>¿Qué hacemos, cómo y antes de cuándo?</span></li>
-          <li><b>¿Y si…?</b><span>¿Qué pasa si subimos la colegiatura 8%?</span></li>
-          <li><b>Evidencia</b><span>¿De dónde sale cada cifra?</span></li>
-          <li><b>Consejero</b><span>Pronto: platica tu caso con un asesor que ya conoce tu escuela.</span></li>
-        </ul>
+        <div class="gx">
+          <canvas data-galaxia data-y=".4" aria-hidden="true"></canvas>
+          <img class="pc" src="/assets/rectoria/ysi.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pantalla de RectorIA que muestra qué pasaría en el campus si sube la colegiatura">
+          <img class="cel" src="/assets/rectoria/alumnos-m.webp" width="780" height="1140" loading="lazy" decoding="async" alt="RectorIA en el celular con un punto por cada alumno">
+          <p>Pantallas con datos de ejemplo</p>
+        </div>
       </article>
     </div>
   </div>
@@ -403,6 +395,7 @@ avisar(<u>'retrasos'</u>)</code></pre>
   $$('[data-pre=escuela]').forEach(function(a){a.addEventListener('click',function(){$('#sec').value='Educación';if(!msg.value)msg.value='Quiero conocer RectorIA para mi escuela.'})});
 })();
 </script>
+<script src="/assets/galaxia.js?v=e553bcbf" defer></script>
 <script src="/track.js?v=20261101"></script>
 <script>/* Medición: la portada de la empresa se cuenta aparte (corp_view); home_view sigue siendo la página de la app */(function(){if(!window.vfunnel)return;vfunnel('corp_view');document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.href||'';if(/apps\.apple\.com|play\.google\.com/.test(h))vfunnel('store_click');else if(/app\.vylta\.lat\/(login|register)/.test(h))vfunnel('signup_click');else if(/\/agenda/.test(h))vfunnel('corp_app');},true);})();</script>
 </body>

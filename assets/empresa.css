@@ -487,3 +487,15 @@ footer .wrap{padding-block:56px 36px}
 }
 @media (max-height:700px){.tj{position:relative;top:auto}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}svg .p{display:none}*{transition:none!important}}
+/* Portada: tarjeta de RectorIA con la galaxia y pantallas reales */
+.esc.rx{background:radial-gradient(70% 80% at 74% 34%,#122a66 0,transparent 78%),linear-gradient(120deg,#07110E 20%,#050B1F 62%)}
+.rx .txt{align-self:center}.rx .txt h3+p{font-size:21px;max-width:22em}
+.rx .acts{margin-top:32px}
+.gx{position:relative;min-height:660px;min-width:0}
+.gx canvas{position:absolute;inset:0;width:100%;height:100%}
+.gx img{position:absolute;box-shadow:0 30px 70px -20px #000}
+.gx .pc{left:9%;bottom:62px;width:88%;max-width:none;border-radius:14px;border:1px solid #33508a}
+.gx .cel{left:0;bottom:26px;width:23%;max-width:150px;aspect-ratio:9/15;object-fit:cover;object-position:top;border-radius:24px;border:5px solid #0B0F0E}
+.gx p{position:absolute;right:20px;bottom:14px;font-size:15px;color:var(--n-soft)}
+@media (max-width:1020px){.gx{min-height:min(104vw,720px)}.gx .pc{left:8%;width:88%}}
+@media (max-width:640px){.gx{min-height:112vw}.gx .pc{left:14px;width:calc(100% - 28px);bottom:92px}.gx .cel{left:auto;right:24px;width:25%;bottom:48px}.gx p{left:16px;right:16px}}

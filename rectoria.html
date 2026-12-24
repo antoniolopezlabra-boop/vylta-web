@@ -39,8 +39,8 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://vylta.lat/rectoria", "url": "https://vylta.lat/rectoria", "name": "RectorIA, el copiloto de la dirección escolar | VYLTA", "description": "RectorIA ayuda a dueños, consejos y directores de escuelas a decidir: qué hacer, cómo hacerlo y qué está en juego. De primaria a posgrado.", "inLanguage": "es-MX", "isPartOf": {"@id": "https://vylta.lat/#web"}, "about": {"@id": "https://vylta.lat/rectoria#app"}}, {"@type": "SoftwareApplication", "@id": "https://vylta.lat/rectoria#app", "name": "RectorIA", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "RectorIA ayuda a dueños, consejos y directores de escuelas a decidir: qué hacer, cómo hacerlo y qué está en juego. De primaria a posgrado.", "publisher": {"@type": "Organization", "@id": "https://vylta.lat/#org", "name": "VYLTA", "url": "https://vylta.lat/"}, "audience": {"@type": "Audience", "audienceType": "Dueños, consejos y directores de instituciones educativas"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "VYLTA", "item": "https://vylta.lat/"}, {"@type": "ListItem", "position": 2, "name": "RectorIA", "item": "https://vylta.lat/rectoria"}]}]}
 </script>
-<link rel="stylesheet" href="/assets/empresa.css?v=775d624e">
-<link rel="stylesheet" href="/assets/rectoria.css?v=ae70ea84">
+<link rel="stylesheet" href="/assets/empresa.css?v=7c0d9fe0">
+<link rel="stylesheet" href="/assets/rectoria.css?v=5200079e">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('mo')</script>
 <script src="/assets/empresa.js?v=fac04012" defer onerror="document.documentElement.classList.remove('mo')"></script>
 <script src="/meta-pixel.js"></script>
@@ -88,63 +88,78 @@
 <main id="contenido">
 <section class="rh dark"><div class="wrap">
   <div>
-    <p class="estado dev">Casi lista. Empezamos en Querétaro</p>
+    <p class="estado dev">Casi lista</p>
     <h1>La decisión correcta para tu escuela, a tiempo.</h1>
-    <p class="sub">RectorIA es el copiloto de quien dirige una institución educativa. Te entrega la conclusión lista: <strong>qué decidir, cómo hacerlo y qué está en juego.</strong></p>
-    <div class="acts"><a class="btn b-mint" href="#contacto">Quiero conocerla</a><a class="btn b-line" href="#hace">Ver qué hace</a></div>
+    <p class="sub">RectorIA te dice <strong>qué decidir, cómo hacerlo y qué está en juego.</strong></p>
+    <div class="acts"><a class="btn b-mint" href="#contacto">Quiero conocerla</a><a class="btn b-line" href="#juega">Probar un ejemplo</a></div>
   </div>
   <div class="caso">
     <h2>¿Y si subo la colegiatura?</h2>
-    <p class="nota">Mueve el control. Cada punto es un alumno. Ejemplo ilustrativo de una escuela ficticia.</p>
+    <p class="nota">Mueve el control. Cada punto es un alumno.</p>
     <div class="alumnos" id="alumnos" aria-hidden="true"></div>
     <label for="sube"><span>Aumento</span><output id="sube-v" for="sube">+5 %</output></label>
     <input type="range" id="sube" min="0" max="12" step="1" value="5">
-    <dl class="dos"><div><dt>Alumnos que se quedan</dt><dd id="quedan">236 de 240</dd></div><div><dt>Ingreso por colegiaturas</dt><dd id="ingreso">+3.2 %</dd></div></dl>
-    <p class="dicta" id="dicta" aria-live="polite" data-t="ok"><b>Conviene</b><span>Avisa con tiempo, explica en qué se nota y ofrece plazos a quien lo pida.</span></p>
+    <dl class="dos"><div><dt>Se quedan</dt><dd id="quedan">236 de 240</dd></div><div><dt>Ingreso</dt><dd id="ingreso">+3.2 %</dd></div></dl>
+    <p class="dicta" id="dicta" aria-live="polite" data-t="ok"><b>Conviene</b><span>Avisa con tiempo y ofrece plazos.</span></p>
+    <p class="nota">Ejemplo con una escuela ficticia.</p>
   </div>
 </div></section>
 
-<section class="sec" id="hace" aria-labelledby="r1"><div class="wrap">
-  <div class="top"><h2 id="r1">Menos reportes. Más respuestas.</h2><p>Dirigir una escuela es decidir con poco tiempo y mucha información suelta. RectorIA la junta y te dice qué hacer con ella.</p></div>
-  <ol class="hace"><li data-p="entra" data-l=".5"><h3>Te dice cómo está tu escuela</h3><p><b>Mi escuela hoy</b>Qué va bien, qué va mal y qué cambió, en una sola vista que se lee en un minuto.</p></li><li data-p="entra" data-l=".5"><h3>Te compara con quien de verdad compites</h3><p><b>Mercado</b>Escuelas parecidas a la tuya, no todas las de la ciudad. Ves dónde ganas, dónde pierdes y a qué distancia.</p></li><li data-p="entra" data-l=".5"><h3>Te propone qué decidir y cómo hacerlo</h3><p><b>Decisiones</b>Pocas recomendaciones, en orden de importancia. Cada una con sus pasos, lo que está en juego y la fecha límite.</p></li><li data-p="entra" data-l=".5"><h3>Te deja probar antes de arriesgar</h3><p><b>¿Y si…?</b>Subir la colegiatura, abrir un grupo o cambiar un horario: ves el efecto en alumnos e ingresos antes de anunciarlo.</p></li><li data-p="entra" data-l=".5"><h3>Te ayuda a que se cumpla</h3><p><b>Ejecución</b>La decisión se vuelve un plan con responsables y avances, y después revisas si funcionó.</p></li></ol>
+<section class="sec ver dark" id="ver" aria-labelledby="r1"><div class="wrap">
+  <h2 id="r1">Así se ve tu escuela por dentro.</h2>
+  <div class="tabs" role="tablist" aria-label="Pantallas de RectorIA"><button type="button" role="tab" id="t-hoy" aria-controls="p-hoy" aria-selected="true" data-l="Qué va bien y qué va mal, en un semáforo.">Mi escuela hoy</button><button type="button" role="tab" id="t-alumnos" aria-controls="p-alumnos" aria-selected="false" tabindex=-1 data-l="Cada punto es un alumno. Los huecos son lugares vacíos.">Tus lugares</button><button type="button" role="tab" id="t-decisiones" aria-controls="p-decisiones" aria-selected="false" tabindex=-1 data-l="Qué decidir, cuánto vale y antes de cuándo.">Decisiones</button><button type="button" role="tab" id="t-ysi" aria-controls="p-ysi" aria-selected="false" tabindex=-1 data-l="Pregunta y mira qué pasaría en tu campus.">¿Y si…?</button><button type="button" role="tab" id="t-ingresos" aria-controls="p-ingresos" aria-selected="false" tabindex=-1 data-l="Dónde se queda cada peso.">Ingresos</button></div>
+  <div class="marco"><div role="tabpanel" id="p-hoy" aria-labelledby="t-hoy"><picture><source media="(max-width:640px)" srcset="/assets/rectoria/hoy-m.webp" width="780" height="825"><img src="/assets/rectoria/hoy.webp" width="1600" height="1000" decoding="async" loading="lazy" alt="Pantalla de RectorIA: semáforo con tres temas por atender ya, permanencia, lugares ocupados e ingreso cobrado"></picture></div><div role="tabpanel" id="p-alumnos" aria-labelledby="t-alumnos" hidden><picture><source media="(max-width:640px)" srcset="/assets/rectoria/alumnos-m.webp" width="780" height="1140"><img src="/assets/rectoria/alumnos.webp" width="1600" height="1000" decoding="async" loading="lazy" alt="Pantalla de RectorIA: grupos por grado dibujados con un punto por alumno y huecos por lugar vacío"></picture></div><div role="tabpanel" id="p-decisiones" aria-labelledby="t-decisiones" hidden><picture><source media="(max-width:640px)" srcset="/assets/rectoria/decisiones-m.webp" width="780" height="435"><img src="/assets/rectoria/decisiones.webp" width="1600" height="1000" decoding="async" loading="lazy" alt="Pantalla de RectorIA: cinco decisiones como esferas en una línea de tiempo con lo que vale cada una"></picture></div><div role="tabpanel" id="p-ysi" aria-labelledby="t-ysi" hidden><picture><source media="(max-width:640px)" srcset="/assets/rectoria/ysi-m.webp" width="780" height="611"><img src="/assets/rectoria/ysi.webp" width="1600" height="1000" decoding="async" loading="lazy" alt="Pantalla de RectorIA: campus en tercera dimensión con ventanas encendidas por lugar ocupado"></picture></div><div role="tabpanel" id="p-ingresos" aria-labelledby="t-ingresos" hidden><picture><source media="(max-width:640px)" srcset="/assets/rectoria/ingresos-m.webp" width="780" height="419"><img src="/assets/rectoria/ingresos.webp" width="1600" height="1000" decoding="async" loading="lazy" alt="Pantalla de RectorIA: barras con el ingreso posible, lo que se pierde y lo cobrado"></picture></div></div>
+  <p class="lema"><span id="lema" aria-live="polite">Qué va bien y qué va mal, en un semáforo.</span><small>Pantallas reales con datos de una escuela ficticia.</small></p>
 </div></section>
 
-<section class="sec quien" id="para-quien" aria-labelledby="r2"><div class="wrap">
-  <div class="top"><h2 id="r2">Para quién es</h2><p>Instituciones particulares con uno o varios campus, de un solo nivel o de todos estos.</p></div>
+<section class="sec juega" id="juega" aria-labelledby="r2"><div class="wrap">
+  <h2 id="r2" style="margin-bottom:clamp(30px,4vw,56px)">Dirige una escuela por un minuto.</h2>
+
+  <article class="juego j1"><div>
+    <h3>¿Con quién compites de verdad?</h3>
+    <div class="fich" id="filtros" role="group" aria-label="Filtrar escuelas"><button type="button" data-f="nivel" aria-pressed="false">Mismo nivel</button><button type="button" data-f="precio" aria-pressed="false">Precio parecido</button><button type="button" data-f="cerca" aria-pressed="false">Cerca de ti</button></div>
+    <p class="resp-j" id="r1-j" aria-live="polite"><b></b><span></span></p>
+  </div><div class="mapa-j" id="mapa" aria-hidden="true"><b>Tu escuela</b></div></article>
+
+  <article class="juego j2"><div>
+    <h3>¿Conviene abrir otro grupo?</h3>
+    <p style="margin-top:18px;font-size:19px">Toca las bancas para llenarlo.</p>
+    <p class="resp-j" id="r2-j" aria-live="polite"><b></b><span></span></p>
+  </div><div><div class="salon" id="salon" role="group" aria-label="Alumnos en el grupo"></div><div class="barra" aria-hidden="true"><i id="lleno"></i></div><small>Se paga solo</small></div></article>
+
+  <article class="juego j3"><div>
+    <h3>¿Qué harías primero?</h3>
+    <div class="fich" id="elige" role="radiogroup" aria-label="Elige una decisión"><button type="button" role="radio" aria-checked="false">Llenar lugares vacíos</button><button type="button" role="radio" aria-checked="false">Ordenar las becas</button><button type="button" role="radio" aria-checked="false">Cobrar lo vencido</button></div>
+    <p class="resp-j" id="r3-j" aria-live="polite"><b>Elige una</b><span>Luego mira cuánto vale cada decisión.</span></p>
+  </div><ul class="valen" id="valen"><li style="--w:100%"><b>Llenar lugares vacíos<span>$2.3 M</span></b><i></i></li><li style="--w:44%"><b>Ordenar las becas<span>$1.0 M</span></b><i></i></li><li style="--w:33%"><b>Cobrar lo vencido<span>$760 mil</span></b><i></i></li></ul></article>
+  <p style="margin-top:22px;font-size:16px;color:var(--soft)">Ejemplos ilustrativos. Con RectorIA, los números son los de tu escuela.</p>
+</div></section>
+
+<section class="sec quien dark" id="para-quien" aria-labelledby="r3"><div class="wrap">
+  <h2 id="r3">Para quien dirige una escuela.</h2>
   <ul class="niv" aria-label="Niveles educativos"><li>Primaria</li><li>Secundaria</li><li>Preparatoria</li><li>Universidad</li><li>Posgrado</li></ul>
-  <ul class="pers"><li><h3>Dueños y socios</h3><p>Saber si la escuela crece, si es rentable y dónde conviene invertir.</p></li><li><h3>Consejo directivo</h3><p>Llegar a la junta con la misma información y decidir sobre hechos.</p></li><li><h3>Rectoría y dirección general</h3><p>Tener claras las tres decisiones que importan este mes.</p></li><li><h3>Dirección de campus o nivel</h3><p>Ver su propio plantel y mover lo que está en sus manos.</p></li><li><h3>Administración y finanzas</h3><p>Probar precios, becas y grupos antes de armar el presupuesto.</p></li><li><h3>Admisiones y promoción</h3><p>Entender por qué te eligen y por qué eligen a otra escuela.</p></li></ul>
+  <div class="fich" id="quienes" role="radiogroup" aria-label="Elige tu puesto"><button type="button" role="radio" aria-checked="true" data-q="¿Mi escuela crece o se está vaciando?">Dueños</button><button type="button" role="radio" aria-checked="false" data-q="¿Qué aprobamos hoy y con qué riesgo?">Consejo</button><button type="button" role="radio" aria-checked="false" data-q="¿Cuáles son mis tres decisiones del mes?">Dirección general</button><button type="button" role="radio" aria-checked="false" data-q="¿Qué grupo necesita atención primero?">Dirección de nivel</button><button type="button" role="radio" aria-checked="false" data-q="¿Dónde se nos va el dinero?">Finanzas</button><button type="button" role="radio" aria-checked="false" data-q="¿Por qué eligen a otra escuela?">Admisiones</button></div>
+  <p class="preg" id="preg" aria-live="polite">¿Mi escuela crece o se está vaciando?</p>
 </div></section>
 
-<section class="sec resp" id="confianza" aria-labelledby="r3"><div class="wrap">
-  <div class="top"><h2 id="r3">Hecha para confiar en ella.</h2><p>Lo que está en juego es una escuela, sus familias y su nombre.</p></div>
-  <dl class="seis" data-r>
-    <div><dt>La decisión es tuya</dt><dd>RectorIA recomienda y explica. Nada se ejecuta sin una persona a cargo.</dd></div>
-    <div><dt>Dice cuando no conviene</dt><dd>Si una idea te va a costar alumnos o dinero, te lo dice antes.</dd></div>
-    <div><dt>Datos y supuestos, por separado</dt><dd>Siempre sabes qué está medido y qué es una estimación.</dd></div>
-    <div><dt>Tu información es solo tuya</dt><dd>Ninguna otra escuela puede ver lo que compartes.</dd></div>
-    <div><dt>Cuidado con los menores</dt><dd>No etiqueta alumnos ni toma decisiones automáticas sobre ellos.</dd></div>
-    <div><dt>Cada quien ve lo suyo</dt><dd>Tú decides quién entra, a qué campus y con qué permisos.</dd></div>
-  </dl>
-</div></section>
+<section class="sec resp" aria-label="Compromisos"><div class="wrap"><ul class="tres" data-r><li>Tú decides. RectorIA recomienda.</li><li>Ninguna otra escuela ve lo tuyo.</li><li>Si no conviene, te lo dice.</li></ul></div></section>
 
 <section class="sec faq" id="preguntas" aria-labelledby="r4"><div class="wrap">
-  <h2 id="r4">Lo que preguntan los directores.</h2>
-  <div><details><summary>¿Ya se puede usar?</summary><p>Está casi lista. Empezamos en Querétaro, con un grupo pequeño de instituciones. Escríbenos y te la mostramos antes del lanzamiento.</p></details><details><summary>¿Qué necesito para empezar?</summary><p>Nada que instalar: se abre en el navegador de tu computadora, tableta o celular. La primera vista de tu escuela se prepara sin pedirte información interna.</p></details><details><summary>¿Tengo que entregar datos de mis alumnos?</summary><p>No para empezar. Si más adelante quieres respuestas más precisas, tú decides qué compartes. RectorIA no necesita nombres de alumnos para darte una lectura de tu escuela.</p></details><details><summary>¿Va a decidir por mí?</summary><p>No. Te entrega una recomendación con sus razones y sus riesgos; la decisión es de la dirección. Tampoco toma decisiones sobre alumnos en particular.</p></details><details><summary>¿Otras escuelas pueden ver lo mío?</summary><p>No. Cada institución entra con sus propias cuentas y solo ve su información.</p></details><details><summary>¿Cuánto cuesta?</summary><p>Depende de los niveles que imparte tu escuela y de lo que quieras incluir. Después de mostrártela recibes una propuesta clara.</p></details></div>
+  <h2 id="r4">Preguntas rápidas</h2>
+  <div><details><summary>¿Ya se puede usar?</summary><p>Está casi lista. Escríbenos y te la mostramos antes del lanzamiento.</p></details><details><summary>¿Tengo que instalar algo?</summary><p>No. Se abre en tu computadora, tableta o celular.</p></details><details><summary>¿Tengo que entregar datos de mis alumnos?</summary><p>No para empezar. Después tú decides qué compartir; no hacen falta nombres.</p></details><details><summary>¿Cuánto cuesta?</summary><p>Depende de los niveles de tu escuela. Primero te la mostramos y luego recibes una propuesta clara.</p></details></div>
 </div></section>
 
 <section class="sec cont dark" id="contacto" aria-labelledby="r5"><div class="wrap">
   <div>
     <h2 id="r5">Mírala con los datos de tu escuela.</h2>
-    <p class="say">Cuéntanos qué institución diriges y te preparamos una demostración.</p>
-    <div class="dir"><p>Escríbenos: <a class="lnk" href="mailto:hola@vylta.lat?subject=RectorIA">hola@vylta.lat</a></p><p>Querétaro, México</p></div>
+    <div class="dir" style="margin-top:26px"><p><a class="lnk" href="mailto:hola@vylta.lat?subject=RectorIA">hola@vylta.lat</a></p><p>Querétaro, México</p></div>
   </div>
   <form id="form" novalidate data-r>
-    <div class="f2"><div><label for="nom">Tu nombre</label><input type="text" id="nom" autocomplete="name"></div><div><label for="pue">Tu puesto</label><input type="text" id="pue" autocomplete="organization-title"></div></div>
-    <div class="f2"><div><label for="org">Institución</label><input type="text" id="org" autocomplete="organization" required></div><div><label for="ciu">Ciudad</label><input type="text" id="ciu" autocomplete="address-level2"></div></div>
-    <fieldset><legend>Niveles que imparte</legend><div class="ops"><label><input type="checkbox" value="Primaria"><span>Primaria</span></label><label><input type="checkbox" value="Secundaria"><span>Secundaria</span></label><label><input type="checkbox" value="Preparatoria"><span>Preparatoria</span></label><label><input type="checkbox" value="Universidad"><span>Universidad</span></label><label><input type="checkbox" value="Posgrado"><span>Posgrado</span></label></div></fieldset>
-    <div><label for="msg">¿Qué decisión te preocupa hoy? (opcional)</label><textarea id="msg"></textarea></div>
+    <div class="f2"><div><label for="nom">Tu nombre</label><input type="text" id="nom" autocomplete="name"></div><div><label for="org">Tu institución</label><input type="text" id="org" autocomplete="organization" required></div></div>
+    <fieldset><legend>Niveles</legend><div class="ops"><label><input type="checkbox" value="Primaria"><span>Primaria</span></label><label><input type="checkbox" value="Secundaria"><span>Secundaria</span></label><label><input type="checkbox" value="Preparatoria"><span>Preparatoria</span></label><label><input type="checkbox" value="Universidad"><span>Universidad</span></label><label><input type="checkbox" value="Posgrado"><span>Posgrado</span></label></div></fieldset>
+    <div><label for="msg">¿Qué decisión te preocupa hoy? (opcional)</label><textarea id="msg" style="min-height:84px"></textarea></div>
     <div class="env"><button class="btn b-mint" type="submit">Preparar mi correo</button><button class="btn b-line" type="button" id="copiar">Copiar mensaje</button></div>
-    <p class="aviso" id="aviso" role="status">Se abre tu correo con el mensaje listo para enviar a hola@vylta.lat.</p>
+    <p class="aviso" id="aviso" role="status">Se abre tu correo con el mensaje listo.</p>
   </form>
 </div></section>
 </main>
@@ -163,7 +178,7 @@
 </footer>
 
 <script>(function(){var m=document.getElementById('menu');document.addEventListener('click',function(e){if(m.open&&(!m.contains(e.target)||e.target.closest('a')))m.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}})})();</script>
-<script src="/assets/rectoria.js?v=86c1d315"></script>
+<script src="/assets/rectoria.js?v=72d17463"></script>
 <script src="/track.js?v=20261101"></script>
 <script>/* Medición: la portada de la empresa se cuenta aparte (corp_view); home_view sigue siendo la página de la app */(function(){if(!window.vfunnel)return;vfunnel('corp_view');document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.href||'';if(/apps\.apple\.com|play\.google\.com/.test(h))vfunnel('store_click');else if(/app\.vylta\.lat\/(login|register)/.test(h))vfunnel('signup_click');else if(/\/agenda/.test(h))vfunnel('corp_app');},true);})();</script>
 </body>
