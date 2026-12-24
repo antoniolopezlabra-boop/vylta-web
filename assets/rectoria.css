@@ -1,0 +1,52 @@
+/* Página de RectorIA (/rectoria). Usa los estilos de empresa.css y agrega solo lo suyo. */
+.rh .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(36px,5vw,84px);align-items:center;padding-block:clamp(44px,6vw,84px) clamp(56px,7vw,100px)}
+.rh .estado{color:var(--n-txt);margin-bottom:22px}
+.rh h1{font-size:clamp(42px,5.2vw,80px);letter-spacing:-.045em;line-height:.98}
+.rh .sub{margin:26px 0 34px;font-size:clamp(18px,1.5vw,21px);color:#C4D3CC;max-width:31em}
+.rh .sub strong{color:#fff;font-weight:600}
+
+/* Ejemplo: cada punto es un alumno */
+.caso{background:var(--ink-2);border:1px solid var(--n-line);border-radius:26px;padding:clamp(22px,2.6vw,36px);min-width:0}
+.caso h2{font-size:clamp(23px,2vw,29px);letter-spacing:-.025em;line-height:1.15}
+.caso .nota{font-size:15px;color:var(--n-soft);margin-top:8px}
+.alumnos{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:clamp(4px,.45vw,7px);margin:24px 0 20px}
+.alumnos i{aspect-ratio:1;border-radius:50%;background:var(--mint);transition:transform .45s var(--ease),background .3s,opacity .45s;transition-delay:calc(var(--d)*9ms)}
+.alumnos i.va{background:#FFC35A;transform:scale(.6)}
+.caso label{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0}
+.caso output{font-family:var(--display);font-weight:600;font-size:30px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.caso input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--mint);cursor:pointer}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid var(--n-line);padding-top:18px;margin-top:8px}
+.dos dt{font-size:15px;color:var(--n-soft)}
+.dos dd{font-family:var(--display);font-weight:600;font-size:clamp(25px,2.2vw,33px);letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.15}
+.dicta{margin-top:18px;padding:16px 18px;border-radius:14px;background:var(--ink);min-height:112px}
+.dicta b{display:block;font-family:var(--display);font-weight:600;font-size:21px;letter-spacing:-.02em;color:var(--mint)}
+.dicta[data-t=warn] b{color:#FFC35A}.dicta[data-t=bad] b{color:#FF9C8A}
+.dicta span{display:block;font-size:16.5px;color:#C4D3CC;margin-top:4px}
+
+/* Qué hace */
+.hace li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px clamp(28px,5vw,80px);align-items:baseline;border-top:1.5px solid var(--txt);padding:clamp(22px,2.6vw,36px) 0}
+.hace li:last-child{border-bottom:1.5px solid var(--txt)}
+.hace h3{font-size:clamp(27px,3.3vw,48px);letter-spacing:-.04em}
+.hace p{color:var(--soft);font-size:19px;max-width:32em}
+.hace p b{display:block;color:var(--mint-d);font-weight:600;font-size:16.5px;margin-bottom:4px}
+
+/* Para quién es */
+.quien{background:var(--mint);color:var(--ink)}
+.quien .top p{color:#0E2C22}
+.niv{display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--display);font-weight:600;font-size:clamp(29px,4.7vw,70px);letter-spacing:-.05em;line-height:1.08}
+.niv li:not(:last-child)::after{content:'/';margin-left:22px;opacity:.38;font-weight:500}
+.pers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(28px,4vw,60px);margin-top:clamp(44px,6vw,84px)}
+.pers li{border-top:2px solid var(--ink);padding-top:16px}
+.pers h3{font-size:25px;letter-spacing:-.025em;line-height:1.12}
+.pers p{margin-top:8px;font-size:17.5px;color:#0E2C22;max-width:25em}
+
+@media (max-width:1020px){
+  .rh .wrap{grid-template-columns:minmax(0,1fr)}
+  .pers{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .hace li,.pers{grid-template-columns:minmax(0,1fr)}
+  .alumnos{grid-template-columns:repeat(20,minmax(0,1fr))}
+  .dicta{min-height:140px}
+  .niv{gap:2px 14px}.niv li:not(:last-child)::after{margin-left:14px}
+}
